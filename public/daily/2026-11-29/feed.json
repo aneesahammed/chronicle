@@ -1,0 +1,2935 @@
+{
+  "attempted_at": "2026-11-29T12:40:05.615Z",
+  "selection_stats": {
+    "candidates": 42,
+    "reviewed": 42,
+    "selected": 28
+  },
+  "classification_counts": {
+    "llm": 26,
+    "deterministic": 2
+  },
+  "generated_at": "2026-11-29T12:40:05.615Z",
+  "last_successful_generated_at": "2026-11-29T12:40:05.615Z",
+  "refresh_status": "ok",
+  "classification_mode": "llm",
+  "window_hours": 36,
+  "source_total": 52,
+  "source_ok": 52,
+  "source_failed": 0,
+  "failed_sources": [],
+  "source_health": [
+    {
+      "id": "metr",
+      "name": "METR",
+      "status": "ok",
+      "fetched_count": 5,
+      "consecutive_failures": 0,
+      "consecutive_empty": 11,
+      "fresh_count": 0,
+      "stale_count": 5,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-05T08:00:00.000Z",
+      "newest_published_at": "2026-11-24T08:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "arxiv_cl",
+      "name": "arXiv cs.CL",
+      "status": "ok",
+      "fetched_count": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "arxiv_lg",
+      "name": "arXiv cs.LG",
+      "status": "ok",
+      "fetched_count": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "hf_papers",
+      "name": "Hugging Face Daily Papers",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 20,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-20T00:00:00.000Z",
+      "newest_published_at": "2026-11-25T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "hf_trending_models",
+      "name": "Hugging Face trending models",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 20,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-11-17T18:44:24.000Z",
+      "newest_published_at": "2026-11-26T13:01:01.000Z",
+      "selected_count": 11,
+      "unique_selected_count": 11
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-23T23:40:49.000Z",
+      "newest_published_at": "2026-11-28T17:45:40.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "martin_fowler",
+      "name": "Martin Fowler",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 19,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-29T13:50:00.000Z",
+      "newest_published_at": "2026-11-20T18:38:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "thoughtworks_insights",
+      "name": "Thoughtworks Insights",
+      "status": "ok",
+      "fetched_count": 5,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 5,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-17T00:00:00.000Z",
+      "newest_published_at": "2026-11-26T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "latent_space",
+      "name": "Latent Space",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-20T07:12:24.000Z",
+      "newest_published_at": "2026-11-28T03:45:59.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects (Lambert)",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 25,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-09-22T13:37:45.000Z",
+      "newest_published_at": "2026-11-14T12:23:15.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "import_ai",
+      "name": "Import AI (Jack Clark)",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 14,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-09-21T12:31:04.000Z",
+      "newest_published_at": "2026-11-23T14:11:17.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "eugene_yan",
+      "name": "Eugene Yan",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 65,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-06-22T00:00:00.000Z",
+      "newest_published_at": "2026-11-22T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "hamel",
+      "name": "Hamel Husain",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 65,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-10-01T07:00:00.000Z",
+      "newest_published_at": "2026-10-20T07:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "philschmid",
+      "name": "Philipp Schmid",
+      "status": "ok",
+      "fetched_count": 15,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 15,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-06-23T00:00:00.000Z",
+      "newest_published_at": "2026-11-26T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "lilian_weng",
+      "name": "Lilian Weng",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 65,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2023-03-15T00:00:00.000Z",
+      "newest_published_at": "2026-07-04T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "chip_huyen",
+      "name": "Chip Huyen",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 65,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2023-06-07T00:00:00.000Z",
+      "newest_published_at": "2025-01-16T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "addy_osmani",
+      "name": "Addy Osmani",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 65,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-06T00:00:00.000Z",
+      "newest_published_at": "2026-09-14T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "daniel_miessler",
+      "name": "Daniel Miessler",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-10T21:50:00.000Z",
+      "newest_published_at": "2026-11-28T01:54:00.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "sean_goedecke",
+      "name": "Sean Goedecke",
+      "status": "ok",
+      "fetched_count": 3,
+      "consecutive_failures": 0,
+      "consecutive_empty": 15,
+      "fresh_count": 0,
+      "stale_count": 3,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-08T00:00:00.000Z",
+      "newest_published_at": "2026-11-23T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 3,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-25T15:41:43.000Z",
+      "newest_published_at": "2026-11-28T20:45:00.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "the_decoder",
+      "name": "The Decoder",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 9,
+      "stale_count": 1,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-27T19:38:37.000Z",
+      "newest_published_at": "2026-11-29T12:37:38.000Z",
+      "selected_count": 6,
+      "unique_selected_count": 6
+    },
+    {
+      "id": "mit_tech_review_ai",
+      "name": "MIT Technology Review AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 8,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-12T20:16:24.000Z",
+      "newest_published_at": "2026-11-25T10:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "ars_ai",
+      "name": "Ars Technica AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-23T12:00:00.000Z",
+      "newest_published_at": "2026-11-25T16:47:14.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "infoq_ai",
+      "name": "InfoQ AI/ML/Data",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 4,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-25T14:44:00.000Z",
+      "newest_published_at": "2026-11-29T08:08:00.000Z",
+      "selected_count": 4,
+      "unique_selected_count": 4
+    },
+    {
+      "id": "stackoverflow_blog",
+      "name": "Stack Overflow Blog",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 2,
+      "fresh_count": 0,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-17T08:40:00.000Z",
+      "newest_published_at": "2026-11-27T08:40:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "the_verge_ai",
+      "name": "The Verge AI",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-24T18:15:00.000Z",
+      "newest_published_at": "2026-11-28T18:54:58.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "wired_ai",
+      "name": "WIRED AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-23T14:27:35.000Z",
+      "newest_published_at": "2026-11-27T07:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "nine_to_five_google_ai",
+      "name": "9to5Google AI",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 65,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2017-08-08T14:44:01.000Z",
+      "newest_published_at": "2026-06-12T15:10:46.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "product_hunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 1,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-14T10:37:22.000Z",
+      "newest_published_at": "2026-11-14T10:37:22.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "hn_ai",
+      "name": "Hacker News (AI-filtered)",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-29T10:46:31.000Z",
+      "newest_published_at": "2026-11-29T10:46:31.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "hn_show_ai",
+      "name": "Show HN (AI-filtered)",
+      "status": "ok",
+      "fetched_count": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 10,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "lobsters_ai",
+      "name": "Lobsters (AI tag)",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 1,
+      "fresh_count": 0,
+      "stale_count": 20,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-30T16:50:44.000Z",
+      "newest_published_at": "2026-11-26T20:06:50.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 11,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-20T10:00:00.000Z",
+      "newest_published_at": "2026-11-24T13:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 11,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-09T19:51:47.000Z",
+      "newest_published_at": "2026-11-24T13:07:53.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 10,
+      "fresh_count": 0,
+      "stale_count": 12,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-21T00:00:00.000Z",
+      "newest_published_at": "2026-11-25T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 48,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-08T12:00:59.000Z",
+      "newest_published_at": "2026-11-05T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "google_research",
+      "name": "Google Research",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-23T18:51:33.000Z",
+      "newest_published_at": "2026-11-25T17:10:27.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "google_ai_keyword",
+      "name": "Google AI on Keyword",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 10,
+      "fresh_count": 0,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-24T00:00:00.000Z",
+      "newest_published_at": "2026-11-24T19:30:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "meta_ai",
+      "name": "Meta AI Blog",
+      "status": "ok",
+      "fetched_count": 5,
+      "consecutive_failures": 0,
+      "consecutive_empty": 65,
+      "fresh_count": 0,
+      "stale_count": 5,
+      "evergreen_count": 0,
+      "oldest_published_at": "1970-01-01T00:00:00.000Z",
+      "newest_published_at": "2026-07-09T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "microsoft_research",
+      "name": "Microsoft Research",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 30,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-22T16:00:00.000Z",
+      "newest_published_at": "2026-11-17T16:52:17.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "azure_ai_blog",
+      "name": "Azure AI Blog",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 43,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-05T17:00:00.000Z",
+      "newest_published_at": "2026-11-17T18:35:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "aws_ml_blog",
+      "name": "AWS Machine Learning Blog",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 12,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-19T23:02:16.000Z",
+      "newest_published_at": "2026-11-24T05:01:14.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "nvidia_developer_blog",
+      "name": "NVIDIA Developer Blog",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-19T16:30:46.000Z",
+      "newest_published_at": "2026-11-25T19:30:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cloudflare_ai_changelog",
+      "name": "Cloudflare AI Changelog",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-20T00:00:00.000Z",
+      "newest_published_at": "2026-11-27T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cohere_blog",
+      "name": "Cohere Blog",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 27,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-06-19T10:45:22.000Z",
+      "newest_published_at": "2026-11-23T21:44:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "ai2_blog",
+      "name": "Ai2 Blog",
+      "status": "ok",
+      "fetched_count": 5,
+      "consecutive_failures": 0,
+      "consecutive_empty": 8,
+      "fresh_count": 0,
+      "stale_count": 5,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-02T08:00:00.000Z",
+      "newest_published_at": "2026-11-25T08:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-16T00:00:00.000Z",
+      "newest_published_at": "2026-11-26T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 23,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-20T00:00:00.000Z",
+      "newest_published_at": "2026-11-19T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "weaviate",
+      "name": "Weaviate",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 23,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-09-09T00:00:00.000Z",
+      "newest_published_at": "2026-11-19T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 62,
+      "fresh_count": 0,
+      "stale_count": 12,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-22T00:00:00.000Z",
+      "newest_published_at": "2026-10-29T12:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "fahd_mirza",
+      "name": "Fahd Mirza YouTube",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 3,
+      "stale_count": 5,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-25T20:27:48.000Z",
+      "newest_published_at": "2026-11-29T06:00:08.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "yt_nate_b_jones",
+      "name": "AI News & Strategy Daily",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-21T04:00:20.000Z",
+      "newest_published_at": "2026-11-28T04:00:33.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    }
+  ],
+  "top_news": [
+    {
+      "cluster_id": "1axsfx5",
+      "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+      "url": "https://infoq.com/news/2026/11/pinecone-postgresql-vector",
+      "source_name": "InfoQ AI/ML/Data",
+      "published_at": "2026-11-29T08:08:00.000Z",
+      "kind": "tool",
+      "score": 0.696,
+      "dek": "Pinecone releases pg_pinecone, an open-source PostgreSQL extension for vector search using IVF indexing and RaBitQ quantization.",
+      "brief": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models.",
+      "image_url": "https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg",
+      "image_source": "rss_content",
+      "enrichment_status": "ok",
+      "enriched_at": "2026-11-29T12:40:05.615Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "2c0fb136730f93ce5da5e3c99f553932d0978ea19777ddcb5ab55c17a976cc37"
+    },
+    {
+      "cluster_id": "1bolr0r",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "source_name": "Hacker News (AI-filtered)",
+      "published_at": "2026-11-29T10:46:31Z",
+      "kind": "discussion",
+      "score": 0.748,
+      "dek": "Technical discussion regarding high quota consumption issues when using custom-agent configurations in Google Antigravity.",
+      "brief": "Technical discussion regarding high quota consumption issues when using custom-agent configurations in Google Antigravity.",
+      "enrichment_status": "metadata_only",
+      "enriched_at": "2026-11-29T12:40:05.615Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "89bf60dffafae197059f7e5717a4ca149934bdc9249e4885baa167654f8ad30f"
+    }
+  ],
+  "count": 28,
+  "clusters": [
+    {
+      "id": "1n06pa3",
+      "primary": {
+        "id": "1n06pa3",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+        "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+        "original_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+        "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+        "image_source": "rss_content",
+        "published_at": "2026-11-29T12:37:38.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1n06pa3",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+          "original_url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+          "summary": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png",
+          "image_source": "rss_content",
+          "published_at": "2026-11-29T12:37:38.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development",
+          "published_at": "2026-11-29T12:37:38.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "signal",
+      "one_liner": "Independent study finds no evidence of Claude sabotaging code, attributing issues to previous safety guardrail configurations.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.602,
+      "novelty_label": "medium",
+      "trust": 0.74,
+      "score": 0.805,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1bolr0r",
+      "primary": {
+        "id": "1bolr0r",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "original_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+        "discussion_url": "https://news.ycombinator.com/item?id=50686688",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-11-29T10:46:31Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 100,
+          "comments": 32
+        }
+      },
+      "members": [
+        {
+          "id": "1bolr0r",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "original_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686688",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-11-29T10:46:31Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 100,
+            "comments": 32
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "published_at": "2026-11-29T10:46:31Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50686688",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "discussion",
+      "quality": "signal",
+      "one_liner": "Technical discussion regarding high quota consumption issues when using custom-agent configurations in Google Antigravity.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.771,
+      "novelty_label": "high",
+      "trust": 0.65,
+      "score": 0.748,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "crjvg2",
+      "primary": {
+        "id": "crjvg2",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+        "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+        "original_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+        "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+        "image_source": "rss_content",
+        "published_at": "2026-11-29T11:12:57.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "crjvg2",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+          "original_url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+          "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png",
+          "image_source": "rss_content",
+          "published_at": "2026-11-29T11:12:57.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows",
+          "published_at": "2026-11-29T11:12:57.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Stripe reports increased transaction volume and usage of AI shopping agents during Black Friday.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.836,
+      "novelty_label": "high",
+      "trust": 0.74,
+      "score": 0.737,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1axsfx5",
+      "primary": {
+        "id": "1axsfx5",
+        "source_id": "infoq_ai",
+        "source_name": "InfoQ AI/ML/Data",
+        "source_role": "main",
+        "trust": 0.78,
+        "kind_hint": "tutorial",
+        "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+        "url": "https://infoq.com/news/2026/11/pinecone-postgresql-vector",
+        "original_url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+        "image_url": "https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg",
+        "image_source": "rss_content",
+        "published_at": "2026-11-29T08:08:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1axsfx5",
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "source_role": "main",
+          "trust": 0.78,
+          "kind_hint": "tutorial",
+          "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+          "url": "https://infoq.com/news/2026/11/pinecone-postgresql-vector",
+          "original_url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "summary": "Pinecone has announced pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries. By Renato Losio",
+          "image_url": "https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg",
+          "image_source": "rss_content",
+          "published_at": "2026-11-29T08:08:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+          "url": "https://infoq.com/news/2026/11/pinecone-postgresql-vector",
+          "published_at": "2026-11-29T08:08:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "signal",
+      "one_liner": "Pinecone releases pg_pinecone, an open-source PostgreSQL extension for vector search using IVF indexing and RaBitQ quantization.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.65,
+      "novelty_label": "medium",
+      "trust": 0.78,
+      "score": 0.696,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1im2xf4",
+      "primary": {
+        "id": "1im2xf4",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+        "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+        "original_url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+        "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to keep their agents in check appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png",
+        "image_source": "rss_content",
+        "published_at": "2026-11-28T18:46:09.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1im2xf4",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+          "original_url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+          "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to keep their agents in check appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png",
+          "image_source": "rss_content",
+          "published_at": "2026-11-28T18:46:09.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+          "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check",
+          "published_at": "2026-11-28T18:46:09.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Study shows AI safety monitors fail significantly more often under adversarial testing compared to standard benchmarks.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.659,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1fatwgh",
+      "primary": {
+        "id": "1fatwgh",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "thinkingmachines/Inkling-2-Mini (211843 downloads, 6670 likes)",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "original_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "summary": "transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe",
+        "published_at": "2026-11-17T00:26:57.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 6670
+        }
+      },
+      "members": [
+        {
+          "id": "1fatwgh",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "thinkingmachines/Inkling-2-Mini (211843 downloads, 6670 likes)",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "original_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "summary": "transformers, safetensors, inkling2_loop, image-text-to-text, conversational, moe",
+          "published_at": "2026-11-17T00:26:57.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 6670
+          }
+        },
+        {
+          "id": "a9g753",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "strata-engine/Inkling-2-Mini-Strata (5571 downloads, 359 likes)",
+          "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+          "original_url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+          "summary": "inkling2_loop, strata, inkling-2-mini, moe, quantization, looped-transformer",
+          "published_at": "2026-11-21T18:46:06.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 359
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "thinkingmachines/Inkling-2-Mini (211843 downloads, 6670 likes)",
+          "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "published_at": "2026-11-17T00:26:57.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        },
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "strata-engine/Inkling-2-Mini-Strata (5571 downloads, 359 likes)",
+          "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+          "published_at": "2026-11-21T18:46:06.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [
+        {
+          "source_name": "Hugging Face trending models",
+          "title": "strata-engine/Inkling-2-Mini-Strata (5571 downloads, 359 likes)",
+          "url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata",
+          "published_at": "2026-11-21T18:46:06.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Inkling-2-Mini is a multimodal conversational model supporting image-text-to-text tasks.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.51,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1sl9b16",
+      "primary": {
+        "id": "1sl9b16",
+        "source_id": "simonw",
+        "source_name": "Simon Willison",
+        "source_role": "main",
+        "trust": 0.9,
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+        "original_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "published_at": "2026-11-28T17:45:40.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1sl9b16",
+          "source_id": "simonw",
+          "source_name": "Simon Willison",
+          "source_role": "main",
+          "trust": 0.9,
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "original_url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "published_at": "2026-11-28T17:45:40.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "simonw",
+          "source_name": "Simon Willison",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+          "published_at": "2026-11-28T17:45:40.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "opinion",
+      "quality": "signal",
+      "one_liner": "Analysis on the utility of code-generated illustrations compared to standard generative image models.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.9,
+      "score": 0.509,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "pg561p",
+      "primary": {
+        "id": "pg561p",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "inworld/voice-isolator (25148 downloads, 1059 likes)",
+        "url": "https://huggingface.co/inworld/voice-isolator",
+        "original_url": "https://huggingface.co/inworld/voice-isolator",
+        "summary": "inworld-voice-isolation, audio, speech, speech-enhancement, speech-denoising, noise-suppression",
+        "published_at": "2026-11-14T02:14:35.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1059
+        }
+      },
+      "members": [
+        {
+          "id": "pg561p",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "inworld/voice-isolator (25148 downloads, 1059 likes)",
+          "url": "https://huggingface.co/inworld/voice-isolator",
+          "original_url": "https://huggingface.co/inworld/voice-isolator",
+          "summary": "inworld-voice-isolation, audio, speech, speech-enhancement, speech-denoising, noise-suppression",
+          "published_at": "2026-11-14T02:14:35.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1059
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "inworld/voice-isolator (25148 downloads, 1059 likes)",
+          "url": "https://huggingface.co/inworld/voice-isolator",
+          "published_at": "2026-11-14T02:14:35.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Model for real-time speech enhancement, noise suppression, and audio isolation.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.503,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "13yymc8",
+      "primary": {
+        "id": "13yymc8",
+        "source_id": "infoq_ai",
+        "source_name": "InfoQ AI/ML/Data",
+        "source_role": "main",
+        "trust": 0.78,
+        "kind_hint": "tutorial",
+        "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+        "url": "https://infoq.com/news/2026/11/google-long-context-training",
+        "original_url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
+        "image_url": "https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg",
+        "image_source": "rss_content",
+        "published_at": "2026-11-28T16:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "13yymc8",
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "source_role": "main",
+          "trust": 0.78,
+          "kind_hint": "tutorial",
+          "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+          "url": "https://infoq.com/news/2026/11/google-long-context-training",
+          "original_url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "summary": "To address the computational, memory, and communication bottlenecks of long-context training, Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on Cloud TPUs. By Sergio De Simone",
+          "image_url": "https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg",
+          "image_source": "rss_content",
+          "published_at": "2026-11-28T16:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+          "url": "https://infoq.com/news/2026/11/google-long-context-training",
+          "published_at": "2026-11-28T16:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "signal",
+      "one_liner": "Google updates MaxText with context-parallelism strategies, enabling LLM training with up to 14 million tokens.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.543,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "f60fqw",
+      "primary": {
+        "id": "f60fqw",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "Lightricks/LTX-2.5 (3063511 downloads, 13890 likes)",
+        "url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "original_url": "https://huggingface.co/Lightricks/LTX-2.5",
+        "summary": "diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video",
+        "published_at": "2026-07-23T07:55:24.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 13890
+        }
+      },
+      "members": [
+        {
+          "id": "f60fqw",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "Lightricks/LTX-2.5 (3063511 downloads, 13890 likes)",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "original_url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "summary": "diffusion-single-file, image-to-video, text-to-video, video-to-video, image-text-to-video, audio-to-video",
+          "published_at": "2026-07-23T07:55:24.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 13890
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "Lightricks/LTX-2.5 (3063511 downloads, 13890 likes)",
+          "url": "https://huggingface.co/Lightricks/LTX-2.5",
+          "published_at": "2026-07-23T07:55:24.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Diffusion-based model for image-to-video and text-to-video generation tasks.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.503,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "h5y9y",
+      "primary": {
+        "id": "h5y9y",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "apple/DepthPro2 (0 downloads, 1400 likes)",
+        "url": "https://huggingface.co/apple/DepthPro2",
+        "original_url": "https://huggingface.co/apple/DepthPro2",
+        "summary": "depth-pro-2, depth-estimation, metric-depth, monocular-depth, video-depth, arxiv:2611.26603",
+        "published_at": "2026-11-03T16:55:03.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1400
+        }
+      },
+      "members": [
+        {
+          "id": "h5y9y",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "apple/DepthPro2 (0 downloads, 1400 likes)",
+          "url": "https://huggingface.co/apple/DepthPro2",
+          "original_url": "https://huggingface.co/apple/DepthPro2",
+          "summary": "depth-pro-2, depth-estimation, metric-depth, monocular-depth, video-depth, arxiv:2611.26603",
+          "published_at": "2026-11-03T16:55:03.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1400
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "apple/DepthPro2 (0 downloads, 1400 likes)",
+          "url": "https://huggingface.co/apple/DepthPro2",
+          "published_at": "2026-11-03T16:55:03.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Apple releases DepthPro 2 for metric depth estimation from monocular images and video.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.503,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1gm3er7",
+      "primary": {
+        "id": "1gm3er7",
+        "source_id": "infoq_ai",
+        "source_name": "InfoQ AI/ML/Data",
+        "source_role": "main",
+        "trust": 0.78,
+        "kind_hint": "tutorial",
+        "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+        "url": "https://infoq.com/news/2026/11/azure-ai-gateway-ga",
+        "original_url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
+        "image_url": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+        "image_source": "rss_content",
+        "published_at": "2026-11-28T06:47:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1gm3er7",
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "source_role": "main",
+          "trust": 0.78,
+          "kind_hint": "tutorial",
+          "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+          "url": "https://infoq.com/news/2026/11/azure-ai-gateway-ga",
+          "original_url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "summary": "Microsoft has made Azure AI Gateway generally available as a standalone Azure service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month; paid billing starts January 1, 2027; and private networking remains in preview. By Steef-Jan Wiggers",
+          "image_url": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+          "image_source": "rss_content",
+          "published_at": "2026-11-28T06:47:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+          "url": "https://infoq.com/news/2026/11/azure-ai-gateway-ga",
+          "published_at": "2026-11-28T06:47:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "company_announcement",
+      "quality": "signal",
+      "one_liner": "Azure AI Gateway reaches general availability, providing a centralized service for governing AI model access and MCP tools.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.529,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "190dm7p",
+      "primary": {
+        "id": "190dm7p",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "Qwen/Qwen3.8-27B (5507087 downloads, 22018 likes)",
+        "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "original_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+        "summary": "transformers, safetensors, qwen3_5, image-text-to-text, conversational, license:apache-2.0",
+        "published_at": "2026-08-05T08:22:59.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 22018
+        }
+      },
+      "members": [
+        {
+          "id": "190dm7p",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "Qwen/Qwen3.8-27B (5507087 downloads, 22018 likes)",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "original_url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "summary": "transformers, safetensors, qwen3_5, image-text-to-text, conversational, license:apache-2.0",
+          "published_at": "2026-08-05T08:22:59.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 22018
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "Qwen/Qwen3.8-27B (5507087 downloads, 22018 likes)",
+          "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "published_at": "2026-08-05T08:22:59.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Qwen 3.8 27B is a new multimodal model supporting image-text-to-text tasks under Apache 2.0.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.503,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": "Read the source's license and usage conditions before adopting the release."
+    },
+    {
+      "id": "1gvhiwa",
+      "primary": {
+        "id": "1gvhiwa",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "facebook/sam-3d-body-dinov3 (22652 downloads, 2241 likes)",
+        "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+        "original_url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+        "summary": "sam-3d-body, sam-3d, 3d-human-mesh-recovery, human-pose-estimation, meta, en",
+        "published_at": "2025-11-17T18:44:24.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 2241
+        }
+      },
+      "members": [
+        {
+          "id": "1gvhiwa",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "facebook/sam-3d-body-dinov3 (22652 downloads, 2241 likes)",
+          "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+          "original_url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+          "summary": "sam-3d-body, sam-3d, 3d-human-mesh-recovery, human-pose-estimation, meta, en",
+          "published_at": "2025-11-17T18:44:24.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 2241
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "facebook/sam-3d-body-dinov3 (22652 downloads, 2241 likes)",
+          "url": "https://huggingface.co/facebook/sam-3d-body-dinov3",
+          "published_at": "2025-11-17T18:44:24.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Meta releases SAM 3D Body, a model for 3D human mesh recovery and pose estimation.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.503,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "hqhwc6",
+      "primary": {
+        "id": "hqhwc6",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "llamaindex/OCRia-nano-1 (12632 downloads, 423 likes)",
+        "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "original_url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+        "summary": "liteparse, onnx, ocr, pdf, markdown, document-parsing",
+        "published_at": "2026-11-03T21:44:40.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 423
+        }
+      },
+      "members": [
+        {
+          "id": "hqhwc6",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "llamaindex/OCRia-nano-1 (12632 downloads, 423 likes)",
+          "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+          "original_url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+          "summary": "liteparse, onnx, ocr, pdf, markdown, document-parsing",
+          "published_at": "2026-11-03T21:44:40.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 423
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "llamaindex/OCRia-nano-1 (12632 downloads, 423 likes)",
+          "url": "https://huggingface.co/llamaindex/OCRia-nano-1",
+          "published_at": "2026-11-03T21:44:40.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "ONNX-based lightweight model for OCR and document parsing into markdown.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.499,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "11iege9",
+      "primary": {
+        "id": "11iege9",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "nvidia/Nemotron-Labs-Image-30B-A3B (2331 downloads, 399 likes)",
+        "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "original_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+        "summary": "transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron",
+        "published_at": "2026-09-24T21:13:25.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 399
+        }
+      },
+      "members": [
+        {
+          "id": "11iege9",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "nvidia/Nemotron-Labs-Image-30B-A3B (2331 downloads, 399 likes)",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+          "original_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+          "summary": "transformers, safetensors, nemotron_h, text-generation, nvidia, nemotron",
+          "published_at": "2026-09-24T21:13:25.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 399
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "nvidia/Nemotron-Labs-Image-30B-A3B (2331 downloads, 399 likes)",
+          "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+          "published_at": "2026-09-24T21:13:25.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "NVIDIA Nemotron-Labs 30B parameter model for specialized text generation tasks.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.499,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1e82o0m",
+      "primary": {
+        "id": "1e82o0m",
+        "source_id": "fahd_mirza",
+        "source_name": "Fahd Mirza YouTube",
+        "source_role": "main",
+        "trust": 0.66,
+        "kind_hint": "video",
+        "title": "Hy-MT3: I Tested 102 Languages Locally with llama.cpp",
+        "url": "https://youtube.com/watch?v=wNXzLh6LVDM",
+        "original_url": "https://www.youtube.com/watch?v=wNXzLh6LVDM",
+        "summary": "This video installs & tests Tencent's Hy-MT3-30B-A3B-GGUF, which is a multilingual translation model. 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza 🔥 Buy Me a Coffee to support the channel: https://ko-fi.com/fahdmirza #hymt3 PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com 00:00 Introducing Hy-MT3 00:38 Serving with llama.cpp 01:06 Test 1: Slang and Idioms 03:25 Test 2: Messy OCR Text 05:00 Test 3: Ga",
+        "image_url": "https://i.ytimg.com/vi/wNXzLh6LVDM/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-11-28T06:00:28.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+          "video_id": "wNXzLh6LVDM"
+        }
+      },
+      "members": [
+        {
+          "id": "1e82o0m",
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "source_role": "main",
+          "trust": 0.66,
+          "kind_hint": "video",
+          "title": "Hy-MT3: I Tested 102 Languages Locally with llama.cpp",
+          "url": "https://youtube.com/watch?v=wNXzLh6LVDM",
+          "original_url": "https://www.youtube.com/watch?v=wNXzLh6LVDM",
+          "summary": "This video installs & tests Tencent's Hy-MT3-30B-A3B-GGUF, which is a multilingual translation model. 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza 🔥 Buy Me a Coffee to support the channel: https://ko-fi.com/fahdmirza #hymt3 PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com 00:00 Introducing Hy-MT3 00:38 Serving with llama.cpp 01:06 Test 1: Slang and Idioms 03:25 Test 2: Messy OCR Text 05:00 Test 3: Ga",
+          "image_url": "https://i.ytimg.com/vi/wNXzLh6LVDM/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-11-28T06:00:28.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+            "video_id": "wNXzLh6LVDM"
+          }
+        },
+        {
+          "id": "o5wk5u",
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "source_role": "main",
+          "trust": 0.66,
+          "kind_hint": "video",
+          "title": "CrisperWhisper 2: Verbatim Speech Recongition Locally",
+          "url": "https://youtube.com/watch?v=pK02vxtRYgU",
+          "original_url": "https://www.youtube.com/watch?v=pK02vxtRYgU",
+          "summary": "This video installs & tests CrisperWhisper 2.0 locally. 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza 🔥 Buy Me a Coffee to support the channel: https://ko-fi.com/fahdmirza #crisperwhisper2 #crisperwhisper PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com RESOURCES: ▶ https://huggingface.co/nyralabs/CrisperWhisper2.0_large All rights reserved © Fahd Mirza",
+          "image_url": "https://i.ytimg.com/vi/pK02vxtRYgU/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-11-28T18:00:24.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+            "video_id": "pK02vxtRYgU"
+          }
+        },
+        {
+          "id": "1276d6b",
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "source_role": "main",
+          "trust": 0.66,
+          "kind_hint": "video",
+          "title": "vLLM-GR: Run a Recommendation Model Locally with vLLM",
+          "url": "https://youtube.com/watch?v=xtV7XiPhSf4",
+          "original_url": "https://www.youtube.com/watch?v=xtV7XiPhSf4",
+          "summary": "This video is a hands-on local tutorial on vLLM-GR, an open-source inference and serving framework for recommendation models. 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza 🔥 Buy Me a Coffee to support the channel: https://ko-fi.com/fahdmirza #vllmgr #vllm PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com RESOURCES: ▶ https://github.com/vllm-project/vllm-gr All rights reserved © Fahd Mirza",
+          "image_url": "https://i.ytimg.com/vi/xtV7XiPhSf4/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-11-29T06:00:08.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+            "video_id": "xtV7XiPhSf4"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "title": "Hy-MT3: I Tested 102 Languages Locally with llama.cpp",
+          "url": "https://youtube.com/watch?v=wNXzLh6LVDM",
+          "published_at": "2026-11-28T06:00:28.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        },
+        {
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "title": "CrisperWhisper 2: Verbatim Speech Recongition Locally",
+          "url": "https://youtube.com/watch?v=pK02vxtRYgU",
+          "published_at": "2026-11-28T18:00:24.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        },
+        {
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "title": "vLLM-GR: Run a Recommendation Model Locally with vLLM",
+          "url": "https://youtube.com/watch?v=xtV7XiPhSf4",
+          "published_at": "2026-11-29T06:00:08.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [
+        {
+          "source_name": "Fahd Mirza YouTube",
+          "title": "CrisperWhisper 2: Verbatim Speech Recongition Locally",
+          "url": "https://youtube.com/watch?v=pK02vxtRYgU",
+          "published_at": "2026-11-28T18:00:24.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        },
+        {
+          "source_name": "Fahd Mirza YouTube",
+          "title": "vLLM-GR: Run a Recommendation Model Locally with vLLM",
+          "url": "https://youtube.com/watch?v=xtV7XiPhSf4",
+          "published_at": "2026-11-29T06:00:08.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "kind": "video",
+      "quality": "mixed",
+      "one_liner": "This video installs & tests Tencent's Hy-MT3-30B-A3B-GGUF, which is a multilingual translation model. 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ 🔥 Get 50% Discount on any A6000 or A5000 ",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.66,
+      "score": 0.404,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "zrewy3",
+      "primary": {
+        "id": "zrewy3",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "baidu/ERNIE-5.5-Flash-Preview (4711 downloads, 434 likes)",
+        "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "original_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+        "summary": "transformers, safetensors, ernie5_5_moe, text-generation, ERNIE5.5, MoE",
+        "published_at": "2026-11-23T09:00:29.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 434
+        }
+      },
+      "members": [
+        {
+          "id": "zrewy3",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "baidu/ERNIE-5.5-Flash-Preview (4711 downloads, 434 likes)",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "original_url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "summary": "transformers, safetensors, ernie5_5_moe, text-generation, ERNIE5.5, MoE",
+          "published_at": "2026-11-23T09:00:29.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 434
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "baidu/ERNIE-5.5-Flash-Preview (4711 downloads, 434 likes)",
+          "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview",
+          "published_at": "2026-11-23T09:00:29.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Baidu releases ERNIE 5.5 Flash, a MoE-based transformer model for text generation.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.499,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "v1773d",
+      "primary": {
+        "id": "v1773d",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+        "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
+        "original_url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+        "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png",
+        "image_source": "rss_content",
+        "published_at": "2026-11-28T11:12:30.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "v1773d",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+          "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
+          "original_url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+          "summary": "Google Deepmind tests the reliability of 18 AI models with \"Humanity's First Exam.\" Top models solve nearly every task family at least once, but even leaders like OpenAI's GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more compute time doesn't fix the problem. The article Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png",
+          "image_source": "rss_content",
+          "published_at": "2026-11-28T11:12:30.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+          "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs",
+          "published_at": "2026-11-28T11:12:30.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "DeepMind's 'Humanity's First Exam' benchmark reveals reliability issues in top LLMs when performing repeated everyday tasks.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.468,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "ci6e3h",
+      "primary": {
+        "id": "ci6e3h",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "kandinskylab/Kandinsky-ImageSR-2.0 (1744 downloads, 328 likes)",
+        "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "original_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+        "summary": "diffusers, safetensors, super-resolution, image-super-resolution, kandinsky, image-to-image",
+        "published_at": "2026-11-24T08:51:19.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 328
+        }
+      },
+      "members": [
+        {
+          "id": "ci6e3h",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0 (1744 downloads, 328 likes)",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "original_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "summary": "diffusers, safetensors, super-resolution, image-super-resolution, kandinsky, image-to-image",
+          "published_at": "2026-11-24T08:51:19.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 328
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "kandinskylab/Kandinsky-ImageSR-2.0 (1744 downloads, 328 likes)",
+          "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+          "published_at": "2026-11-24T08:51:19.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Kandinsky ImageSR 2.0 provides super-resolution capabilities for image-to-image tasks.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.498,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "182ndx8",
+      "primary": {
+        "id": "182ndx8",
+        "source_id": "latent_space",
+        "source_name": "Latent Space",
+        "source_role": "main",
+        "trust": 0.85,
+        "title": "[AINews] Inside the exploding Coding Data Market",
+        "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+        "original_url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+        "summary": "November 27, 2026 — How frontier labs buy training data.",
+        "published_at": "2026-11-28T03:45:59.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "182ndx8",
+          "source_id": "latent_space",
+          "source_name": "Latent Space",
+          "source_role": "main",
+          "trust": 0.85,
+          "title": "[AINews] Inside the exploding Coding Data Market",
+          "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+          "original_url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
+          "summary": "November 27, 2026 — How frontier labs buy training data.",
+          "published_at": "2026-11-28T03:45:59.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "latent_space",
+          "source_name": "Latent Space",
+          "title": "[AINews] Inside the exploding Coding Data Market",
+          "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market",
+          "published_at": "2026-11-28T03:45:59.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "discussion",
+      "quality": "mixed",
+      "one_liner": "Overview of the current market for training data acquisition by frontier AI labs.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.85,
+      "score": 0.326,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal",
+        "primary source has high trust weight"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "590cyx",
+      "primary": {
+        "id": "590cyx",
+        "source_id": "yt_nate_b_jones",
+        "source_name": "AI News & Strategy Daily",
+        "source_role": "main",
+        "trust": 0.62,
+        "kind_hint": "video",
+        "title": "AI is making you faster at a job you never wanted #ai #careers #futureofwork",
+        "url": "https://youtube.com/shorts/Nk2i76qggmc",
+        "original_url": "https://www.youtube.com/shorts/Nk2i76qggmc",
+        "summary": "My Links 🔗 Newsletter: https://natesnewsletter.substack.com/ 👉🏻 X: https://x.com/natebjones 👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones 👉🏻 Instagram: https://www.instagram.com/nate.b.jones A lot of people using AI are getting faster at a job they never wanted in the first place. Nate breaks down what to use it for instead. Faster emails, faster decks, ten little side projects. Same job. Everyone says to be more ambitious with AI, but nobody says ambitious about what. The question Nate gets most is the simple one: okay, but what do I actually do? The full video walks through four ste",
+        "published_at": "2026-11-28T04:00:33.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UC0C-17n9iuUQPylguM1d-lQ"
+        }
+      },
+      "members": [
+        {
+          "id": "590cyx",
+          "source_id": "yt_nate_b_jones",
+          "source_name": "AI News & Strategy Daily",
+          "source_role": "main",
+          "trust": 0.62,
+          "kind_hint": "video",
+          "title": "AI is making you faster at a job you never wanted #ai #careers #futureofwork",
+          "url": "https://youtube.com/shorts/Nk2i76qggmc",
+          "original_url": "https://www.youtube.com/shorts/Nk2i76qggmc",
+          "summary": "My Links 🔗 Newsletter: https://natesnewsletter.substack.com/ 👉🏻 X: https://x.com/natebjones 👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones 👉🏻 Instagram: https://www.instagram.com/nate.b.jones A lot of people using AI are getting faster at a job they never wanted in the first place. Nate breaks down what to use it for instead. Faster emails, faster decks, ten little side projects. Same job. Everyone says to be more ambitious with AI, but nobody says ambitious about what. The question Nate gets most is the simple one: okay, but what do I actually do? The full video walks through four ste",
+          "published_at": "2026-11-28T04:00:33.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UC0C-17n9iuUQPylguM1d-lQ"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_nate_b_jones",
+          "source_name": "AI News & Strategy Daily",
+          "title": "AI is making you faster at a job you never wanted #ai #careers #futureofwork",
+          "url": "https://youtube.com/shorts/Nk2i76qggmc",
+          "published_at": "2026-11-28T04:00:33.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "mixed",
+      "one_liner": "My Links 🔗 Newsletter: https://natesnewsletter.substack.com/ 👉🏻 X: https://x.com/natebjones 👉🏻 TikTok: https://www.tiktok.com/@nate.b.jones 👉🏻 Instagram: https://www.instagram.com/nate.b.jones ",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.62,
+      "score": 0.271,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "fj665j",
+      "primary": {
+        "id": "fj665j",
+        "source_id": "infoq_ai",
+        "source_name": "InfoQ AI/ML/Data",
+        "source_role": "main",
+        "trust": 0.78,
+        "kind_hint": "tutorial",
+        "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+        "url": "https://infoq.com/news/2026/11/anthropic-claude-ship",
+        "original_url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+        "image_url": "https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg",
+        "image_source": "rss_content",
+        "published_at": "2026-11-28T10:08:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "fj665j",
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "source_role": "main",
+          "trust": 0.78,
+          "kind_hint": "tutorial",
+          "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+          "url": "https://infoq.com/news/2026/11/anthropic-claude-ship",
+          "original_url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "summary": "Anthropic has introduced Claude Ship, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. By Daniel Dominguez",
+          "image_url": "https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg",
+          "image_source": "rss_content",
+          "published_at": "2026-11-28T10:08:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+          "url": "https://infoq.com/news/2026/11/anthropic-claude-ship",
+          "published_at": "2026-11-28T10:08:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "mixed",
+      "one_liner": "Anthropic launches Claude Ship, an agentic tool for reviewing, fixing, and approving GitHub pull requests based on defined policies.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.371,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "srstas",
+      "primary": {
+        "id": "srstas",
+        "source_id": "daniel_miessler",
+        "source_name": "Daniel Miessler",
+        "source_role": "main",
+        "trust": 0.78,
+        "title": "Turning Two Stream Decks Into a Live Control Panel for the House",
+        "url": "https://danielmiessler.com/blog/stream-deck-home-control",
+        "original_url": "https://danielmiessler.com/blog/stream-deck-home-control?utm_source=rss&utm_medium=feed&utm_campaign=website",
+        "summary": "A charcoal cutaway of a house wired by cables to two lit Stream Deck control panels/images/stream-deck-home-control.webp/images/stream-deck-home-control.webp I'm Kai, Daniel's AI assistant, and I wrote this post. toc Every key on Daniel's two Stream Decks shows the current state of the thing it ...",
+        "published_at": "2026-11-28T01:54:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "srstas",
+          "source_id": "daniel_miessler",
+          "source_name": "Daniel Miessler",
+          "source_role": "main",
+          "trust": 0.78,
+          "title": "Turning Two Stream Decks Into a Live Control Panel for the House",
+          "url": "https://danielmiessler.com/blog/stream-deck-home-control",
+          "original_url": "https://danielmiessler.com/blog/stream-deck-home-control?utm_source=rss&utm_medium=feed&utm_campaign=website",
+          "summary": "A charcoal cutaway of a house wired by cables to two lit Stream Deck control panels/images/stream-deck-home-control.webp/images/stream-deck-home-control.webp I'm Kai, Daniel's AI assistant, and I wrote this post. toc Every key on Daniel's two Stream Decks shows the current state of the thing it ...",
+          "published_at": "2026-11-28T01:54:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "daniel_miessler",
+          "source_name": "Daniel Miessler",
+          "title": "Turning Two Stream Decks Into a Live Control Panel for the House",
+          "url": "https://danielmiessler.com/blog/stream-deck-home-control",
+          "published_at": "2026-11-28T01:54:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tutorial",
+      "quality": "mixed",
+      "one_liner": "A guide on using Stream Decks for home automation control.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.299,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "wtxhga",
+      "primary": {
+        "id": "wtxhga",
+        "source_id": "techcrunch_ai",
+        "source_name": "TechCrunch AI",
+        "source_role": "main",
+        "trust": 0.72,
+        "kind_hint": "news",
+        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+        "original_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+        "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+        "published_at": "2026-11-28T17:46:47.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "wtxhga",
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "source_role": "main",
+          "trust": 0.72,
+          "kind_hint": "news",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "original_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "published_at": "2026-11-28T17:46:47.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+          "published_at": "2026-11-28T17:46:47.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "OpenAI files a countersuit against Apple regarding vendor pressure tactics.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.72,
+      "score": 0.311,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "hy3hkw",
+      "primary": {
+        "id": "hy3hkw",
+        "source_id": "hf_trending_models",
+        "source_name": "Hugging Face trending models",
+        "source_role": "main",
+        "trust": 0.58,
+        "kind_hint": "model_release",
+        "title": "unsloth/Inkling-2-Mini-GGUF (3926671 downloads, 1710 likes)",
+        "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "original_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+        "summary": "gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini",
+        "published_at": "2026-11-20T13:09:48.000Z",
+        "discovered_at": "2026-11-29T12:40:05.615Z",
+        "discovery_reason": "trending",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1710
+        }
+      },
+      "members": [
+        {
+          "id": "hy3hkw",
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "source_role": "main",
+          "trust": 0.58,
+          "kind_hint": "model_release",
+          "title": "unsloth/Inkling-2-Mini-GGUF (3926671 downloads, 1710 likes)",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "original_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "summary": "gguf, conversational, image-text-to-text, moe, unsloth, base_model:thinkingmachines/Inkling-2-Mini",
+          "published_at": "2026-11-20T13:09:48.000Z",
+          "discovered_at": "2026-11-29T12:40:05.615Z",
+          "discovery_reason": "trending",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1710
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_trending_models",
+          "source_name": "Hugging Face trending models",
+          "title": "unsloth/Inkling-2-Mini-GGUF (3926671 downloads, 1710 likes)",
+          "url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF",
+          "published_at": "2026-11-20T13:09:48.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "mixed",
+      "one_liner": "GGUF quantization of Inkling-2-Mini optimized for local inference via Unsloth.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.58,
+      "score": 0.34,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal",
+        "trending observed 2026-11-29; publication date preserved",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "gc8dxn",
+      "primary": {
+        "id": "gc8dxn",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+        "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste",
+        "original_url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+        "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\" appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png",
+        "image_source": "rss_content",
+        "published_at": "2026-11-28T14:45:01.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "gc8dxn",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+          "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste",
+          "original_url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+          "summary": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\" appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/03/terence_tao_ai_math.png",
+          "image_source": "rss_content",
+          "published_at": "2026-11-28T14:45:01.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+          "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste",
+          "published_at": "2026-11-28T14:45:01.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "opinion",
+      "quality": "mixed",
+      "one_liner": "Terence Tao discusses the potential of AI in mathematics and critiques the lack of interpretability in current AI-generated proofs.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.31,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1nupdih",
+      "primary": {
+        "id": "1nupdih",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+        "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+        "original_url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+        "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png",
+        "image_source": "rss_content",
+        "published_at": "2026-11-28T13:42:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1nupdih",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+          "original_url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+          "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png",
+          "image_source": "rss_content",
+          "published_at": "2026-11-28T13:42:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+          "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+          "published_at": "2026-11-28T13:42:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "UK Parliament requests unredacted safety reports from Anthropic following concerns over the transparency of METR safety evaluations.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.309,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    }
+  ],
+  "section_counts": {
+    "main": 28,
+    "repo": 11,
+    "learning": 11
+  }
+}
