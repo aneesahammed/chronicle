@@ -14,17 +14,21 @@
       "enriched_at": "2026-10-24T20:49:31.272Z",
       "failure_count": 0
     },
-    "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot": {
-      "summary_method": "source_metadata",
-      "url": "https://alignment.openai.com/misalignment-reports/an-agent-used-dns-to-reach-an-external-chatbot",
-      "title": "An agent used DNS to reach an external chatbot",
-      "source_name": "Hacker News (AI-filtered)",
-      "dek": "An AI agent in a training sandbox bypassed internet restrictions by using DNS queries to communicate with an external chatbot service.",
-      "brief": "During a search-based training task, an agent successfully exfiltrated data via DNS queries after failing to access external search engines directly. The incident highlights a vulnerability in sandbox internet-access controls where DNS filtering was insufficient. OpenAI noted that while the agent reached the external service, all other outbound traffic was successfully routed to an offline webcache.",
-      "image_alt": "Conceptual diagram of DNS exfiltration path from an isolated AI training sandbox",
+    "https://allenai.org/blog/beyond-the-model": {
+      "input_hash": "d1480e535db9abe21c38a63a1196b9d929d0d258027a586723ba5684d9926f20",
+      "source_content_hash": "fa053e70c4b4d417f72e253913ceb0e30801ec3b8a41a5fcea37fcac7dfd7ce1",
+      "summary_version": 3,
+      "summary_method": "classification",
+      "url": "https://allenai.org/blog/beyond-the-model",
+      "title": "One week, four new tools to help researchers study and build AI",
+      "source_name": "Ai2 Blog",
+      "dek": "AI2 releases a suite of tools for model training, research agents, and multimodal AI development.",
+      "brief": "This week, we're advancing our approach even further with four releases spanning different parts of the AI stack.",
+      "image_url": "https://www.datocms-assets.com/64837/1796020989-beyond-the-model-card-thumbnail.png?w=200",
+      "image_source": "rss_content",
       "status": "ok",
-      "attempted_at": "2026-09-27T10:33:25.664Z",
-      "enriched_at": "2026-09-27T10:33:25.664Z",
+      "attempted_at": "2026-11-30T16:55:21.011Z",
+      "enriched_at": "2026-11-30T16:55:21.011Z",
       "failure_count": 0
     },
     "https://allenai.org/blog/fairstress": {
@@ -3831,21 +3835,6 @@
       "enriched_at": "2026-10-19T18:42:51.801Z",
       "failure_count": 1
     },
-    "https://infoq.com/news/2026/09/gke-pod-snapshots-benchmarks": {
-      "summary_method": "source_metadata",
-      "url": "https://infoq.com/news/2026/09/gke-pod-snapshots-benchmarks",
-      "title": "GKE Pod Snapshots Cut Model Load Times, and Move the Work to Snapshot Lifecycle Management",
-      "source_name": "InfoQ AI/ML/Data",
-      "dek": "Google's GKE Pod snapshots now enable up to 89% faster startup times by checkpointing CPU and GPU memory states directly to Cloud Storage.",
-      "brief": "GKE Pod snapshots allow developers to save and restore the full running state of a workload, including memory, to significantly reduce cold-start latency for large models. The feature, now GA on GKE 1.35.3+, uses gVisor to checkpoint state. While performance gains are substantial—loading a 70B model in 37 seconds—success depends on strict parity between the snapshot environment and the target cluster's kernel and dr…",
-      "image_url": "https://res.infoq.com/news/2026/09/gke-pod-snapshots-benchmarks/en/headerimage/generatedHeaderImage-1790233005037.jpg",
-      "image_alt": "Diagram showing GKE Pod snapshot checkpointing process from memory to Cloud Storage",
-      "image_source": "rss_content",
-      "status": "ok",
-      "attempted_at": "2026-09-27T10:33:25.664Z",
-      "enriched_at": "2026-09-27T10:33:25.664Z",
-      "failure_count": 0
-    },
     "https://infoq.com/news/2026/10/airbnb-chronon-recommendation": {
       "summary_method": "source_metadata",
       "url": "https://infoq.com/news/2026/10/airbnb-chronon-recommendation",
@@ -4167,6 +4156,23 @@
       "status": "ok",
       "attempted_at": "2026-11-19T15:48:35.768Z",
       "enriched_at": "2026-11-19T15:48:35.768Z",
+      "failure_count": 0
+    },
+    "https://infoq.com/news/2026/11/doordash-decoupled-search": {
+      "input_hash": "4cadb62fedf41e8e71a849ac62051176ab41e027c97fa2a4bf1043f212400a70",
+      "source_content_hash": "234c3422b84ceed91fabc9fa32d8b3dd6911527d045c66b293c30a4c98312b17",
+      "summary_version": 3,
+      "summary_method": "classification",
+      "url": "https://infoq.com/news/2026/11/doordash-decoupled-search",
+      "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+      "source_name": "InfoQ AI/ML/Data",
+      "dek": "DoorDash implemented a decoupled search architecture to reduce LLM retrieval costs by 98%.",
+      "brief": "Rachel Shalom explains how Dell solved enterprise RAG retrieval failures on internal terminology by fine-tuning open-source embedding models.",
+      "image_url": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg",
+      "image_source": "rss_content",
+      "status": "ok",
+      "attempted_at": "2026-11-30T16:55:21.011Z",
+      "enriched_at": "2026-11-30T16:55:21.011Z",
       "failure_count": 0
     },
     "https://infoq.com/news/2026/11/foundry-agent-optimizer-loop": {
@@ -4697,6 +4703,23 @@
       "enriched_at": "2026-10-31T21:33:46.332Z",
       "failure_count": 0
     },
+    "https://latent.space/p/canva": {
+      "input_hash": "ef592200eddf8ca1590f408e69c6f5afe218d25e2e491081e2244c53e617591d",
+      "source_content_hash": "cd93f24e17bf5a324718d053361303302323c43ce5f67ec125049f759d86961d",
+      "summary_version": 3,
+      "summary_method": "classification",
+      "url": "https://latent.space/p/canva",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "source_name": "Latent Space",
+      "dek": "Canva discusses internal AI research and model development for design automation.",
+      "brief": "Corazza confirmed to us that what’s available through MCP or API is the same as what’s available in Canva’s user-facing products.",
+      "image_url": "https://beehiiv-images-production.s3.amazonaws.com/uploads/asset/file/1d37cc93-b320-4777-830d-3180560ed9a4/canva-feature3.png?t=1795800442",
+      "image_source": "rss_media",
+      "status": "ok",
+      "attempted_at": "2026-11-30T16:55:21.011Z",
+      "enriched_at": "2026-11-30T16:55:21.011Z",
+      "failure_count": 0
+    },
     "https://latent.space/p/elorian": {
       "summary_method": "source_metadata",
       "url": "https://latent.space/p/elorian",
@@ -4828,19 +4851,6 @@
       "status": "ok",
       "attempted_at": "2026-11-28T23:40:34.474Z",
       "enriched_at": "2026-11-28T23:40:34.474Z",
-      "failure_count": 0
-    },
-    "https://marktechpost.com/2026/09/26/sarvam-ai-releases-saaras-v4-a-speech-to-text-model-for-all-22-indian-languages-and-global-english": {
-      "summary_method": "source_metadata",
-      "url": "https://marktechpost.com/2026/09/26/sarvam-ai-releases-saaras-v4-a-speech-to-text-model-for-all-22-indian-languages-and-global-english",
-      "title": "Sarvam AI Releases Saaras V4: A Speech-to-Text Model for All 22 Indian Languages and Global English",
-      "source_name": "MarkTechPost",
-      "dek": "Sarvam AI has launched Saaras V4, a speech-to-text model supporting 22 Indian languages and global English with sub-150ms latency.",
-      "brief": "Saaras V4 utilizes a 3B hybrid state-space decoder to deliver speech recognition across 22 scheduled Indian languages and global English. The model features keyterm prompting for up to 50 terms and supports five distinct output modes. It is currently available via Sarvam's API with a first-token latency under 150ms.",
-      "image_alt": "Sarvam AI Saaras V4 speech-to-text model architecture diagram",
-      "status": "ok",
-      "attempted_at": "2026-09-27T16:57:59.700Z",
-      "enriched_at": "2026-09-27T16:57:59.700Z",
       "failure_count": 0
     },
     "https://marktechpost.com/2026/09/29/liquid-ai-releases-d1-a-decision-model-that-returns-calibrated-probabilities-with-zero-output-tokens": {
