@@ -1,15 +1,15 @@
 {
-  "attempted_at": "2026-12-04T09:40:50.462Z",
+  "attempted_at": "2026-12-04T20:50:39.955Z",
   "selection_stats": {
-    "candidates": 11,
-    "reviewed": 11,
-    "selected": 11
+    "candidates": 10,
+    "reviewed": 10,
+    "selected": 10
   },
   "classification_counts": {
-    "deterministic": 11
+    "deterministic": 10
   },
-  "generated_at": "2026-12-04T09:40:50.462Z",
-  "last_successful_generated_at": "2026-12-04T09:40:50.462Z",
+  "generated_at": "2026-12-04T20:50:39.955Z",
+  "last_successful_generated_at": "2026-12-04T20:50:39.955Z",
   "refresh_status": "ok",
   "classification_mode": "deterministic",
   "window_hours": 720,
@@ -64,13 +64,13 @@
       "fetched_count": 3,
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "fresh_count": 2,
-      "stale_count": 1,
+      "fresh_count": 1,
+      "stale_count": 2,
       "evergreen_count": 0,
       "oldest_published_at": "2026-10-20T15:16:35.000Z",
       "newest_published_at": "2026-11-19T18:02:34.000Z",
-      "selected_count": 2,
-      "unique_selected_count": 2
+      "selected_count": 1,
+      "unique_selected_count": 1
     },
     {
       "id": "yt_google_deepmind",
@@ -78,7 +78,7 @@
       "status": "ok",
       "fetched_count": 0,
       "consecutive_failures": 0,
-      "consecutive_empty": 23,
+      "consecutive_empty": 24,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -136,7 +136,7 @@
       "status": "ok",
       "fetched_count": 2,
       "consecutive_failures": 0,
-      "consecutive_empty": 19,
+      "consecutive_empty": 20,
       "fresh_count": 0,
       "stale_count": 2,
       "evergreen_count": 0,
@@ -151,7 +151,7 @@
       "status": "ok",
       "fetched_count": 0,
       "consecutive_failures": 0,
-      "consecutive_empty": 51,
+      "consecutive_empty": 52,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -159,7 +159,7 @@
       "unique_selected_count": 0
     }
   ],
-  "count": 11,
+  "count": 10,
   "clusters": [
     {
       "id": "1a4bpi3",
@@ -266,15 +266,90 @@
       "one_liner": "You can call your dot to make changes to a Site while you’re on the go. We try it with a Site for booking courts and ask to see how it would look in dark mode. If you’d like to see the before and afte",
       "classification_method": "deterministic",
       "classification_reason": "Metadata evidence rules; not independently verified",
-      "novelty": 0.92,
-      "novelty_label": "high",
+      "novelty": 0,
+      "novelty_label": "familiar",
       "trust": 0.82,
-      "score": 0.888,
+      "score": 0.687,
       "why_this_surfaced": [
         "specific engineering subject or instructional task in source metadata",
-        "high novelty against the 30-day history",
-        "classified as concrete builder or research signal",
-        "fresh within the current refresh window"
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "wtasg1",
+      "primary": {
+        "id": "wtasg1",
+        "source_id": "yt_openai",
+        "source_name": "OpenAI YouTube",
+        "source_role": "learning",
+        "trust": 0.82,
+        "kind_hint": "video",
+        "title": "Build your first voice application with GPT-Live",
+        "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
+        "original_url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+        "summary": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/3-build-your-first-voice-application-with-gpt-live",
+        "image_url": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-04T02:50:20.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+          "video_id": "KNXW7mRK0WE"
+        }
+      },
+      "members": [
+        {
+          "id": "wtasg1",
+          "source_id": "yt_openai",
+          "source_name": "OpenAI YouTube",
+          "source_role": "learning",
+          "trust": 0.82,
+          "kind_hint": "video",
+          "title": "Build your first voice application with GPT-Live",
+          "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
+          "original_url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+          "summary": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live/3-build-your-first-voice-application-with-gpt-live",
+          "image_url": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-04T02:50:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+            "video_id": "KNXW7mRK0WE"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_openai",
+          "source_name": "OpenAI YouTube",
+          "title": "Build your first voice application with GPT-Live",
+          "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
+          "published_at": "2026-12-04T02:50:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser an",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.82,
+      "score": 0.674,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
       ],
       "builder_action": "Work through the instructional example; check the source description for prerequisites."
     },
@@ -343,92 +418,14 @@
       "one_liner": "Autonomous agents that run for hours to accomplish complex tasks need governance and controls outside the agent itself. The NVIDIA OpenShell Reference Architecture is a full-stack design for containin",
       "classification_method": "deterministic",
       "classification_reason": "Metadata evidence rules; not independently verified",
-      "novelty": 0.877,
-      "novelty_label": "high",
-      "trust": 0.78,
-      "score": 0.862,
-      "why_this_surfaced": [
-        "specific engineering subject or instructional task in source metadata",
-        "high novelty against the 30-day history",
-        "classified as concrete builder or research signal",
-        "fresh within the current refresh window"
-      ],
-      "builder_action": "Work through the instructional example; check the source description for prerequisites."
-    },
-    {
-      "id": "wtasg1",
-      "primary": {
-        "id": "wtasg1",
-        "source_id": "yt_openai",
-        "source_name": "OpenAI YouTube",
-        "source_role": "learning",
-        "trust": 0.82,
-        "kind_hint": "video",
-        "title": "Build your first voice application with GPT-Live",
-        "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
-        "original_url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
-        "summary": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#3-build-your-first-voice-application-with-gpt-live",
-        "image_url": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
-        "image_source": "youtube_thumbnail",
-        "published_at": "2026-12-04T02:50:20.000Z",
-        "published_at_source": "feed",
-        "date_confidence": "high",
-        "learning": {
-          "provider": "YouTube",
-          "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-          "video_id": "KNXW7mRK0WE"
-        }
-      },
-      "members": [
-        {
-          "id": "wtasg1",
-          "source_id": "yt_openai",
-          "source_name": "OpenAI YouTube",
-          "source_role": "learning",
-          "trust": 0.82,
-          "kind_hint": "video",
-          "title": "Build your first voice application with GPT-Live",
-          "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
-          "original_url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
-          "summary": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#3-build-your-first-voice-application-with-gpt-live",
-          "image_url": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
-          "image_source": "youtube_thumbnail",
-          "published_at": "2026-12-04T02:50:20.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high",
-          "learning": {
-            "provider": "YouTube",
-            "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
-            "video_id": "KNXW7mRK0WE"
-          }
-        }
-      ],
-      "source_trail": [
-        {
-          "source_id": "yt_openai",
-          "source_name": "OpenAI YouTube",
-          "title": "Build your first voice application with GPT-Live",
-          "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
-          "published_at": "2026-12-04T02:50:20.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high"
-        }
-      ],
-      "also_seen_on": [],
-      "kind": "video",
-      "quality": "signal",
-      "one_liner": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser an",
-      "classification_method": "deterministic",
-      "classification_reason": "Metadata evidence rules; not independently verified",
       "novelty": 0,
       "novelty_label": "familiar",
-      "trust": 0.82,
-      "score": 0.691,
+      "trust": 0.78,
+      "score": 0.671,
       "why_this_surfaced": [
         "specific engineering subject or instructional task in source metadata",
         "kept for context despite familiar coverage",
-        "classified as concrete builder or research signal",
-        "fresh within the current refresh window"
+        "classified as concrete builder or research signal"
       ],
       "builder_action": "Work through the instructional example; check the source description for prerequisites."
     },
@@ -495,82 +492,6 @@
       "kind": "video",
       "quality": "signal",
       "one_liner": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a t",
-      "classification_method": "deterministic",
-      "classification_reason": "Metadata evidence rules; not independently verified",
-      "novelty": 0,
-      "novelty_label": "familiar",
-      "trust": 0.78,
-      "score": 0.623,
-      "why_this_surfaced": [
-        "specific engineering subject or instructional task in source metadata",
-        "kept for context despite familiar coverage",
-        "classified as concrete builder or research signal"
-      ],
-      "builder_action": "Work through the instructional example; check the source description for prerequisites."
-    },
-    {
-      "id": "8h39y8",
-      "primary": {
-        "id": "8h39y8",
-        "source_id": "yt_deeplearning_ai",
-        "source_name": "DeepLearning.AI YouTube",
-        "source_role": "learning",
-        "trust": 0.78,
-        "kind_hint": "video",
-        "title": "Stop guessing how to fix your agent",
-        "url": "https://youtube.com/watch?v=5__Fm2TnPcU",
-        "original_url": "https://www.youtube.com/watch?v=5__Fm2TnPcU",
-        "summary": "Learn More: https://bit.ly/4ikf9L0 Traditional software tests confirm that your code is working, but fall short when it comes to testing agents. Evals allow you to measure an agent’s decisions and actions when its failures may not be obvious. In our new course, Evaluating and Improving Agentic Applications, built in partnership with Arize AI, you’ll take an agent through the full evaluation process, from reading its traces to improving it. Taught by Laurie Voss, Head of Developer Relations at Arize and co-founder of npm. In this course, you’ll learn how to: Read your agent’s traces to find rec",
-        "image_url": "https://i.ytimg.com/vi/5__Fm2TnPcU/hqdefault.jpg",
-        "image_source": "youtube_thumbnail",
-        "published_at": "2026-11-04T11:00:19.000Z",
-        "published_at_source": "feed",
-        "date_confidence": "high",
-        "learning": {
-          "provider": "YouTube",
-          "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-          "video_id": "5__Fm2TnPcU"
-        }
-      },
-      "members": [
-        {
-          "id": "8h39y8",
-          "source_id": "yt_deeplearning_ai",
-          "source_name": "DeepLearning.AI YouTube",
-          "source_role": "learning",
-          "trust": 0.78,
-          "kind_hint": "video",
-          "title": "Stop guessing how to fix your agent",
-          "url": "https://youtube.com/watch?v=5__Fm2TnPcU",
-          "original_url": "https://www.youtube.com/watch?v=5__Fm2TnPcU",
-          "summary": "Learn More: https://bit.ly/4ikf9L0 Traditional software tests confirm that your code is working, but fall short when it comes to testing agents. Evals allow you to measure an agent’s decisions and actions when its failures may not be obvious. In our new course, Evaluating and Improving Agentic Applications, built in partnership with Arize AI, you’ll take an agent through the full evaluation process, from reading its traces to improving it. Taught by Laurie Voss, Head of Developer Relations at Arize and co-founder of npm. In this course, you’ll learn how to: Read your agent’s traces to find rec",
-          "image_url": "https://i.ytimg.com/vi/5__Fm2TnPcU/hqdefault.jpg",
-          "image_source": "youtube_thumbnail",
-          "published_at": "2026-11-04T11:00:19.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high",
-          "learning": {
-            "provider": "YouTube",
-            "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-            "video_id": "5__Fm2TnPcU"
-          }
-        }
-      ],
-      "source_trail": [
-        {
-          "source_id": "yt_deeplearning_ai",
-          "source_name": "DeepLearning.AI YouTube",
-          "title": "Stop guessing how to fix your agent",
-          "url": "https://youtube.com/watch?v=5__Fm2TnPcU",
-          "published_at": "2026-11-04T11:00:19.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high"
-        }
-      ],
-      "also_seen_on": [],
-      "kind": "video",
-      "quality": "signal",
-      "one_liner": "Learn More: https://bit.ly/4ikf9L0 Traditional software tests confirm that your code is working, but fall short when it comes to testing agents. Evals allow you to measure an agent’s decisions and act",
       "classification_method": "deterministic",
       "classification_reason": "Metadata evidence rules; not independently verified",
       "novelty": 0,
@@ -763,7 +684,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-          "last_checked_at": "2026-12-04T09:40:50.462Z"
+          "last_checked_at": "2026-12-04T20:50:39.955Z"
         }
       },
       "members": [
@@ -792,7 +713,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-            "last_checked_at": "2026-12-04T09:40:50.462Z"
+            "last_checked_at": "2026-12-04T20:50:39.955Z"
           }
         }
       ],
@@ -851,7 +772,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-          "last_checked_at": "2026-12-04T09:40:50.462Z"
+          "last_checked_at": "2026-12-04T20:50:39.955Z"
         }
       },
       "members": [
@@ -880,7 +801,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-            "last_checked_at": "2026-12-04T09:40:50.462Z"
+            "last_checked_at": "2026-12-04T20:50:39.955Z"
           }
         }
       ],
@@ -939,7 +860,7 @@
           "compatibility_status": "historical",
           "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
           "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-          "last_checked_at": "2026-12-04T09:40:50.462Z"
+          "last_checked_at": "2026-12-04T20:50:39.955Z"
         }
       },
       "members": [
@@ -968,7 +889,7 @@
             "compatibility_status": "historical",
             "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
             "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-            "last_checked_at": "2026-12-04T09:40:50.462Z"
+            "last_checked_at": "2026-12-04T20:50:39.955Z"
           }
         }
       ],
@@ -1027,7 +948,7 @@
           "compatibility_status": "historical",
           "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
           "course_url": "https://course.fast.ai/",
-          "last_checked_at": "2026-12-04T09:40:50.462Z"
+          "last_checked_at": "2026-12-04T20:50:39.955Z"
         }
       },
       "members": [
@@ -1056,7 +977,7 @@
             "compatibility_status": "historical",
             "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
             "course_url": "https://course.fast.ai/",
-            "last_checked_at": "2026-12-04T09:40:50.462Z"
+            "last_checked_at": "2026-12-04T20:50:39.955Z"
           }
         }
       ],
