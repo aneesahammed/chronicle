@@ -1,15 +1,15 @@
 {
-  "attempted_at": "2026-12-03T15:03:01.045Z",
+  "attempted_at": "2026-12-04T04:53:57.268Z",
   "selection_stats": {
-    "candidates": 8,
-    "reviewed": 8,
-    "selected": 8
+    "candidates": 9,
+    "reviewed": 9,
+    "selected": 9
   },
   "classification_counts": {
-    "deterministic": 8
+    "deterministic": 9
   },
-  "generated_at": "2026-12-03T15:03:01.045Z",
-  "last_successful_generated_at": "2026-12-03T15:03:01.045Z",
+  "generated_at": "2026-12-04T04:53:57.268Z",
+  "last_successful_generated_at": "2026-12-04T04:53:57.268Z",
   "refresh_status": "ok",
   "classification_mode": "deterministic",
   "window_hours": 720,
@@ -78,7 +78,7 @@
       "status": "ok",
       "fetched_count": 0,
       "consecutive_failures": 0,
-      "consecutive_empty": 21,
+      "consecutive_empty": 22,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -89,14 +89,16 @@
       "id": "yt_openai",
       "name": "OpenAI YouTube",
       "status": "ok",
-      "fetched_count": 0,
+      "fetched_count": 1,
       "consecutive_failures": 0,
-      "consecutive_empty": 2,
-      "fresh_count": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
       "stale_count": 0,
       "evergreen_count": 0,
-      "selected_count": 0,
-      "unique_selected_count": 0
+      "oldest_published_at": "2026-12-04T02:50:20.000Z",
+      "newest_published_at": "2026-12-04T02:50:20.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
     },
     {
       "id": "yt_nvidia_developer",
@@ -134,7 +136,7 @@
       "status": "ok",
       "fetched_count": 2,
       "consecutive_failures": 0,
-      "consecutive_empty": 17,
+      "consecutive_empty": 18,
       "fresh_count": 0,
       "stale_count": 2,
       "evergreen_count": 0,
@@ -149,7 +151,7 @@
       "status": "ok",
       "fetched_count": 0,
       "consecutive_failures": 0,
-      "consecutive_empty": 49,
+      "consecutive_empty": 50,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -157,8 +159,85 @@
       "unique_selected_count": 0
     }
   ],
-  "count": 8,
+  "count": 9,
   "clusters": [
+    {
+      "id": "wtasg1",
+      "primary": {
+        "id": "wtasg1",
+        "source_id": "yt_openai",
+        "source_name": "OpenAI YouTube",
+        "source_role": "learning",
+        "trust": 0.82,
+        "kind_hint": "video",
+        "title": "Build your first voice application with GPT-Live",
+        "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
+        "original_url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+        "summary": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#3-build-your-first-voice-application-with-gpt-live",
+        "image_url": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-04T02:50:20.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+          "video_id": "KNXW7mRK0WE"
+        }
+      },
+      "members": [
+        {
+          "id": "wtasg1",
+          "source_id": "yt_openai",
+          "source_name": "OpenAI YouTube",
+          "source_role": "learning",
+          "trust": 0.82,
+          "kind_hint": "video",
+          "title": "Build your first voice application with GPT-Live",
+          "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
+          "original_url": "https://www.youtube.com/watch?v=KNXW7mRK0WE",
+          "summary": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser and application server to GPT-Live. 00:00 Streaming audio 00:40 WebSocket and WebRTC 01:49 WebRTC connection walkthrough 04:08 Sideband connection Explore the full course and try this lesson’s interactive tutorial. https://developers.openai.com/api/training/gpt-live#3-build-your-first-voice-application-with-gpt-live",
+          "image_url": "https://i.ytimg.com/vi/KNXW7mRK0WE/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-04T02:50:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCXZCJLdBC09xxGZ6gcdrc6A",
+            "video_id": "KNXW7mRK0WE"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_openai",
+          "source_name": "OpenAI YouTube",
+          "title": "Build your first voice application with GPT-Live",
+          "url": "https://youtube.com/watch?v=KNXW7mRK0WE",
+          "published_at": "2026-12-04T02:50:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "In this lesson, we’ll build our first voice application with GPT-Live. We’ll start with how live audio streams over a connection, compare WebSocket and WebRTC, and walk through connecting a browser an",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0.939,
+      "novelty_label": "high",
+      "trust": 0.82,
+      "score": 0.885,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
     {
       "id": "1dbs173",
       "primary": {
@@ -490,7 +569,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-          "last_checked_at": "2026-12-03T15:03:01.045Z"
+          "last_checked_at": "2026-12-04T04:53:57.268Z"
         }
       },
       "members": [
@@ -519,7 +598,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-            "last_checked_at": "2026-12-03T15:03:01.045Z"
+            "last_checked_at": "2026-12-04T04:53:57.268Z"
           }
         }
       ],
@@ -578,7 +657,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-          "last_checked_at": "2026-12-03T15:03:01.045Z"
+          "last_checked_at": "2026-12-04T04:53:57.268Z"
         }
       },
       "members": [
@@ -607,7 +686,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-            "last_checked_at": "2026-12-03T15:03:01.045Z"
+            "last_checked_at": "2026-12-04T04:53:57.268Z"
           }
         }
       ],
@@ -666,7 +745,7 @@
           "compatibility_status": "historical",
           "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
           "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-          "last_checked_at": "2026-12-03T15:03:01.045Z"
+          "last_checked_at": "2026-12-04T04:53:57.268Z"
         }
       },
       "members": [
@@ -695,7 +774,7 @@
             "compatibility_status": "historical",
             "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
             "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-            "last_checked_at": "2026-12-03T15:03:01.045Z"
+            "last_checked_at": "2026-12-04T04:53:57.268Z"
           }
         }
       ],
@@ -754,7 +833,7 @@
           "compatibility_status": "historical",
           "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
           "course_url": "https://course.fast.ai/",
-          "last_checked_at": "2026-12-03T15:03:01.045Z"
+          "last_checked_at": "2026-12-04T04:53:57.268Z"
         }
       },
       "members": [
@@ -783,7 +862,7 @@
             "compatibility_status": "historical",
             "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
             "course_url": "https://course.fast.ai/",
-            "last_checked_at": "2026-12-03T15:03:01.045Z"
+            "last_checked_at": "2026-12-04T04:53:57.268Z"
           }
         }
       ],
