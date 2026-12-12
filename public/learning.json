@@ -1,22 +1,38 @@
 {
-  "attempted_at": "2026-12-11T21:58:17.594Z",
+  "attempted_at": "2026-12-12T06:14:29.290Z",
   "selection_stats": {
-    "candidates": 9,
-    "reviewed": 9,
-    "selected": 9
+    "candidates": 6,
+    "reviewed": 6,
+    "selected": 6
   },
   "classification_counts": {
-    "deterministic": 9
+    "deterministic": 6
   },
-  "generated_at": "2026-12-11T21:58:17.594Z",
-  "last_successful_generated_at": "2026-12-11T21:58:17.594Z",
-  "refresh_status": "ok",
+  "generated_at": "2026-12-12T06:14:29.290Z",
+  "last_successful_generated_at": "2026-12-12T06:14:29.290Z",
+  "refresh_status": "partial",
   "classification_mode": "deterministic",
   "window_hours": 720,
   "source_total": 10,
-  "source_ok": 10,
-  "source_failed": 0,
-  "failed_sources": [],
+  "source_ok": 7,
+  "source_failed": 3,
+  "failed_sources": [
+    {
+      "id": "yt_deeplearning_ai",
+      "name": "DeepLearning.AI YouTube",
+      "message": "HTTP 503"
+    },
+    {
+      "id": "yt_nvidia_developer",
+      "name": "NVIDIA Developer YouTube",
+      "message": "HTTP 503"
+    },
+    {
+      "id": "yt_microsoft_365_developer",
+      "name": "Microsoft 365 Developer YouTube",
+      "message": "HTTP 503"
+    }
+  ],
   "source_health": [
     {
       "id": "learn_huggingface",
@@ -60,17 +76,16 @@
     {
       "id": "yt_deeplearning_ai",
       "name": "DeepLearning.AI YouTube",
-      "status": "ok",
-      "fetched_count": 3,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "fetched_count": 0,
+      "message": "HTTP 503",
+      "consecutive_failures": 1,
       "consecutive_empty": 0,
-      "fresh_count": 1,
-      "stale_count": 2,
+      "fresh_count": 0,
+      "stale_count": 0,
       "evergreen_count": 0,
-      "oldest_published_at": "2026-10-20T15:16:35.000Z",
-      "newest_published_at": "2026-11-19T18:02:34.000Z",
-      "selected_count": 1,
-      "unique_selected_count": 1
+      "selected_count": 0,
+      "unique_selected_count": 0
     },
     {
       "id": "yt_google_deepmind",
@@ -78,7 +93,7 @@
       "status": "ok",
       "fetched_count": 0,
       "consecutive_failures": 0,
-      "consecutive_empty": 45,
+      "consecutive_empty": 46,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -103,17 +118,16 @@
     {
       "id": "yt_nvidia_developer",
       "name": "NVIDIA Developer YouTube",
-      "status": "ok",
-      "fetched_count": 2,
-      "consecutive_failures": 0,
+      "status": "failed",
+      "fetched_count": 0,
+      "message": "HTTP 503",
+      "consecutive_failures": 1,
       "consecutive_empty": 0,
-      "fresh_count": 2,
+      "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
-      "oldest_published_at": "2026-12-07T12:40:05.000Z",
-      "newest_published_at": "2026-12-09T07:00:46.000Z",
-      "selected_count": 2,
-      "unique_selected_count": 2
+      "selected_count": 0,
+      "unique_selected_count": 0
     },
     {
       "id": "yt_huggingface",
@@ -136,7 +150,7 @@
       "status": "ok",
       "fetched_count": 0,
       "consecutive_failures": 0,
-      "consecutive_empty": 41,
+      "consecutive_empty": 42,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -146,10 +160,11 @@
     {
       "id": "yt_microsoft_365_developer",
       "name": "Microsoft 365 Developer YouTube",
-      "status": "ok",
+      "status": "failed",
       "fetched_count": 0,
-      "consecutive_failures": 0,
-      "consecutive_empty": 73,
+      "message": "HTTP 503",
+      "consecutive_failures": 1,
+      "consecutive_empty": 0,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -157,7 +172,7 @@
       "unique_selected_count": 0
     }
   ],
-  "count": 9,
+  "count": 6,
   "clusters": [
     {
       "id": "1xh8llw",
@@ -228,234 +243,6 @@
       "novelty_label": "familiar",
       "trust": 0.82,
       "score": 0.631,
-      "why_this_surfaced": [
-        "specific engineering subject or instructional task in source metadata",
-        "kept for context despite familiar coverage",
-        "classified as concrete builder or research signal"
-      ],
-      "builder_action": "Work through the instructional example; check the source description for prerequisites."
-    },
-    {
-      "id": "1dbs173",
-      "primary": {
-        "id": "1dbs173",
-        "source_id": "yt_deeplearning_ai",
-        "source_name": "DeepLearning.AI YouTube",
-        "source_role": "learning",
-        "trust": 0.78,
-        "kind_hint": "video",
-        "title": "Full Course: AI Coding Workflows From Cloud to Local",
-        "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
-        "original_url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
-        "summary": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in cloud, hybrid, and fully local setups. Take the quiz and earn your accomplishment here: https://bit.ly/3Uz1pmF You'll learn to: - Evaluate AI coding setups: the agent, the models, and where those models run - Split work across subagents and hand implementation to cheaper models - Rebuild your app in OpenCode with cloud models through OpenRouter - Run local mo",
-        "image_url": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hqdefault.jpg",
-        "image_source": "youtube_thumbnail",
-        "published_at": "2026-11-19T18:02:34.000Z",
-        "published_at_source": "feed",
-        "date_confidence": "high",
-        "learning": {
-          "provider": "YouTube",
-          "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-          "video_id": "H2tmNDX9FnQ"
-        }
-      },
-      "members": [
-        {
-          "id": "1dbs173",
-          "source_id": "yt_deeplearning_ai",
-          "source_name": "DeepLearning.AI YouTube",
-          "source_role": "learning",
-          "trust": 0.78,
-          "kind_hint": "video",
-          "title": "Full Course: AI Coding Workflows From Cloud to Local",
-          "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
-          "original_url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
-          "summary": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in cloud, hybrid, and fully local setups. Take the quiz and earn your accomplishment here: https://bit.ly/3Uz1pmF You'll learn to: - Evaluate AI coding setups: the agent, the models, and where those models run - Split work across subagents and hand implementation to cheaper models - Rebuild your app in OpenCode with cloud models through OpenRouter - Run local mo",
-          "image_url": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hqdefault.jpg",
-          "image_source": "youtube_thumbnail",
-          "published_at": "2026-11-19T18:02:34.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high",
-          "learning": {
-            "provider": "YouTube",
-            "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
-            "video_id": "H2tmNDX9FnQ"
-          }
-        }
-      ],
-      "source_trail": [
-        {
-          "source_id": "yt_deeplearning_ai",
-          "source_name": "DeepLearning.AI YouTube",
-          "title": "Full Course: AI Coding Workflows From Cloud to Local",
-          "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
-          "published_at": "2026-11-19T18:02:34.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high"
-        }
-      ],
-      "also_seen_on": [],
-      "kind": "video",
-      "quality": "signal",
-      "one_liner": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a t",
-      "classification_method": "deterministic",
-      "classification_reason": "Metadata evidence rules; not independently verified",
-      "novelty": 0,
-      "novelty_label": "familiar",
-      "trust": 0.78,
-      "score": 0.623,
-      "why_this_surfaced": [
-        "specific engineering subject or instructional task in source metadata",
-        "kept for context despite familiar coverage",
-        "classified as concrete builder or research signal"
-      ],
-      "builder_action": "Work through the instructional example; check the source description for prerequisites."
-    },
-    {
-      "id": "6wic2d",
-      "primary": {
-        "id": "6wic2d",
-        "source_id": "yt_nvidia_developer",
-        "source_name": "NVIDIA Developer YouTube",
-        "source_role": "learning",
-        "trust": 0.78,
-        "kind_hint": "video",
-        "title": "How to Secure AI Agents with OpenShell | Nemotron Labs",
-        "url": "https://youtube.com/watch?v=XzRPsWW4ROQ",
-        "original_url": "https://www.youtube.com/watch?v=XzRPsWW4ROQ",
-        "summary": "Autonomous agents that run for hours to accomplish complex tasks need governance and controls outside the agent itself. The NVIDIA OpenShell Reference Architecture is a full-stack design for containing, observing, and enforcing safe agents. In this livestream, the engineers behind OpenShell discuss what makes the reference architecture uniquely suited for securing fleets of agents across any infrastructure. It includes the OpenShell secure runtime, NVIDIA Vera CPUs, NVIDIA Sentry on BlueField-4 DPUs, and NVIDIA Vera Rubin GPUs. See it in action, live. What you’ll learn How the OpenShell Gatewa",
-        "image_url": "https://i.ytimg.com/vi/XzRPsWW4ROQ/hqdefault.jpg",
-        "image_source": "youtube_thumbnail",
-        "published_at": "2026-12-09T07:00:46.000Z",
-        "published_at_source": "feed",
-        "date_confidence": "high",
-        "learning": {
-          "provider": "YouTube",
-          "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
-          "video_id": "XzRPsWW4ROQ"
-        }
-      },
-      "members": [
-        {
-          "id": "6wic2d",
-          "source_id": "yt_nvidia_developer",
-          "source_name": "NVIDIA Developer YouTube",
-          "source_role": "learning",
-          "trust": 0.78,
-          "kind_hint": "video",
-          "title": "How to Secure AI Agents with OpenShell | Nemotron Labs",
-          "url": "https://youtube.com/watch?v=XzRPsWW4ROQ",
-          "original_url": "https://www.youtube.com/watch?v=XzRPsWW4ROQ",
-          "summary": "Autonomous agents that run for hours to accomplish complex tasks need governance and controls outside the agent itself. The NVIDIA OpenShell Reference Architecture is a full-stack design for containing, observing, and enforcing safe agents. In this livestream, the engineers behind OpenShell discuss what makes the reference architecture uniquely suited for securing fleets of agents across any infrastructure. It includes the OpenShell secure runtime, NVIDIA Vera CPUs, NVIDIA Sentry on BlueField-4 DPUs, and NVIDIA Vera Rubin GPUs. See it in action, live. What you’ll learn How the OpenShell Gatewa",
-          "image_url": "https://i.ytimg.com/vi/XzRPsWW4ROQ/hqdefault.jpg",
-          "image_source": "youtube_thumbnail",
-          "published_at": "2026-12-09T07:00:46.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high",
-          "learning": {
-            "provider": "YouTube",
-            "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
-            "video_id": "XzRPsWW4ROQ"
-          }
-        }
-      ],
-      "source_trail": [
-        {
-          "source_id": "yt_nvidia_developer",
-          "source_name": "NVIDIA Developer YouTube",
-          "title": "How to Secure AI Agents with OpenShell | Nemotron Labs",
-          "url": "https://youtube.com/watch?v=XzRPsWW4ROQ",
-          "published_at": "2026-12-09T07:00:46.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high"
-        }
-      ],
-      "also_seen_on": [],
-      "kind": "video",
-      "quality": "signal",
-      "one_liner": "Autonomous agents that run for hours to accomplish complex tasks need governance and controls outside the agent itself. The NVIDIA OpenShell Reference Architecture is a full-stack design for containin",
-      "classification_method": "deterministic",
-      "classification_reason": "Metadata evidence rules; not independently verified",
-      "novelty": 0,
-      "novelty_label": "familiar",
-      "trust": 0.78,
-      "score": 0.623,
-      "why_this_surfaced": [
-        "specific engineering subject or instructional task in source metadata",
-        "kept for context despite familiar coverage",
-        "classified as concrete builder or research signal"
-      ],
-      "builder_action": "Work through the instructional example; check the source description for prerequisites."
-    },
-    {
-      "id": "1depfsz",
-      "primary": {
-        "id": "1depfsz",
-        "source_id": "yt_nvidia_developer",
-        "source_name": "NVIDIA Developer YouTube",
-        "source_role": "learning",
-        "trust": 0.78,
-        "kind_hint": "video",
-        "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
-        "url": "https://youtube.com/watch?v=jiMTU8y0sJ8",
-        "original_url": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
-        "summary": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text, image, and video understanding. In this livestream, you’ll: Learn how CompactifAI profiles, compresses, and heals the model See where it fits for agentic, multimodal, and on-prem use cases Watch a live demo using Comet 60B. Comet 60B is open on Hugging Face in BF16, FP8, and NVFP4.",
-        "image_url": "https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg",
-        "image_source": "youtube_thumbnail",
-        "published_at": "2026-12-07T12:40:05.000Z",
-        "published_at_source": "feed",
-        "date_confidence": "high",
-        "learning": {
-          "provider": "YouTube",
-          "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
-          "video_id": "jiMTU8y0sJ8"
-        }
-      },
-      "members": [
-        {
-          "id": "1depfsz",
-          "source_id": "yt_nvidia_developer",
-          "source_name": "NVIDIA Developer YouTube",
-          "source_role": "learning",
-          "trust": 0.78,
-          "kind_hint": "video",
-          "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
-          "url": "https://youtube.com/watch?v=jiMTU8y0sJ8",
-          "original_url": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
-          "summary": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text, image, and video understanding. In this livestream, you’ll: Learn how CompactifAI profiles, compresses, and heals the model See where it fits for agentic, multimodal, and on-prem use cases Watch a live demo using Comet 60B. Comet 60B is open on Hugging Face in BF16, FP8, and NVFP4.",
-          "image_url": "https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg",
-          "image_source": "youtube_thumbnail",
-          "published_at": "2026-12-07T12:40:05.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high",
-          "learning": {
-            "provider": "YouTube",
-            "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
-            "video_id": "jiMTU8y0sJ8"
-          }
-        }
-      ],
-      "source_trail": [
-        {
-          "source_id": "yt_nvidia_developer",
-          "source_name": "NVIDIA Developer YouTube",
-          "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
-          "url": "https://youtube.com/watch?v=jiMTU8y0sJ8",
-          "published_at": "2026-12-07T12:40:05.000Z",
-          "published_at_source": "feed",
-          "date_confidence": "high"
-        }
-      ],
-      "also_seen_on": [],
-      "kind": "video",
-      "quality": "signal",
-      "one_liner": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text, image, and video understanding. In this ",
-      "classification_method": "deterministic",
-      "classification_reason": "Metadata evidence rules; not independently verified",
-      "novelty": 0,
-      "novelty_label": "familiar",
-      "trust": 0.78,
-      "score": 0.623,
       "why_this_surfaced": [
         "specific engineering subject or instructional task in source metadata",
         "kept for context despite familiar coverage",
@@ -566,7 +353,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-          "last_checked_at": "2026-12-11T21:58:17.594Z"
+          "last_checked_at": "2026-12-12T06:14:29.290Z"
         }
       },
       "members": [
@@ -595,7 +382,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-            "last_checked_at": "2026-12-11T21:58:17.594Z"
+            "last_checked_at": "2026-12-12T06:14:29.290Z"
           }
         }
       ],
@@ -654,7 +441,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-          "last_checked_at": "2026-12-11T21:58:17.594Z"
+          "last_checked_at": "2026-12-12T06:14:29.290Z"
         }
       },
       "members": [
@@ -683,7 +470,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-            "last_checked_at": "2026-12-11T21:58:17.594Z"
+            "last_checked_at": "2026-12-12T06:14:29.290Z"
           }
         }
       ],
@@ -742,7 +529,7 @@
           "compatibility_status": "historical",
           "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
           "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-          "last_checked_at": "2026-12-11T21:58:17.594Z"
+          "last_checked_at": "2026-12-12T06:14:29.290Z"
         }
       },
       "members": [
@@ -771,7 +558,7 @@
             "compatibility_status": "historical",
             "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
             "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-            "last_checked_at": "2026-12-11T21:58:17.594Z"
+            "last_checked_at": "2026-12-12T06:14:29.290Z"
           }
         }
       ],
@@ -830,7 +617,7 @@
           "compatibility_status": "historical",
           "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
           "course_url": "https://course.fast.ai/",
-          "last_checked_at": "2026-12-11T21:58:17.594Z"
+          "last_checked_at": "2026-12-12T06:14:29.290Z"
         }
       },
       "members": [
@@ -859,7 +646,7 @@
             "compatibility_status": "historical",
             "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
             "course_url": "https://course.fast.ai/",
-            "last_checked_at": "2026-12-11T21:58:17.594Z"
+            "last_checked_at": "2026-12-12T06:14:29.290Z"
           }
         }
       ],
