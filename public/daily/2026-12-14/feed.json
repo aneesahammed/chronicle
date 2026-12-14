@@ -1,0 +1,2984 @@
+{
+  "attempted_at": "2026-12-14T05:59:24.424Z",
+  "selection_stats": {
+    "candidates": 52,
+    "reviewed": 52,
+    "selected": 30
+  },
+  "classification_counts": {
+    "llm": 29,
+    "deterministic": 1
+  },
+  "generated_at": "2026-12-14T05:59:24.424Z",
+  "last_successful_generated_at": "2026-12-14T05:59:24.424Z",
+  "refresh_status": "partial",
+  "classification_mode": "llm",
+  "window_hours": 36,
+  "source_total": 52,
+  "source_ok": 50,
+  "source_failed": 2,
+  "failed_sources": [
+    {
+      "id": "cloudflare_ai_changelog",
+      "name": "Cloudflare AI Changelog",
+      "message": "Response too large"
+    },
+    {
+      "id": "fahd_mirza",
+      "name": "Fahd Mirza YouTube",
+      "message": "HTTP 503"
+    }
+  ],
+  "source_health": [
+    {
+      "id": "metr",
+      "name": "METR",
+      "status": "ok",
+      "fetched_count": 4,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 4,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-24T08:00:00.000Z",
+      "newest_published_at": "2026-12-11T08:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "arxiv_cl",
+      "name": "arXiv cs.CL",
+      "status": "ok",
+      "fetched_count": 3,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 3,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-14T05:00:00.000Z",
+      "newest_published_at": "2026-12-14T05:00:00.000Z",
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "arxiv_lg",
+      "name": "arXiv cs.LG",
+      "status": "ok",
+      "fetched_count": 3,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 3,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-14T05:00:00.000Z",
+      "newest_published_at": "2026-12-14T05:00:00.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "hf_papers",
+      "name": "Hugging Face Daily Papers",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 16,
+      "stale_count": 4,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-02T00:00:00.000Z",
+      "newest_published_at": "2026-12-11T00:00:00.000Z",
+      "selected_count": 12,
+      "unique_selected_count": 12
+    },
+    {
+      "id": "hf_trending_models",
+      "name": "Hugging Face trending models",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 20,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-23T07:55:24.000Z",
+      "newest_published_at": "2026-12-11T04:24:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 2,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-09T22:49:53.000Z",
+      "newest_published_at": "2026-12-13T23:45:15.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "martin_fowler",
+      "name": "Martin Fowler",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 18,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-29T14:28:00.000Z",
+      "newest_published_at": "2026-12-05T14:40:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "thoughtworks_insights",
+      "name": "Thoughtworks Insights",
+      "status": "ok",
+      "fetched_count": 4,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 4,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-03T00:00:00.000Z",
+      "newest_published_at": "2026-12-11T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "latent_space",
+      "name": "Latent Space",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 2,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-07T22:44:03.000Z",
+      "newest_published_at": "2026-12-12T04:30:34.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects (Lambert)",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-20T17:04:21.000Z",
+      "newest_published_at": "2026-12-11T14:29:50.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "import_ai",
+      "name": "Import AI (Jack Clark)",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 13,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-05T12:32:30.000Z",
+      "newest_published_at": "2026-12-07T14:02:45.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "eugene_yan",
+      "name": "Eugene Yan",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 105,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-09-14T00:00:00.000Z",
+      "newest_published_at": "2026-12-12T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "hamel",
+      "name": "Hamel Husain",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 105,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-10-01T07:00:00.000Z",
+      "newest_published_at": "2026-10-20T07:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "philschmid",
+      "name": "Philipp Schmid",
+      "status": "ok",
+      "fetched_count": 15,
+      "consecutive_failures": 0,
+      "consecutive_empty": 31,
+      "fresh_count": 0,
+      "stale_count": 15,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-06-25T00:00:00.000Z",
+      "newest_published_at": "2026-12-01T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "lilian_weng",
+      "name": "Lilian Weng",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 105,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2023-03-15T00:00:00.000Z",
+      "newest_published_at": "2026-07-04T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "chip_huyen",
+      "name": "Chip Huyen",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 105,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2023-06-07T00:00:00.000Z",
+      "newest_published_at": "2025-01-16T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "addy_osmani",
+      "name": "Addy Osmani",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 105,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-06T00:00:00.000Z",
+      "newest_published_at": "2026-09-14T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "daniel_miessler",
+      "name": "Daniel Miessler",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-22T23:15:00.000Z",
+      "newest_published_at": "2026-12-10T18:30:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "sean_goedecke",
+      "name": "Sean Goedecke",
+      "status": "ok",
+      "fetched_count": 4,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 3,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-23T00:00:00.000Z",
+      "newest_published_at": "2026-12-13T00:00:00.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 6,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-11T15:59:27.000Z",
+      "newest_published_at": "2026-12-13T21:51:05.000Z",
+      "selected_count": 3,
+      "unique_selected_count": 3
+    },
+    {
+      "id": "the_decoder",
+      "name": "The Decoder",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 7,
+      "stale_count": 3,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-12T12:20:45.000Z",
+      "newest_published_at": "2026-12-13T19:15:52.000Z",
+      "selected_count": 7,
+      "unique_selected_count": 7
+    },
+    {
+      "id": "mit_tech_review_ai",
+      "name": "MIT Technology Review AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-01T13:00:00.000Z",
+      "newest_published_at": "2026-12-11T18:23:07.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "ars_ai",
+      "name": "Ars Technica AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-07T19:02:43.000Z",
+      "newest_published_at": "2026-12-10T19:48:22.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "infoq_ai",
+      "name": "InfoQ AI/ML/Data",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-08T18:47:00.000Z",
+      "newest_published_at": "2026-12-11T12:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "stackoverflow_blog",
+      "name": "Stack Overflow Blog",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-03T23:07:14.000Z",
+      "newest_published_at": "2026-12-11T16:26:38.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "the_verge_ai",
+      "name": "The Verge AI",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-10T21:59:56.000Z",
+      "newest_published_at": "2026-12-12T19:13:02.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "wired_ai",
+      "name": "WIRED AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-09T22:45:59.000Z",
+      "newest_published_at": "2026-12-13T11:30:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "nine_to_five_google_ai",
+      "name": "9to5Google AI",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 105,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2017-08-08T14:44:01.000Z",
+      "newest_published_at": "2026-06-12T15:10:46.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "product_hunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "fetched_count": 4,
+      "consecutive_failures": 0,
+      "consecutive_empty": 2,
+      "fresh_count": 0,
+      "stale_count": 4,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-06T11:18:55.000Z",
+      "newest_published_at": "2026-12-12T06:51:14.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "hn_ai",
+      "name": "Hacker News (AI-filtered)",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-12T21:18:38.000Z",
+      "newest_published_at": "2026-12-12T21:18:38.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "hn_show_ai",
+      "name": "Show HN (AI-filtered)",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 1,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-12T01:34:36.000Z",
+      "newest_published_at": "2026-12-12T01:34:36.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "lobsters_ai",
+      "name": "Lobsters (AI tag)",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 20,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-13T08:37:31.000Z",
+      "newest_published_at": "2026-12-12T00:40:38.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-08T18:00:00.000Z",
+      "newest_published_at": "2026-12-11T19:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-18T21:35:43.000Z",
+      "newest_published_at": "2026-12-11T14:59:34.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 6,
+      "fresh_count": 0,
+      "stale_count": 12,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-02T00:00:00.000Z",
+      "newest_published_at": "2026-12-10T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 26,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-21T12:00:20.000Z",
+      "newest_published_at": "2026-12-03T15:33:25.386Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "google_research",
+      "name": "Google Research",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-20T23:30:30.000Z",
+      "newest_published_at": "2026-12-11T17:00:02.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "google_ai_keyword",
+      "name": "Google AI on Keyword",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-09T23:00:00.000Z",
+      "newest_published_at": "2026-12-11T17:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "meta_ai",
+      "name": "Meta AI Blog",
+      "status": "ok",
+      "fetched_count": 5,
+      "consecutive_failures": 0,
+      "consecutive_empty": 105,
+      "fresh_count": 0,
+      "stale_count": 5,
+      "evergreen_count": 0,
+      "oldest_published_at": "1970-01-01T00:00:00.000Z",
+      "newest_published_at": "2026-07-09T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "microsoft_research",
+      "name": "Microsoft Research",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-29T19:19:16.000Z",
+      "newest_published_at": "2026-12-11T02:00:19.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "azure_ai_blog",
+      "name": "Azure AI Blog",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 8,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-05T17:00:00.000Z",
+      "newest_published_at": "2026-12-09T18:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "aws_ml_blog",
+      "name": "AWS Machine Learning Blog",
+      "status": "ok",
+      "fetched_count": 11,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 11,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-08T21:36:23.000Z",
+      "newest_published_at": "2026-12-11T16:12:47.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "nvidia_developer_blog",
+      "name": "NVIDIA Developer Blog",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 3,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-03T17:56:44.000Z",
+      "newest_published_at": "2026-12-11T22:35:56.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cloudflare_ai_changelog",
+      "name": "Cloudflare AI Changelog",
+      "status": "failed",
+      "fetched_count": 0,
+      "message": "Response too large",
+      "consecutive_failures": 14,
+      "consecutive_empty": 0,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cohere_blog",
+      "name": "Cohere Blog",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 13,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-05-27T09:31:58.000Z",
+      "newest_published_at": "2026-12-07T21:57:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "ai2_blog",
+      "name": "Ai2 Blog",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 11,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-25T08:00:00.000Z",
+      "newest_published_at": "2026-12-08T08:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 14,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-19T00:00:00.000Z",
+      "newest_published_at": "2026-12-07T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-11T12:00:00.000Z",
+      "newest_published_at": "2026-12-10T14:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "weaviate",
+      "name": "Weaviate",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 6,
+      "fresh_count": 0,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-09-17T00:00:00.000Z",
+      "newest_published_at": "2026-12-10T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 102,
+      "fresh_count": 0,
+      "stale_count": 12,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-22T00:00:00.000Z",
+      "newest_published_at": "2026-10-29T12:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "fahd_mirza",
+      "name": "Fahd Mirza YouTube",
+      "status": "failed",
+      "fetched_count": 0,
+      "message": "HTTP 503",
+      "consecutive_failures": 1,
+      "consecutive_empty": 0,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "yt_nate_b_jones",
+      "name": "AI News & Strategy Daily",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-04T15:00:37.000Z",
+      "newest_published_at": "2026-12-13T17:00:19.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    }
+  ],
+  "top_news": [
+    {
+      "cluster_id": "1r2le13",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+      "source_name": "Simon Willison",
+      "published_at": "2026-12-13T23:45:15.000Z",
+      "kind": "tool",
+      "score": 0.778,
+      "dek": "A tool for automating video capture of browser-based workflows, useful for documentation and agent testing.",
+      "brief": "Pay me to send you less!",
+      "enrichment_status": "ok",
+      "enriched_at": "2026-12-14T05:59:24.424Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "987f900051a49207297e72f8c6e6a6ae3ae20449a32311c8b12baa87872c0de6"
+    },
+    {
+      "cluster_id": "1p3ps8o",
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "url": "https://arxiv.org/abs/2612.17348",
+      "source_name": "arXiv cs.CL",
+      "published_at": "2026-12-14T05:00:00.000Z",
+      "kind": "paper",
+      "score": 0.883,
+      "dek": "Identifies position bias in MetaTool Task2, showing that benchmark results are skewed by the placement of the correct tool.",
+      "brief": "Identifies position bias in MetaTool Task2, showing that benchmark results are skewed by the placement of the correct tool.",
+      "enrichment_status": "metadata_only",
+      "enriched_at": "2026-12-14T05:59:24.424Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "d7a83b749b0755016b992ea1a8c7a5d488405aed50e0239fd276464638608f3d"
+    },
+    {
+      "cluster_id": "149berv",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+      "source_name": "Hacker News (AI-filtered)",
+      "published_at": "2026-12-12T21:18:38Z",
+      "kind": "news",
+      "score": 0.605,
+      "dek": "Researchers used an AI agent to automate the extraction of HDCP 2.x master keys from firmware dumps of 303 monitor models.",
+      "brief": "The most important Tech stories, in your inbox.",
+      "enrichment_status": "ok",
+      "enriched_at": "2026-12-14T05:59:24.424Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "082d981f34f34dcac5fc643d291b3a26f822b879608562d3ed6cc82170be82be"
+    }
+  ],
+  "count": 30,
+  "clusters": [
+    {
+      "id": "1p3ps8o",
+      "primary": {
+        "id": "1p3ps8o",
+        "source_id": "arxiv_cl",
+        "source_name": "arXiv cs.CL",
+        "source_role": "main",
+        "trust": 0.9,
+        "kind_hint": "paper",
+        "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+        "url": "https://arxiv.org/abs/2612.17348",
+        "original_url": "https://arxiv.org/abs/2612.17348",
+        "summary": "Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way (Xu et al., 2026). If the answer never moves, the benchmark cannot distinguish a model that reads the request from one that always names the first candidate. Either would score well. We tested this by moving the correct tool through every list posit",
+        "published_at": "2026-12-14T05:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1p3ps8o",
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "source_role": "main",
+          "trust": 0.9,
+          "kind_hint": "paper",
+          "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+          "url": "https://arxiv.org/abs/2612.17348",
+          "original_url": "https://arxiv.org/abs/2612.17348",
+          "summary": "Tool selection asks a model to pick the tool that fits a user request, or to answer that none does. Every request passes through it before any work is done. MetaTool Task2 is a widely used benchmark for that decision. In every released row the correct tool is the first of ten candidates; GPQA Diamond has been reported to fix its answer the same way (Xu et al., 2026). If the answer never moves, the benchmark cannot distinguish a model that reads the request from one that always names the first candidate. Either would score well. We tested this by moving the correct tool through every list posit",
+          "published_at": "2026-12-14T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+          "url": "https://arxiv.org/abs/2612.17348",
+          "published_at": "2026-12-14T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Identifies position bias in MetaTool Task2, showing that benchmark results are skewed by the placement of the correct tool.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.839,
+      "novelty_label": "high",
+      "trust": 0.9,
+      "score": 0.883,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "3qdtqj",
+      "primary": {
+        "id": "3qdtqj",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+        "url": "https://arxiv.org/abs/2612.18627",
+        "original_url": "https://arxiv.org/abs/2612.18627",
+        "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 39
+        }
+      },
+      "members": [
+        {
+          "id": "3qdtqj",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+          "url": "https://arxiv.org/abs/2612.18627",
+          "original_url": "https://arxiv.org/abs/2612.18627",
+          "summary": "Robot-use agents (RUAs) built on large proprietary vision-language models (VLMs) generalize beyond specialist visuomotor policies, yet remain too slow for real-time control due to remote APIs, verbose chain-of-thought (CoT) code, and growing visual histories. Compact open-weight VLMs run far faster but lag sharply on manipulation, while direct training over unconstrained coding obscures what drives generalist control. We study the action-and-feedback layer between a VLM and robot hardware, termed the Agent-Robot Interface (ARI), and uncover a bias-variance trade-off. Missing primitives or closed-loop feedback cause approximation bias, whereas redundant APIs and unconstrained coding inflate finite-data learning variance. Balancing both reveals an inverted-U effect of ARIs favoring a Minimal-Complete ARI (Min ARI) regime near expressivity saturation. Within this regime, manipulation reduces to core primitives governed by semantic-spatial grounding, 3D relative motion, and closed-loop self-correction, enabling zero-shot transfer to unseen benchmarks and physical robots. Guided by these findings, we introduce Lento 1.0, an open-weight RUA built on Qwen3.8-27B at a concrete Min ARI via pure-simulation closed-loop SFT on 6.6k trajectories without RL or real-robot data. Lento internalizes all three capabilities without explicit CoT over compact structured inputs and outputs. At runtime, RUAInfer combines cloud and cloud-edge acceleration to cut turn-to-turn latency. Across eight simulation benchmarks spanning four seen and six unseen splits, six general multimodal benchmarks, and three physical robots covering cluttered manipulation, disturbance recovery, and unseen tasks such as Sudoku, Lento outperforms open-weight RUAs and approaches GPT-6 Astra while preserving general knowledge, achieving 0.89s network-excluded real-world end-to-end latency, over 10x faster than GPT-6 Astra.",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 39
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+          "url": "https://arxiv.org/abs/2612.18627",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Proposes Lento 1.0 to optimize real-time robot control using compact open-weight models and minimal interfaces.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.795,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.873,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1h7risl",
+      "primary": {
+        "id": "1h7risl",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+        "url": "https://arxiv.org/abs/2612.12533",
+        "original_url": "https://arxiv.org/abs/2612.12533",
+        "summary": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanilla GRPO assigns a uniform trajectory-level advantage across generated tokens, overlooking differences among necessary, redundant, and erroneous API calls. We introduce AnyTool-Agent, a two-stage framework that leverages API specifications and sandbox execution to address these challenges. API-Guided Compositional Synthesis constructs tasks bottom-up from target API combinations and existing environment entities. Expert trajectories that pass semantic verification provide supervised fine-tuning demonstrations, while their core API sequences, after successful replay in fresh sandboxes, provide verified references for reinforcement learning. Execution-Grounded Policy Optimization (EGPO) combines reference matching, deterministic execution feedback, and within-group scarcity weighting of reference APIs to score actions without additional model inference during RL. Centered action scores multiplicatively reweight the outcome advantage while preserving the sum of action-level advantages within each trajectory. On AppWorld, our synthesis method covers 2.4 times as many distinct APIs as random exploration at 800 retained tasks per method. Compared with an AppWorld adaptation of APIGen-MT, our method yields 2.16 times as many verified demonstrations per recorded token and, under matched demonstration counts and SFT budgets, improves SFT avg@4 by 10.26 percentage points. Across three backbones on AppWorld and two on BFCL multi-turn, EGPO improves avg@4 over vanilla GRPO by 2.53-6.60 and 3.81-7.38 percentage points, respectively, from matched SFT initializations.",
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 4
+        }
+      },
+      "members": [
+        {
+          "id": "1h7risl",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+          "url": "https://arxiv.org/abs/2612.12533",
+          "original_url": "https://arxiv.org/abs/2612.12533",
+          "summary": "Adapting tool-using agents to new API ecosystems presents two challenges. First, the scarcity of demonstrations involving unfamiliar APIs limits the initial policy's ability to generate successful trajectories. Under binary outcome rewards, GRPO assigns zero advantages when all rollouts in a group fail. Second, vanilla GRPO assigns a uniform trajectory-level advantage across generated tokens, overlooking differences among necessary, redundant, and erroneous API calls. We introduce AnyTool-Agent, a two-stage framework that leverages API specifications and sandbox execution to address these challenges. API-Guided Compositional Synthesis constructs tasks bottom-up from target API combinations and existing environment entities. Expert trajectories that pass semantic verification provide supervised fine-tuning demonstrations, while their core API sequences, after successful replay in fresh sandboxes, provide verified references for reinforcement learning. Execution-Grounded Policy Optimization (EGPO) combines reference matching, deterministic execution feedback, and within-group scarcity weighting of reference APIs to score actions without additional model inference during RL. Centered action scores multiplicatively reweight the outcome advantage while preserving the sum of action-level advantages within each trajectory. On AppWorld, our synthesis method covers 2.4 times as many distinct APIs as random exploration at 800 retained tasks per method. Compared with an AppWorld adaptation of APIGen-MT, our method yields 2.16 times as many verified demonstrations per recorded token and, under matched demonstration counts and SFT budgets, improves SFT avg@4 by 10.26 percentage points. Across three backbones on AppWorld and two on BFCL multi-turn, EGPO improves avg@4 over vanilla GRPO by 2.53-6.60 and 3.81-7.38 percentage points, respectively, from matched SFT initializations.",
+          "published_at": "2026-12-08T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 4
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "AnyTool-Agent: API-Guided Tool Use for Data-Scarce Ecosystems via Execution-Grounded Policy Optimization",
+          "url": "https://arxiv.org/abs/2612.12533",
+          "published_at": "2026-12-08T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Proposes execution-grounded policy optimization for tool-using agents in data-scarce API environments.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.819,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.869,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "5vb26i",
+      "primary": {
+        "id": "5vb26i",
+        "source_id": "arxiv_lg",
+        "source_name": "arXiv cs.LG",
+        "source_role": "main",
+        "trust": 0.9,
+        "kind_hint": "paper",
+        "title": "Physics-Based Machine Learning: Lecture Notes",
+        "url": "https://arxiv.org/abs/2612.17513",
+        "original_url": "https://arxiv.org/abs/2612.17513",
+        "summary": "These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model boundary value problem, the notes present the subregion, collocation, Galerkin and least-squares methods as different choices of test space, and compare the linear systems they produce, the regularity they demand and the norms in which they are optimal. Replacing the fixed basis with a neural network makes the approximation nonlinear in its parameter",
+        "published_at": "2026-12-14T05:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "5vb26i",
+          "source_id": "arxiv_lg",
+          "source_name": "arXiv cs.LG",
+          "source_role": "main",
+          "trust": 0.9,
+          "kind_hint": "paper",
+          "title": "Physics-Based Machine Learning: Lecture Notes",
+          "url": "https://arxiv.org/abs/2612.17513",
+          "original_url": "https://arxiv.org/abs/2612.17513",
+          "summary": "These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model boundary value problem, the notes present the subregion, collocation, Galerkin and least-squares methods as different choices of test space, and compare the linear systems they produce, the regularity they demand and the norms in which they are optimal. Replacing the fixed basis with a neural network makes the approximation nonlinear in its parameter",
+          "published_at": "2026-12-14T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "arxiv_lg",
+          "source_name": "arXiv cs.LG",
+          "title": "Physics-Based Machine Learning: Lecture Notes",
+          "url": "https://arxiv.org/abs/2612.17513",
+          "published_at": "2026-12-14T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tutorial",
+      "quality": "signal",
+      "one_liner": "Comprehensive lecture notes on physics-informed neural networks and neural operators derived from the method of weighted residuals.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.753,
+      "novelty_label": "high",
+      "trust": 0.9,
+      "score": 0.866,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "5jnkqi",
+      "primary": {
+        "id": "5jnkqi",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+        "url": "https://arxiv.org/abs/2612.15490",
+        "original_url": "https://arxiv.org/abs/2612.15490",
+        "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate answer generation in parallel on shared visual features, moving part of answer computation before triggering while maintaining continuous observation. A temporal notification module learns when to deliver these candidates through request-level sequence supervision, treating valid notification times for each event as alternatives while jointly constraining event coverage, response timing, and notification counts. We further introduce JIT-Respond and request fulfillment rate (RFR) to evaluate complete request fulfillment across single-occurrence, recurring-event, and no-event monitoring scenarios. On JIT-Respond, StreamJIT achieves an RFR of 38.96%, compared with 15.58% for its Qwen3-VL-4B-Instruct backbone baseline. This work highlights the effectiveness of duplex architecture for streaming video models, paving the way for future bounded-memory streaming systems.",
+        "published_at": "2026-12-09T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 20
+        }
+      },
+      "members": [
+        {
+          "id": "5jnkqi",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+          "url": "https://arxiv.org/abs/2612.15490",
+          "original_url": "https://arxiv.org/abs/2612.15490",
+          "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-in-Time), which decouples answer preparation from notification delivery to enable low-latency responses and accurate proactive notifications. Its duplex architecture advances perception and candidate answer generation in parallel on shared visual features, moving part of answer computation before triggering while maintaining continuous observation. A temporal notification module learns when to deliver these candidates through request-level sequence supervision, treating valid notification times for each event as alternatives while jointly constraining event coverage, response timing, and notification counts. We further introduce JIT-Respond and request fulfillment rate (RFR) to evaluate complete request fulfillment across single-occurrence, recurring-event, and no-event monitoring scenarios. On JIT-Respond, StreamJIT achieves an RFR of 38.96%, compared with 15.58% for its Qwen3-VL-4B-Instruct backbone baseline. This work highlights the effectiveness of duplex architecture for streaming video models, paving the way for future bounded-memory streaming systems.",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 20
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+          "url": "https://arxiv.org/abs/2612.15490",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces StreamJIT, a system for proactive video interaction that optimizes inference latency for event-triggered responses.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.717,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.855,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "degtm9",
+      "primary": {
+        "id": "degtm9",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+        "url": "https://arxiv.org/abs/2612.18324",
+        "original_url": "https://arxiv.org/abs/2612.18324",
+        "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4% and 9.1% in VStyle Overall, and 5.6% and 4.4% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 9
+        }
+      },
+      "members": [
+        {
+          "id": "degtm9",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+          "url": "https://arxiv.org/abs/2612.18324",
+          "original_url": "https://arxiv.org/abs/2612.18324",
+          "summary": "Large Audio Language Models (LALMs) must not only generate semantically correct responses but also produce natural, appropriate, and expressive speech. However, compared with specialized text-to-speech (TTS) models, current LALMs still lag in acoustic expressiveness. Transferring specialized TTS capabilities to LALMs is therefore an important direction for improving speech expressiveness. On-policy distillation (OPD) offers a promising approach to this transfer by leveraging teacher feedback on the student's outputs. However, conventional token-level OPD relies on compatible output representations between teacher and student models. Since LALMs and specialized TTS models often employ different speech tokenizers and codebook structures, directly matching their output distributions is challenging. We propose WaveRL, a reinforcement learning framework that uses waveforms as a common interface to distill expressive speech generation capabilities from specialized TTS models into LALMs without requiring shared speech vocabularies or explicit token alignment. Specifically, WaveRL decodes student-generated speech into waveforms and encodes them using a frozen TTS teacher. Given the response text and target expressive conditions, the teacher computes the candidate speech's conditional log likelihood as an acoustic reward. We combine this reward with semantic rewards and speech quality constraints, and employ Group Relative Policy Optimization (GRPO) to optimize the student policy. Experiments on Fun-Audio-Chat-8B and StepAudio2-mini show relative improvements of 8.4% and 9.1% in VStyle Overall, and 5.6% and 4.4% in EchoMind VES, respectively, over their respective base models. VoiceBench results further show that WaveRL largely preserves general speech understanding and interaction capabilities while improving speech expressiveness.",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 9
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "WaveRL: Reinforcement Learning for Expressive Speech Distillation in Large Audio Language Models",
+          "url": "https://arxiv.org/abs/2612.18324",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Uses reinforcement learning to improve speech expressiveness in large audio language models.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.728,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.854,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "15y6yff",
+      "primary": {
+        "id": "15y6yff",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+        "url": "https://arxiv.org/abs/2612.18043",
+        "original_url": "https://arxiv.org/abs/2612.18043",
+        "summary": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples recovery skill learning with adaptive practice generation. Starting from a frozen nominal assembly program, RePract uses laser inspection to identify geometric deviations and collect deployment failure records. These records guide the selection of simulation models whose rollouts reproduce the observed failure classes. Executing the nominal program from perturbed layouts in the selected models generates recovery states, with practice prioritizing those the current recovery program cannot solve. Independent coding agents refine candidate recovery programs, and held-out simulation states select the program for the next round. RePract then updates the practice generator: recovery gains in simulation and reductions in corresponding deployment failures jointly guide simulation model sampling, while remaining failure frequencies determine practice allocation. This practice to recover, learn to practice loop connects recovery improvement with adaptation of the experience used for subsequent learning. Across six precision assembly tasks, RePract achieves 71.7% success in sim-to-sim evaluation from Isaac Sim to MuJoCo, compared with 52.3% for the strongest baseline. On physical robots, one round of recovery practice achieves 8/10 successes on Gear Mesh Insertion and 10/10 on Dual-Shaft Cover Assembly.",
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 2
+        }
+      },
+      "members": [
+        {
+          "id": "15y6yff",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+          "url": "https://arxiv.org/abs/2612.18043",
+          "original_url": "https://arxiv.org/abs/2612.18043",
+          "summary": "Precision assembly can leave parts tilted or partially seated even when visual observations suggest success. Learning to recover requires practice that captures these physical failures and adapts to the robot's changing capabilities. We present RePract, a real-to-sim-to-real framework that couples recovery skill learning with adaptive practice generation. Starting from a frozen nominal assembly program, RePract uses laser inspection to identify geometric deviations and collect deployment failure records. These records guide the selection of simulation models whose rollouts reproduce the observed failure classes. Executing the nominal program from perturbed layouts in the selected models generates recovery states, with practice prioritizing those the current recovery program cannot solve. Independent coding agents refine candidate recovery programs, and held-out simulation states select the program for the next round. RePract then updates the practice generator: recovery gains in simulation and reductions in corresponding deployment failures jointly guide simulation model sampling, while remaining failure frequencies determine practice allocation. This practice to recover, learn to practice loop connects recovery improvement with adaptation of the experience used for subsequent learning. Across six precision assembly tasks, RePract achieves 71.7% success in sim-to-sim evaluation from Isaac Sim to MuJoCo, compared with 52.3% for the strongest baseline. On physical robots, one round of recovery practice achieves 8/10 successes on Gear Mesh Insertion and 10/10 on Dual-Shaft Cover Assembly.",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 2
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+          "url": "https://arxiv.org/abs/2612.18043",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces a real-to-sim-to-real framework for learning robotic assembly recovery through recursive practice.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.705,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.844,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1r2le13",
+      "primary": {
+        "id": "1r2le13",
+        "source_id": "simonw",
+        "source_name": "Simon Willison",
+        "source_role": "main",
+        "trust": 0.9,
+        "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+        "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+        "original_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+        "published_at": "2026-12-13T23:45:15.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1r2le13",
+          "source_id": "simonw",
+          "source_name": "Simon Willison",
+          "source_role": "main",
+          "trust": 0.9,
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+          "original_url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "published_at": "2026-12-13T23:45:15.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "simonw",
+          "source_name": "Simon Willison",
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video",
+          "published_at": "2026-12-13T23:45:15.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "signal",
+      "one_liner": "A tool for automating video capture of browser-based workflows, useful for documentation and agent testing.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.803,
+      "novelty_label": "high",
+      "trust": 0.9,
+      "score": 0.778,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1km0pes",
+      "primary": {
+        "id": "1km0pes",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+        "url": "https://arxiv.org/abs/2612.14598",
+        "original_url": "https://arxiv.org/abs/2612.14598",
+        "summary": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as interaction turns accumulate. We further analyze the causes of this degradation through controlled experiments, tracing it to unpruned drafter caches with rotary position gaps and past-image shifts in target hidden features. Based on these findings, we introduce VistaSpec, a lossless, retraining-free framework that manages agent history along two dimensions: drafter context and feature alignment. For drafter context, we propose Turn-Aware Context Compaction, which physically prunes distant turns from the draft cache into contiguous gap-free positions to bound latency and restore local attention. For feature alignment, we propose Visually Gated Feature Rectification, which gates a low-rank multi-depth residual on hidden-history target attention mass to realign shifted target features without environment labels. Experiments across three target architectures, seven drafters, and four long-horizon benchmarks show that VistaSpec eliminates trajectory erosion with exact greedy outputs, achieving up to 5.79x decode speedup over autoregressive decoding and 2.29x --2.86x over native drafters. Code is available at https://github.com/Senmo996/VistaSpec-official-code.",
+        "published_at": "2026-12-09T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1
+        }
+      },
+      "members": [
+        {
+          "id": "1km0pes",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+          "url": "https://arxiv.org/abs/2612.14598",
+          "original_url": "https://arxiv.org/abs/2612.14598",
+          "summary": "Recent works accelerate vision-language generation via speculative decoding with lightweight feature-level drafters. However, we find that directly applying existing drafters to long-horizon multimodal agents suffers from steady speedup erosion as interaction turns accumulate. We further analyze the causes of this degradation through controlled experiments, tracing it to unpruned drafter caches with rotary position gaps and past-image shifts in target hidden features. Based on these findings, we introduce VistaSpec, a lossless, retraining-free framework that manages agent history along two dimensions: drafter context and feature alignment. For drafter context, we propose Turn-Aware Context Compaction, which physically prunes distant turns from the draft cache into contiguous gap-free positions to bound latency and restore local attention. For feature alignment, we propose Visually Gated Feature Rectification, which gates a low-rank multi-depth residual on hidden-history target attention mass to realign shifted target features without environment labels. Experiments across three target architectures, seven drafters, and four long-horizon benchmarks show that VistaSpec eliminates trajectory erosion with exact greedy outputs, achieving up to 5.79x decode speedup over autoregressive decoding and 2.29x --2.86x over native drafters. Code is available at https://github.com/Senmo996/VistaSpec-official-code.",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "VistaSpec: Preventing Speculative Decoding Degradation in Long-Horizon Multimodal Agents",
+          "url": "https://arxiv.org/abs/2612.14598",
+          "published_at": "2026-12-09T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Addresses speedup degradation in speculative decoding for long-horizon multimodal agents.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.657,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.832,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1pdpdxn",
+      "primary": {
+        "id": "1pdpdxn",
+        "source_id": "arxiv_cl",
+        "source_name": "arXiv cs.CL",
+        "source_role": "main",
+        "trust": 0.9,
+        "kind_hint": "paper",
+        "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+        "url": "https://arxiv.org/abs/2612.17349",
+        "original_url": "https://arxiv.org/abs/2612.17349",
+        "summary": "Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instruction-tuned models (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, Gemma-2-9B) across four NLG tasks (summarisation, dialogue, data-to-text, simplification) and five quantization conditions (4-bit AWQ/GPTQ/GGUF, 2-bit GGUF, 16-bit baseline), measuring lexical accuracy (ROUGE), syntactic well-formedness (grammar error rate), factual consis",
+        "published_at": "2026-12-14T05:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1pdpdxn",
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "source_role": "main",
+          "trust": 0.9,
+          "kind_hint": "paper",
+          "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+          "url": "https://arxiv.org/abs/2612.17349",
+          "original_url": "https://arxiv.org/abs/2612.17349",
+          "summary": "Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation. We evaluate four instruction-tuned models (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, Gemma-2-9B) across four NLG tasks (summarisation, dialogue, data-to-text, simplification) and five quantization conditions (4-bit AWQ/GPTQ/GGUF, 2-bit GGUF, 16-bit baseline), measuring lexical accuracy (ROUGE), syntactic well-formedness (grammar error rate), factual consis",
+          "published_at": "2026-12-14T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+          "url": "https://arxiv.org/abs/2612.17349",
+          "published_at": "2026-12-14T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Analyzes how quantization affects specific linguistic capabilities differently, moving beyond aggregate perplexity metrics.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.779,
+      "novelty_label": "high",
+      "trust": 0.9,
+      "score": 0.751,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "v31bxa",
+      "primary": {
+        "id": "v31bxa",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+        "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+        "original_url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+        "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+        "image_source": "rss_content",
+        "published_at": "2026-12-13T15:08:42.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "v31bxa",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+          "original_url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+          "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png",
+          "image_source": "rss_content",
+          "published_at": "2026-12-13T15:08:42.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+          "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch",
+          "published_at": "2026-12-13T15:08:42.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Nvidia Research introduces Nanolize, an agent-based method for refactoring codebases with significant size reduction.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.663,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "14rjwxi",
+      "primary": {
+        "id": "14rjwxi",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+        "url": "https://arxiv.org/abs/2612.18985",
+        "original_url": "https://arxiv.org/abs/2612.18985",
+        "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 21
+        }
+      },
+      "members": [
+        {
+          "id": "14rjwxi",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+          "url": "https://arxiv.org/abs/2612.18985",
+          "original_url": "https://arxiv.org/abs/2612.18985",
+          "summary": "A realistic robot video does not tell a learner which actions were commanded or whether task success was verified. We build Echo-RoboWorld, a robotic data platform that adapts an action-conditioned video world model to head-camera views and projects synchronized end-effector targets into each view to guide both arms. Each audited H-pack pairs the complete generated clip with its original commanded actions and source provenance, without assigning a task success label. On shared WorldArena scenes, Echo-RoboWorld achieves higher aesthetic quality (AQ) and lower FID and FVD than open baselines conditioned on text and an initial frame. In ERWBench's motion-focused evaluation, it outperforms DreamDojo with an Overall score of 75.32 versus 58.79. To probe action following, we hold or reverse the commanded trajectory and generate counterfactual futures from the same initial frame. During continued world-action pretraining at a fixed update count, expanding Mixture-H from 10k to 982k distinct windows monotonically reduces held-out action loss from 0.02561 to 0.00781. In a RoboTwin fine-tuning pilot, replacing 20% of simulator head views raises clean Elo by +52 over simulator-only training, whereas larger quotas hurt clean performance despite gains under randomization. Together, these results point to a single world model as a data platform for both pretraining and task fine-tuning.",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 21
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+          "url": "https://arxiv.org/abs/2612.18985",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Presents a robotic data platform using action-conditioned video world models for generalist control.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.773,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.746,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1vm4bsa",
+      "primary": {
+        "id": "1vm4bsa",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "How decades of human management research could guide the design of AI agent teams",
+        "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
+        "original_url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+        "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+        "image_source": "rss_content",
+        "published_at": "2026-12-13T10:41:16.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1vm4bsa",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "How decades of human management research could guide the design of AI agent teams",
+          "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
+          "original_url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+          "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg",
+          "image_source": "rss_content",
+          "published_at": "2026-12-13T10:41:16.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "How decades of human management research could guide the design of AI agent teams",
+          "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams",
+          "published_at": "2026-12-13T10:41:16.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Stanford study shows applying organizational management principles to multi-agent systems improves problem-solving performance.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.657,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "gqxre2",
+      "primary": {
+        "id": "gqxre2",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+        "url": "https://arxiv.org/abs/2612.12662",
+        "original_url": "https://arxiv.org/abs/2612.12662",
+        "summary": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into pipeline failures. We introduce Vibrics, a unified framework that constructs request-specific rubrics from original requests and reference media and freezes them before examining candidates for scoring. A Judge Agent adaptively gathers evidence to assess criteria across rewritten prompts, available process traces, and generated videos. Video assessments yield Fulfillment (request satisfaction), Craft (visual quality), and their combined Utility. Informed by our analysis of human aesthetic preferences, the agent integrates criterion-level findings and audiovisual evidence into holistic judgments. Cross-stage assessments distinguish requirements lost during rewriting from those retained in the prompt but unrealized in the video. We construct Vibrics-Bench, crossing five prompt sources with five video generators across 240 open-ended requests covering 6,000 videos. Across 120 requests, Vibrics achieves 74.7% mean ordering accuracy against expert judgments. Human preferences extend beyond aggregate attribute ratings. Rubric-guided evaluation reduces repeated-score standard deviation from 0.48 to 0.13. Human and automatic evaluations reveal generator-dependent rewriting gains and larger average changes in Fulfillment than Craft. Finally, Vibrics-Refine uses criterion-level diagnoses to revise production plans and prompts, targeting unmet requirements while aiming to preserve successful elements. In five-way expert comparisons of regenerated videos, it achieves a first-place share of 54.4%, more than three times the 17.1% achieved by VISTA.",
+        "published_at": "2026-12-08T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 6
+        }
+      },
+      "members": [
+        {
+          "id": "gqxre2",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+          "url": "https://arxiv.org/abs/2612.12662",
+          "original_url": "https://arxiv.org/abs/2612.12662",
+          "summary": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering limited insight into pipeline failures. We introduce Vibrics, a unified framework that constructs request-specific rubrics from original requests and reference media and freezes them before examining candidates for scoring. A Judge Agent adaptively gathers evidence to assess criteria across rewritten prompts, available process traces, and generated videos. Video assessments yield Fulfillment (request satisfaction), Craft (visual quality), and their combined Utility. Informed by our analysis of human aesthetic preferences, the agent integrates criterion-level findings and audiovisual evidence into holistic judgments. Cross-stage assessments distinguish requirements lost during rewriting from those retained in the prompt but unrealized in the video. We construct Vibrics-Bench, crossing five prompt sources with five video generators across 240 open-ended requests covering 6,000 videos. Across 120 requests, Vibrics achieves 74.7% mean ordering accuracy against expert judgments. Human preferences extend beyond aggregate attribute ratings. Rubric-guided evaluation reduces repeated-score standard deviation from 0.48 to 0.13. Human and automatic evaluations reveal generator-dependent rewriting gains and larger average changes in Fulfillment than Craft. Finally, Vibrics-Refine uses criterion-level diagnoses to revise production plans and prompts, targeting unmet requirements while aiming to preserve successful elements. In five-way expert comparisons of regenerated videos, it achieves a first-place share of 54.4%, more than three times the 17.1% achieved by VISTA.",
+          "published_at": "2026-12-08T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 6
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+          "url": "https://arxiv.org/abs/2612.12662",
+          "published_at": "2026-12-08T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Provides a framework for evaluating and diagnosing video generation pipelines beyond final output quality.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.789,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.744,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1wqf96a",
+      "primary": {
+        "id": "1wqf96a",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+        "url": "https://arxiv.org/abs/2612.18167",
+        "original_url": "https://arxiv.org/abs/2612.18167",
+        "summary": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enabled large-scale, low-cost, and accurate end-to-end recognition of chemical structures in real-world literature, while E-SMILES has broadened the range of representable molecules and Markush structures. Nevertheless, substantial challenges remain at the boundaries of both representation and recognition. Complex stereochemical configurations often require interpretation beyond local atom--bond extraction, and intricate Markush structures can exceed the expressive capacity of existing representations. These cases also make training data increasingly difficult to annotate because conventional chemical drawing tools impose representational constraints, and tracing a source diagram does not necessarily recover its intended stereochemistry. We present MolParser-2-Evolving (abbreviated as MolParser-2-Evo), a self-evolving OCSR system that jointly advances molecular representation, training data, and recognition without additional human annotation. The system uses large-scale inference over scientific literature to identify challenging cases, guiding the evolution of E-SMILES and the iterative refinement of training data and models. This coupled process expands the space of encodable structures while improving recognition within it. MolParser-2-Evo aims to reduce reliance on manual annotation and drawing-tool development while advancing OCSR for complex stereochemical and Markush structures. API usage is documented on https://github.com/dptech-corp/MolParser#commercial-api.",
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1
+        }
+      },
+      "members": [
+        {
+          "id": "1wqf96a",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+          "url": "https://arxiv.org/abs/2612.18167",
+          "original_url": "https://arxiv.org/abs/2612.18167",
+          "summary": "The growing use of AI agents in scientific literature analysis increases the need for optical chemical structure recognition (OCSR) that reliably converts molecular diagrams into machine-readable representations. MolParser has enabled large-scale, low-cost, and accurate end-to-end recognition of chemical structures in real-world literature, while E-SMILES has broadened the range of representable molecules and Markush structures. Nevertheless, substantial challenges remain at the boundaries of both representation and recognition. Complex stereochemical configurations often require interpretation beyond local atom--bond extraction, and intricate Markush structures can exceed the expressive capacity of existing representations. These cases also make training data increasingly difficult to annotate because conventional chemical drawing tools impose representational constraints, and tracing a source diagram does not necessarily recover its intended stereochemistry. We present MolParser-2-Evolving (abbreviated as MolParser-2-Evo), a self-evolving OCSR system that jointly advances molecular representation, training data, and recognition without additional human annotation. The system uses large-scale inference over scientific literature to identify challenging cases, guiding the evolution of E-SMILES and the iterative refinement of training data and models. This coupled process expands the space of encodable structures while improving recognition within it. MolParser-2-Evo aims to reduce reliance on manual annotation and drawing-tool development while advancing OCSR for complex stereochemical and Markush structures. API usage is documented on https://github.com/dptech-corp/MolParser#commercial-api.",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "MolParser-2-Evolving: A Self-Evolving OCSR System without Human Annotation",
+          "url": "https://arxiv.org/abs/2612.18167",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces a self-evolving system for optical chemical structure recognition without human annotation.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.8,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.741,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "149berv",
+      "primary": {
+        "id": "149berv",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+        "original_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-12T21:18:38Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 519,
+          "comments": 178
+        }
+      },
+      "members": [
+        {
+          "id": "149berv",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+          "original_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-12T21:18:38Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 519,
+            "comments": 178
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models",
+          "published_at": "2026-12-12T21:18:38Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Researchers used an AI agent to automate the extraction of HDCP 2.x master keys from firmware dumps of 303 monitor models.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.808,
+      "novelty_label": "high",
+      "trust": 0.65,
+      "score": 0.605,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "132g1kg",
+      "primary": {
+        "id": "132g1kg",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+        "url": "https://arxiv.org/abs/2612.18943",
+        "original_url": "https://arxiv.org/abs/2612.18943",
+        "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. To support general image generation, we use latent-aligned RGB and RGBA VAEs, allowing a model trained in the RGB latent space to adopt the RGBA decoder without retraining. Building on this alignment, we propose Decoupled RGB--RGBA Post-Training: raster-centric reinforcement learning and transparency-aware continual training proceed separately, and on-policy distillation unifies their capabilities, preserving RGB quality gains without RGBA-specific rewards. For fast inference, we design a hybrid-granularity causal attention: textual tokens follow a token-level causal mask to preserve semantic coherence, while image tokens use a chunk-level causal mask, which allows the input images and editing instructions to be pre-computed once as a static KV cache and reused across all denoising steps, thereby reducing inference latency. For 1024x1024 generation with eight same-resolution reference images, this yields a 6.70x end-to-end speedup over the full-attention baseline. The resulting model delivers strong performance, ranking first among open-source models on both text-to-image and single-image editing in LMArena.",
+        "published_at": "2026-12-11T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 3
+        }
+      },
+      "members": [
+        {
+          "id": "132g1kg",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+          "url": "https://arxiv.org/abs/2612.18943",
+          "original_url": "https://arxiv.org/abs/2612.18943",
+          "summary": "Existing open image generation models excel in specific verticals such as text rendering, portraits, and aesthetics. Although proprietary models demonstrate preliminary general-purpose generation capability, their pipelines are opaque, often agentic, and computationally heavy. This leaves the open-source community in need of a general, fast, and strong foundation model. To this end, we present Qwen-Image-2.1, a foundation model that unifies text-to-image generation, single- and multi-image editing, and transparent image generation in a single framework. To support general image generation, we use latent-aligned RGB and RGBA VAEs, allowing a model trained in the RGB latent space to adopt the RGBA decoder without retraining. Building on this alignment, we propose Decoupled RGB--RGBA Post-Training: raster-centric reinforcement learning and transparency-aware continual training proceed separately, and on-policy distillation unifies their capabilities, preserving RGB quality gains without RGBA-specific rewards. For fast inference, we design a hybrid-granularity causal attention: textual tokens follow a token-level causal mask to preserve semantic coherence, while image tokens use a chunk-level causal mask, which allows the input images and editing instructions to be pre-computed once as a static KV cache and reused across all denoising steps, thereby reducing inference latency. For 1024x1024 generation with eight same-resolution reference images, this yields a 6.70x end-to-end speedup over the full-attention baseline. The resulting model delivers strong performance, ranking first among open-source models on both text-to-image and single-image editing in LMArena.",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 3
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+          "url": "https://arxiv.org/abs/2612.18943",
+          "published_at": "2026-12-11T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "model_release",
+      "quality": "signal",
+      "one_liner": "Release of Qwen-Image-2.1, an open-weights foundation model for general-purpose image generation.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.764,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.737,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Compare the reported performance conditions with your hardware and workload."
+    },
+    {
+      "id": "v9d56m",
+      "primary": {
+        "id": "v9d56m",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+        "url": "https://arxiv.org/abs/2612.03282",
+        "original_url": "https://arxiv.org/abs/2612.03282",
+        "summary": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models. Recent advances in continuous diffusion have leveraged semantic priors from pretrained visual encoders to improve generation quality, yet their potential remains underexploited in discrete diffusion. In this paper, we propose Intact Semantic Representation-Guided Discrete Diffusion (IRD), a framework that jointly generates semantic representations and reconstruction-oriented image latents, leveraging high-level semantic guidance while preserving low-level image details. We observe that vanilla joint modeling can predict meaningful semantic information even at early denoising stages, yet progressive unmasking in discrete diffusion retains only a subset of predicted tokens, preventing complete semantic information from being carried forward and hindering generation quality. To overcome the limitation of incomplete propagation, we introduce a dedicated self-conditioning mechanism, which reuses previous-step uncommitted predictions to provide intact semantic guidance throughout the denoising process. Experiments on class-conditional ImageNet 256x256 demonstrate that IRD achieves a state-of-the-art FID of 1.17 among discrete diffusion methods, delivering generation quality comparable to leading continuous diffusion models. Code will be publicly available at https://github.com/yuemingPAN/IRD.",
+        "published_at": "2026-12-02T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 4
+        }
+      },
+      "members": [
+        {
+          "id": "v9d56m",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+          "url": "https://arxiv.org/abs/2612.03282",
+          "original_url": "https://arxiv.org/abs/2612.03282",
+          "summary": "Discrete diffusion for visual generation offers a promising path toward unified multimodal modeling through its compatibility with language models and efficient parallel sampling. However, its image generation quality still lags behind continuous diffusion models. Recent advances in continuous diffusion have leveraged semantic priors from pretrained visual encoders to improve generation quality, yet their potential remains underexploited in discrete diffusion. In this paper, we propose Intact Semantic Representation-Guided Discrete Diffusion (IRD), a framework that jointly generates semantic representations and reconstruction-oriented image latents, leveraging high-level semantic guidance while preserving low-level image details. We observe that vanilla joint modeling can predict meaningful semantic information even at early denoising stages, yet progressive unmasking in discrete diffusion retains only a subset of predicted tokens, preventing complete semantic information from being carried forward and hindering generation quality. To overcome the limitation of incomplete propagation, we introduce a dedicated self-conditioning mechanism, which reuses previous-step uncommitted predictions to provide intact semantic guidance throughout the denoising process. Experiments on class-conditional ImageNet 256x256 demonstrate that IRD achieves a state-of-the-art FID of 1.17 among discrete diffusion methods, delivering generation quality comparable to leading continuous diffusion models. Code will be publicly available at https://github.com/yuemingPAN/IRD.",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 4
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Harnessing Intact Semantic Representation for Discrete Visual Generation",
+          "url": "https://arxiv.org/abs/2612.03282",
+          "published_at": "2026-12-02T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Proposes a method to improve discrete diffusion image generation quality by leveraging intact semantic representations.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.718,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.729,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "mdt3d2",
+      "primary": {
+        "id": "mdt3d2",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+        "url": "https://arxiv.org/abs/2612.16349",
+        "original_url": "https://arxiv.org/abs/2612.16349",
+        "summary": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional outputs, which separates how much attention each region receives from how this attention is distributed within the region. In video models, this distribution is highly regular. Once normalized within each key frame, the spatial attention of each head follows a head-specific pattern that recurs across frames and inputs, and a per-head template calibrated offline reduces the conditional KL divergence by 66.3% relative to a uniform pattern. Building on this structure, we propose Frame Attention, which computes exact attention on routed blocks and reconstructs the remaining blocks at low cost from the calibrated templates, weighted by attention masses estimated from pooled queries and keys. We evaluate Frame Attention on Wan2.1-1.3B and LTX-Video and further scale it to the 33B-parameter MiniMax-H3. With about 10% exact attention, it generates the videos closest to those of dense attention and achieves the highest overall VBench scores among the sparse methods, while running 5.3times faster than FlashAttention and 1.7times faster end to end. Code is available at https://github.com/JusenD/FrameAttention",
+        "published_at": "2026-12-10T00:00:00.000Z",
+        "discovered_at": "2026-12-14T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 4
+        }
+      },
+      "members": [
+        {
+          "id": "mdt3d2",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+          "url": "https://arxiv.org/abs/2612.16349",
+          "original_url": "https://arxiv.org/abs/2612.16349",
+          "summary": "Sparse attention accelerates video diffusion transformers by computing softmax attention on a small subset of key blocks, but the attention on the remaining blocks is either discarded or approximated from the current queries and keys. We view attention as a mixture of regional outputs, which separates how much attention each region receives from how this attention is distributed within the region. In video models, this distribution is highly regular. Once normalized within each key frame, the spatial attention of each head follows a head-specific pattern that recurs across frames and inputs, and a per-head template calibrated offline reduces the conditional KL divergence by 66.3% relative to a uniform pattern. Building on this structure, we propose Frame Attention, which computes exact attention on routed blocks and reconstructs the remaining blocks at low cost from the calibrated templates, weighted by attention masses estimated from pooled queries and keys. We evaluate Frame Attention on Wan2.1-1.3B and LTX-Video and further scale it to the 33B-parameter MiniMax-H3. With about 10% exact attention, it generates the videos closest to those of dense attention and achieves the highest overall VBench scores among the sparse methods, while running 5.3times faster than FlashAttention and 1.7times faster end to end. Code is available at https://github.com/JusenD/FrameAttention",
+          "published_at": "2026-12-10T00:00:00.000Z",
+          "discovered_at": "2026-12-14T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 4
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Frame Attention: Frame-Aware Sparse Attention for Efficient Video Diffusion",
+          "url": "https://arxiv.org/abs/2612.16349",
+          "published_at": "2026-12-10T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces Frame Attention for video diffusion, optimizing sparse attention by treating it as a mixture of regional outputs.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.667,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.718,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-14; publication date preserved",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1sv370b",
+      "primary": {
+        "id": "1sv370b",
+        "source_id": "sean_goedecke",
+        "source_name": "Sean Goedecke",
+        "source_role": "main",
+        "trust": 0.78,
+        "kind_hint": "opinion",
+        "title": "AI cyberattacks will be good for software engineers",
+        "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers",
+        "original_url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+        "published_at": "2026-12-13T00:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1sv370b",
+          "source_id": "sean_goedecke",
+          "source_name": "Sean Goedecke",
+          "source_role": "main",
+          "trust": 0.78,
+          "kind_hint": "opinion",
+          "title": "AI cyberattacks will be good for software engineers",
+          "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers",
+          "original_url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+          "published_at": "2026-12-13T00:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "sean_goedecke",
+          "source_name": "Sean Goedecke",
+          "title": "AI cyberattacks will be good for software engineers",
+          "url": "https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers",
+          "published_at": "2026-12-13T00:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "opinion",
+      "quality": "mixed",
+      "one_liner": "Opinion piece discussing the potential impact of AI-driven cyberattacks on software engineering practices.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.77,
+      "novelty_label": "high",
+      "trust": 0.78,
+      "score": 0.51,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "kjkx4",
+      "primary": {
+        "id": "kjkx4",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+        "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds",
+        "original_url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+        "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+        "image_source": "rss_content",
+        "published_at": "2026-12-13T19:15:52.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "kjkx4",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds",
+          "original_url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+          "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png",
+          "image_source": "rss_content",
+          "published_at": "2026-12-13T19:15:52.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds",
+          "published_at": "2026-12-13T19:15:52.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Anthropic survey indicates a significant portion of Claude users report concerns regarding over-reliance on AI.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.507,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "bgm19b",
+      "primary": {
+        "id": "bgm19b",
+        "source_id": "the_verge_ai",
+        "source_name": "The Verge AI",
+        "source_role": "main",
+        "trust": 0.68,
+        "kind_hint": "news",
+        "title": "Researchers derailed AI cyberattacks with video games",
+        "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "original_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of",
+        "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&",
+        "image_source": "rss_content",
+        "published_at": "2026-12-12T19:13:02.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "bgm19b",
+          "source_id": "the_verge_ai",
+          "source_name": "The Verge AI",
+          "source_role": "main",
+          "trust": 0.68,
+          "kind_hint": "news",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "original_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spent 104 of its 120 minutes playing NetHack, could be made to forget its task completely. While some of",
+          "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&",
+          "image_source": "rss_content",
+          "published_at": "2026-12-12T19:13:02.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_verge_ai",
+          "source_name": "The Verge AI",
+          "title": "Researchers derailed AI cyberattacks with video games",
+          "url": "https://theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+          "published_at": "2026-12-12T19:13:02.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Security research demonstrates using distraction techniques to derail AI agents performing unauthorized cyber operations.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.68,
+      "score": 0.502,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "vri0y1",
+      "primary": {
+        "id": "vri0y1",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+        "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts",
+        "original_url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+        "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+        "image_source": "rss_content",
+        "published_at": "2026-12-12T18:41:18.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "vri0y1",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts",
+          "original_url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+          "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png",
+          "image_source": "rss_content",
+          "published_at": "2026-12-12T18:41:18.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+          "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts",
+          "published_at": "2026-12-12T18:41:18.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "company_announcement",
+      "quality": "signal",
+      "one_liner": "OpenAI details Persistent Mode for GPT-6.3 Astra, enabling autonomous execution of multi-step tasks without constant prompting.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.453,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Check the migration or deprecation details against your current integrations."
+    },
+    {
+      "id": "a0jtam",
+      "primary": {
+        "id": "a0jtam",
+        "source_id": "yt_nate_b_jones",
+        "source_name": "AI News & Strategy Daily",
+        "source_role": "main",
+        "trust": 0.62,
+        "kind_hint": "video",
+        "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)",
+        "url": "https://youtube.com/watch?v=AXOGHQcxBY0",
+        "original_url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
+        "summary": "AI formal verification is moving fast, from a Lean proof of the Riemann hypothesis to AWS Project C2. Before it can check your business software, someone at your company has to state the rules it checks. Full post: https://natesnewsletter.substack.com/p/ai-formal-verification?utm_source=youtube&utm_medium=video&utm_campaign=ai-formal-verification-launch&utm_content=description Nate's Library MCP (every prompt kit and guide, inside the AI you already use): https://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-formal-verification",
+        "image_url": "https://i.ytimg.com/vi/AXOGHQcxBY0/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-13T17:00:19.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+          "video_id": "AXOGHQcxBY0"
+        }
+      },
+      "members": [
+        {
+          "id": "a0jtam",
+          "source_id": "yt_nate_b_jones",
+          "source_name": "AI News & Strategy Daily",
+          "source_role": "main",
+          "trust": 0.62,
+          "kind_hint": "video",
+          "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)",
+          "url": "https://youtube.com/watch?v=AXOGHQcxBY0",
+          "original_url": "https://www.youtube.com/watch?v=AXOGHQcxBY0",
+          "summary": "AI formal verification is moving fast, from a Lean proof of the Riemann hypothesis to AWS Project C2. Before it can check your business software, someone at your company has to state the rules it checks. Full post: https://natesnewsletter.substack.com/p/ai-formal-verification?utm_source=youtube&utm_medium=video&utm_campaign=ai-formal-verification-launch&utm_content=description Nate's Library MCP (every prompt kit and guide, inside the AI you already use): https://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=video&utm_campaign=ai-formal-verification",
+          "image_url": "https://i.ytimg.com/vi/AXOGHQcxBY0/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-13T17:00:19.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+            "video_id": "AXOGHQcxBY0"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_nate_b_jones",
+          "source_name": "AI News & Strategy Daily",
+          "title": "Lean Is The Discovery Of The Year (And It’s Not Just Because Of Security)",
+          "url": "https://youtube.com/watch?v=AXOGHQcxBY0",
+          "published_at": "2026-12-13T17:00:19.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "mixed",
+      "one_liner": "AI formal verification is moving fast, from a Lean proof of the Riemann hypothesis to AWS Project C2. Before it can check your business software, someone at your company has to state the rules it chec",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.62,
+      "score": 0.359,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "qhtm78",
+      "primary": {
+        "id": "qhtm78",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+        "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+        "original_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+        "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+        "image_source": "rss_content",
+        "published_at": "2026-12-13T14:35:39.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "qhtm78",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+          "original_url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+          "summary": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/historian_films_astra.jpg",
+          "image_source": "rss_content",
+          "published_at": "2026-12-13T14:35:39.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes",
+          "published_at": "2026-12-13T14:35:39.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Anecdotal report of GPT-6.3 Astra using computer control to operate a microfilm scanner.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.38,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1dos36n",
+      "primary": {
+        "id": "1dos36n",
+        "source_id": "techcrunch_ai",
+        "source_name": "TechCrunch AI",
+        "source_role": "main",
+        "trust": 0.72,
+        "kind_hint": "news",
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+        "original_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "published_at": "2026-12-13T19:33:17.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1dos36n",
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "source_role": "main",
+          "trust": 0.72,
+          "kind_hint": "news",
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+          "original_url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "published_at": "2026-12-13T19:33:17.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "title": "Claude users’ biggest request is AI safety",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety",
+          "published_at": "2026-12-13T19:33:17.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Summary of user survey results regarding AI safety priorities for Anthropic's Claude.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.72,
+      "score": 0.323,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "hf59aj",
+      "primary": {
+        "id": "hf59aj",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+        "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
+        "original_url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+        "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended tasks might not be the permanent wall for AI that critics expect appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+        "image_source": "rss_content",
+        "published_at": "2026-12-13T13:22:12.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "hf59aj",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+          "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
+          "original_url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+          "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended tasks might not be the permanent wall for AI that critics expect appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/12/ai_progress_verifiable_tasks.jpg",
+          "image_source": "rss_content",
+          "published_at": "2026-12-13T13:22:12.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+          "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect",
+          "published_at": "2026-12-13T13:22:12.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "opinion",
+      "quality": "mixed",
+      "one_liner": "Analysis of METR data suggesting AI capability growth on complex tasks is faster than critics assume.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.318,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1vwg9vh",
+      "primary": {
+        "id": "1vwg9vh",
+        "source_id": "the_decoder",
+        "source_name": "The Decoder",
+        "source_role": "main",
+        "trust": 0.74,
+        "kind_hint": "news",
+        "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+        "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
+        "original_url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+        "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" appeared first on The Decoder.",
+        "image_url": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+        "image_source": "rss_content",
+        "published_at": "2026-12-13T11:22:52.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1vwg9vh",
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "source_role": "main",
+          "trust": 0.74,
+          "kind_hint": "news",
+          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
+          "original_url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+          "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\" appeared first on The Decoder.",
+          "image_url": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png",
+          "image_source": "rss_content",
+          "published_at": "2026-12-13T11:22:52.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "the_decoder",
+          "source_name": "The Decoder",
+          "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai",
+          "published_at": "2026-12-13T11:22:52.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "OpenAI released math manuscripts including a proposed proof of the extended Riemann hypothesis.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.74,
+      "score": 0.315,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "6umua",
+      "primary": {
+        "id": "6umua",
+        "source_id": "techcrunch_ai",
+        "source_name": "TechCrunch AI",
+        "source_role": "main",
+        "trust": 0.72,
+        "kind_hint": "news",
+        "title": "Google may have paused its work with data labeling startup Mercor",
+        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+        "original_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+        "published_at": "2026-12-12T20:50:56.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "6umua",
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "source_role": "main",
+          "trust": 0.72,
+          "kind_hint": "news",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+          "original_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "published_at": "2026-12-12T20:50:56.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+          "published_at": "2026-12-12T20:50:56.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Report on Google potentially pausing a business relationship with data labeling startup Mercor.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.72,
+      "score": 0.29,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1dp0u7s",
+      "primary": {
+        "id": "1dp0u7s",
+        "source_id": "techcrunch_ai",
+        "source_name": "TechCrunch AI",
+        "source_role": "main",
+        "trust": 0.72,
+        "kind_hint": "news",
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+        "original_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "published_at": "2026-12-12T18:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1dp0u7s",
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "source_role": "main",
+          "trust": 0.72,
+          "kind_hint": "news",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "original_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+          "published_at": "2026-12-12T18:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+          "published_at": "2026-12-12T18:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Former safety employees from OpenAI and Anthropic are lobbying for legislation to regulate frontier AI development.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.72,
+      "score": 0.286,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    }
+  ],
+  "section_counts": {
+    "main": 30,
+    "repo": 11,
+    "learning": 7
+  }
+}
