@@ -1,48 +1,22 @@
 {
-  "attempted_at": "2026-12-14T05:59:24.424Z",
+  "attempted_at": "2026-12-14T22:38:51.205Z",
   "selection_stats": {
-    "candidates": 7,
-    "reviewed": 7,
-    "selected": 7
+    "candidates": 9,
+    "reviewed": 9,
+    "selected": 9
   },
   "classification_counts": {
-    "deterministic": 7
+    "deterministic": 9
   },
-  "generated_at": "2026-12-14T05:59:24.424Z",
-  "last_successful_generated_at": "2026-12-14T05:59:24.424Z",
-  "refresh_status": "partial",
+  "generated_at": "2026-12-14T22:38:51.205Z",
+  "last_successful_generated_at": "2026-12-14T22:38:51.205Z",
+  "refresh_status": "ok",
   "classification_mode": "deterministic",
   "window_hours": 720,
   "source_total": 10,
-  "source_ok": 5,
-  "source_failed": 5,
-  "failed_sources": [
-    {
-      "id": "yt_deeplearning_ai",
-      "name": "DeepLearning.AI YouTube",
-      "message": "HTTP 503"
-    },
-    {
-      "id": "yt_google_deepmind",
-      "name": "Google DeepMind YouTube",
-      "message": "HTTP 503"
-    },
-    {
-      "id": "yt_huggingface",
-      "name": "Hugging Face YouTube",
-      "message": "HTTP 503"
-    },
-    {
-      "id": "yt_google_developers",
-      "name": "Google for Developers YouTube",
-      "message": "HTTP 503"
-    },
-    {
-      "id": "yt_microsoft_365_developer",
-      "name": "Microsoft 365 Developer YouTube",
-      "message": "HTTP 503"
-    }
-  ],
+  "source_ok": 10,
+  "source_failed": 0,
+  "failed_sources": [],
   "source_health": [
     {
       "id": "learn_huggingface",
@@ -86,25 +60,25 @@
     {
       "id": "yt_deeplearning_ai",
       "name": "DeepLearning.AI YouTube",
-      "status": "failed",
-      "fetched_count": 0,
-      "message": "HTTP 503",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "fetched_count": 3,
+      "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "fresh_count": 0,
-      "stale_count": 0,
+      "fresh_count": 1,
+      "stale_count": 2,
       "evergreen_count": 0,
-      "selected_count": 0,
-      "unique_selected_count": 0
+      "oldest_published_at": "2026-10-20T15:16:35.000Z",
+      "newest_published_at": "2026-11-19T18:02:34.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
     },
     {
       "id": "yt_google_deepmind",
       "name": "Google DeepMind YouTube",
-      "status": "failed",
+      "status": "ok",
       "fetched_count": 0,
-      "message": "HTTP 503",
-      "consecutive_failures": 1,
-      "consecutive_empty": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 1,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -144,25 +118,25 @@
     {
       "id": "yt_huggingface",
       "name": "Hugging Face YouTube",
-      "status": "failed",
-      "fetched_count": 0,
-      "message": "HTTP 503",
-      "consecutive_failures": 1,
+      "status": "ok",
+      "fetched_count": 2,
+      "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "fresh_count": 0,
-      "stale_count": 0,
+      "fresh_count": 1,
+      "stale_count": 1,
       "evergreen_count": 0,
-      "selected_count": 0,
-      "unique_selected_count": 0
+      "oldest_published_at": "2026-10-26T14:32:20.000Z",
+      "newest_published_at": "2026-11-16T16:00:20.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
     },
     {
       "id": "yt_google_developers",
       "name": "Google for Developers YouTube",
-      "status": "failed",
+      "status": "ok",
       "fetched_count": 0,
-      "message": "HTTP 503",
-      "consecutive_failures": 1,
-      "consecutive_empty": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 1,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -172,11 +146,10 @@
     {
       "id": "yt_microsoft_365_developer",
       "name": "Microsoft 365 Developer YouTube",
-      "status": "failed",
+      "status": "ok",
       "fetched_count": 0,
-      "message": "HTTP 503",
-      "consecutive_failures": 1,
-      "consecutive_empty": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 1,
       "fresh_count": 0,
       "stale_count": 0,
       "evergreen_count": 0,
@@ -184,8 +157,160 @@
       "unique_selected_count": 0
     }
   ],
-  "count": 7,
+  "count": 9,
   "clusters": [
+    {
+      "id": "1dbs173",
+      "primary": {
+        "id": "1dbs173",
+        "source_id": "yt_deeplearning_ai",
+        "source_name": "DeepLearning.AI YouTube",
+        "source_role": "learning",
+        "trust": 0.78,
+        "kind_hint": "video",
+        "title": "Full Course: AI Coding Workflows From Cloud to Local",
+        "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
+        "original_url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
+        "summary": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in cloud, hybrid, and fully local setups. Take the quiz and earn your accomplishment here: https://bit.ly/3Uz1pmF You'll learn to: - Evaluate AI coding setups: the agent, the models, and where those models run - Split work across subagents and hand implementation to cheaper models - Rebuild your app in OpenCode with cloud models through OpenRouter - Run local mo",
+        "image_url": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-11-19T18:02:34.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+          "video_id": "H2tmNDX9FnQ"
+        }
+      },
+      "members": [
+        {
+          "id": "1dbs173",
+          "source_id": "yt_deeplearning_ai",
+          "source_name": "DeepLearning.AI YouTube",
+          "source_role": "learning",
+          "trust": 0.78,
+          "kind_hint": "video",
+          "title": "Full Course: AI Coding Workflows From Cloud to Local",
+          "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
+          "original_url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
+          "summary": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in cloud, hybrid, and fully local setups. Take the quiz and earn your accomplishment here: https://bit.ly/3Uz1pmF You'll learn to: - Evaluate AI coding setups: the agent, the models, and where those models run - Split work across subagents and hand implementation to cheaper models - Rebuild your app in OpenCode with cloud models through OpenRouter - Run local mo",
+          "image_url": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-11-19T18:02:34.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+            "video_id": "H2tmNDX9FnQ"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_deeplearning_ai",
+          "source_name": "DeepLearning.AI YouTube",
+          "title": "Full Course: AI Coding Workflows From Cloud to Local",
+          "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
+          "published_at": "2026-11-19T18:02:34.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a t",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0.868,
+      "novelty_label": "high",
+      "trust": 0.78,
+      "score": 0.796,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "cdpgvz",
+      "primary": {
+        "id": "cdpgvz",
+        "source_id": "yt_huggingface",
+        "source_name": "Hugging Face YouTube",
+        "source_role": "learning",
+        "trust": 0.78,
+        "kind_hint": "video",
+        "title": "Using Hugging Face Jobs to train a NanoGPT model",
+        "url": "https://youtube.com/watch?v=7Yx_7byZiFU",
+        "original_url": "https://www.youtube.com/watch?v=7Yx_7byZiFU",
+        "summary": "How to use 🤗 Jobs to run any kind of training task when your GPU is too small Code: https://github.com/scienceetonnante/nanogpt-jobs 00:00 Introduction 01:21 Model and training code 02:57 Using Jobs 04:15 The shell script 05:35 Run and results",
+        "image_url": "https://i.ytimg.com/vi/7Yx_7byZiFU/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-11-16T16:00:20.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+          "video_id": "7Yx_7byZiFU"
+        }
+      },
+      "members": [
+        {
+          "id": "cdpgvz",
+          "source_id": "yt_huggingface",
+          "source_name": "Hugging Face YouTube",
+          "source_role": "learning",
+          "trust": 0.78,
+          "kind_hint": "video",
+          "title": "Using Hugging Face Jobs to train a NanoGPT model",
+          "url": "https://youtube.com/watch?v=7Yx_7byZiFU",
+          "original_url": "https://www.youtube.com/watch?v=7Yx_7byZiFU",
+          "summary": "How to use 🤗 Jobs to run any kind of training task when your GPU is too small Code: https://github.com/scienceetonnante/nanogpt-jobs 00:00 Introduction 01:21 Model and training code 02:57 Using Jobs 04:15 The shell script 05:35 Run and results",
+          "image_url": "https://i.ytimg.com/vi/7Yx_7byZiFU/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-11-16T16:00:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCHlNU7kIZhRgSbhHvFoy72w",
+            "video_id": "7Yx_7byZiFU"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_huggingface",
+          "source_name": "Hugging Face YouTube",
+          "title": "Using Hugging Face Jobs to train a NanoGPT model",
+          "url": "https://youtube.com/watch?v=7Yx_7byZiFU",
+          "published_at": "2026-11-16T16:00:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "How to use 🤗 Jobs to run any kind of training task when your GPU is too small Code: https://github.com/scienceetonnante/nanogpt-jobs 00:00 Introduction 01:21 Model and training code 02:57 Using Jobs ",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0.803,
+      "novelty_label": "high",
+      "trust": 0.78,
+      "score": 0.783,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
     {
       "id": "1xh8llw",
       "primary": {
@@ -441,7 +566,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-          "last_checked_at": "2026-12-14T05:59:24.424Z"
+          "last_checked_at": "2026-12-14T22:38:51.205Z"
         }
       },
       "members": [
@@ -470,7 +595,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
-            "last_checked_at": "2026-12-14T05:59:24.424Z"
+            "last_checked_at": "2026-12-14T22:38:51.205Z"
           }
         }
       ],
@@ -529,7 +654,7 @@
           "compatibility_status": "not_execution_tested",
           "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
           "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-          "last_checked_at": "2026-12-14T05:59:24.424Z"
+          "last_checked_at": "2026-12-14T22:38:51.205Z"
         }
       },
       "members": [
@@ -558,7 +683,7 @@
             "compatibility_status": "not_execution_tested",
             "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
             "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
-            "last_checked_at": "2026-12-14T05:59:24.424Z"
+            "last_checked_at": "2026-12-14T22:38:51.205Z"
           }
         }
       ],
@@ -617,7 +742,7 @@
           "compatibility_status": "historical",
           "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
           "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-          "last_checked_at": "2026-12-14T05:59:24.424Z"
+          "last_checked_at": "2026-12-14T22:38:51.205Z"
         }
       },
       "members": [
@@ -646,7 +771,7 @@
             "compatibility_status": "historical",
             "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
             "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
-            "last_checked_at": "2026-12-14T05:59:24.424Z"
+            "last_checked_at": "2026-12-14T22:38:51.205Z"
           }
         }
       ],
@@ -705,7 +830,7 @@
           "compatibility_status": "historical",
           "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
           "course_url": "https://course.fast.ai/",
-          "last_checked_at": "2026-12-14T05:59:24.424Z"
+          "last_checked_at": "2026-12-14T22:38:51.205Z"
         }
       },
       "members": [
@@ -734,7 +859,7 @@
             "compatibility_status": "historical",
             "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
             "course_url": "https://course.fast.ai/",
-            "last_checked_at": "2026-12-14T05:59:24.424Z"
+            "last_checked_at": "2026-12-14T22:38:51.205Z"
           }
         }
       ],
