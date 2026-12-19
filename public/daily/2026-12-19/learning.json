@@ -1,0 +1,971 @@
+{
+  "attempted_at": "2026-12-19T09:43:37.942Z",
+  "selection_stats": {
+    "candidates": 10,
+    "reviewed": 10,
+    "selected": 10
+  },
+  "classification_counts": {
+    "deterministic": 10
+  },
+  "generated_at": "2026-12-19T09:43:37.942Z",
+  "last_successful_generated_at": "2026-12-19T09:43:37.942Z",
+  "refresh_status": "ok",
+  "classification_mode": "deterministic",
+  "window_hours": 720,
+  "source_total": 10,
+  "source_ok": 10,
+  "source_failed": 0,
+  "failed_sources": [],
+  "source_health": [
+    {
+      "id": "learn_huggingface",
+      "name": "Hugging Face Learn",
+      "status": "ok",
+      "fetched_count": 2,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 2,
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "learn_fullstack",
+      "name": "Full Stack Deep Learning",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 1,
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "learn_fastai",
+      "name": "fast.ai",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 1,
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "yt_deeplearning_ai",
+      "name": "DeepLearning.AI YouTube",
+      "status": "ok",
+      "fetched_count": 2,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 1,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-04T11:00:19.000Z",
+      "newest_published_at": "2026-11-19T18:02:34.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "yt_google_deepmind",
+      "name": "Google DeepMind YouTube",
+      "status": "ok",
+      "fetched_count": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 15,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "yt_openai",
+      "name": "OpenAI YouTube",
+      "status": "ok",
+      "fetched_count": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 12,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "yt_nvidia_developer",
+      "name": "NVIDIA Developer YouTube",
+      "status": "ok",
+      "fetched_count": 4,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 4,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-15T19:54:51.000Z",
+      "newest_published_at": "2026-12-19T04:44:26.000Z",
+      "selected_count": 4,
+      "unique_selected_count": 4
+    },
+    {
+      "id": "yt_huggingface",
+      "name": "Hugging Face YouTube",
+      "status": "ok",
+      "fetched_count": 2,
+      "consecutive_failures": 0,
+      "consecutive_empty": 10,
+      "fresh_count": 0,
+      "stale_count": 2,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-26T14:32:20.000Z",
+      "newest_published_at": "2026-11-16T16:00:20.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "yt_google_developers",
+      "name": "Google for Developers YouTube",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-17T20:00:13.000Z",
+      "newest_published_at": "2026-12-17T20:00:13.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "yt_microsoft_365_developer",
+      "name": "Microsoft 365 Developer YouTube",
+      "status": "ok",
+      "fetched_count": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 15,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    }
+  ],
+  "count": 10,
+  "clusters": [
+    {
+      "id": "1qowp9z",
+      "primary": {
+        "id": "1qowp9z",
+        "source_id": "yt_nvidia_developer",
+        "source_name": "NVIDIA Developer YouTube",
+        "source_role": "learning",
+        "trust": 0.78,
+        "kind_hint": "video",
+        "title": "How to Build 6G Applications That Use RAN Data in Real Time",
+        "url": "https://youtube.com/watch?v=HL_wsCUk0Zg",
+        "original_url": "https://www.youtube.com/watch?v=HL_wsCUk0Zg",
+        "summary": "NVIDIA Aerial enables dApps to access real-time RAN data for AI inference, sensing, and network control. Explore the architecture with NVIDIA, Nokia, and DeepSig, including the E3 interface, GPU-accelerated OCUDU, and testing without a physical radio. #AIRAN #6G #NVIDIAGTC 00:00 Introduction 01:19 NVIDIA Aerial and dApp fundamentals 04:51 Architecture and real-time data access 10:32 Control-loop latency 12:21 Testing without a radio 15:24 Nokia’s AI-RAN application platform 24:58 DeepSig: GPU-accelerated OCUDU 28:27 Running dApps on NVIDIA DGX Spark 29:56 Latency requirements and interoperabil",
+        "image_url": "https://i.ytimg.com/vi/HL_wsCUk0Zg/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-19T04:44:26.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+          "video_id": "HL_wsCUk0Zg"
+        }
+      },
+      "members": [
+        {
+          "id": "1qowp9z",
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "source_role": "learning",
+          "trust": 0.78,
+          "kind_hint": "video",
+          "title": "How to Build 6G Applications That Use RAN Data in Real Time",
+          "url": "https://youtube.com/watch?v=HL_wsCUk0Zg",
+          "original_url": "https://www.youtube.com/watch?v=HL_wsCUk0Zg",
+          "summary": "NVIDIA Aerial enables dApps to access real-time RAN data for AI inference, sensing, and network control. Explore the architecture with NVIDIA, Nokia, and DeepSig, including the E3 interface, GPU-accelerated OCUDU, and testing without a physical radio. #AIRAN #6G #NVIDIAGTC 00:00 Introduction 01:19 NVIDIA Aerial and dApp fundamentals 04:51 Architecture and real-time data access 10:32 Control-loop latency 12:21 Testing without a radio 15:24 Nokia’s AI-RAN application platform 24:58 DeepSig: GPU-accelerated OCUDU 28:27 Running dApps on NVIDIA DGX Spark 29:56 Latency requirements and interoperabil",
+          "image_url": "https://i.ytimg.com/vi/HL_wsCUk0Zg/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-19T04:44:26.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+            "video_id": "HL_wsCUk0Zg"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "title": "How to Build 6G Applications That Use RAN Data in Real Time",
+          "url": "https://youtube.com/watch?v=HL_wsCUk0Zg",
+          "published_at": "2026-12-19T04:44:26.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "NVIDIA Aerial enables dApps to access real-time RAN data for AI inference, sensing, and network control. Explore the architecture with NVIDIA, Nokia, and DeepSig, including the E3 interface, GPU-accel",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0.835,
+      "novelty_label": "high",
+      "trust": 0.78,
+      "score": 0.852,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "1ikl8tz",
+      "primary": {
+        "id": "1ikl8tz",
+        "source_id": "yt_google_developers",
+        "source_name": "Google for Developers YouTube",
+        "source_role": "learning",
+        "trust": 0.72,
+        "kind_hint": "video",
+        "title": "How to make better 3D apps with Gemini and Nano Banana",
+        "url": "https://youtube.com/watch?v=Qk0JZ5ca6oU",
+        "original_url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
+        "summary": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano Banana to generate custom textures like woodgrain and asphalt *Improving screenshots of an existing app and sending them back to Gemini as a visual target Have questions? Drop them in the comments. 🔗R",
+        "image_url": "https://i.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-17T20:00:13.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+          "video_id": "Qk0JZ5ca6oU"
+        }
+      },
+      "members": [
+        {
+          "id": "1ikl8tz",
+          "source_id": "yt_google_developers",
+          "source_name": "Google for Developers YouTube",
+          "source_role": "learning",
+          "trust": 0.72,
+          "kind_hint": "video",
+          "title": "How to make better 3D apps with Gemini and Nano Banana",
+          "url": "https://youtube.com/watch?v=Qk0JZ5ca6oU",
+          "original_url": "https://www.youtube.com/watch?v=Qk0JZ5ca6oU",
+          "summary": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google Antigravity. What the video covers: *Drafting a scene as an image with Nano Banana before writing any 3D code *Handing that image to Gemini to recreate the scene as an interactive 3D world *Using Nano Banana to generate custom textures like woodgrain and asphalt *Improving screenshots of an existing app and sending them back to Gemini as a visual target Have questions? Drop them in the comments. 🔗R",
+          "image_url": "https://i.ytimg.com/vi/Qk0JZ5ca6oU/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-17T20:00:13.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UC_x5XG1OV2P6uZZ5FSM9Ttw",
+            "video_id": "Qk0JZ5ca6oU"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_google_developers",
+          "source_name": "Google for Developers YouTube",
+          "title": "How to make better 3D apps with Gemini and Nano Banana",
+          "url": "https://youtube.com/watch?v=Qk0JZ5ca6oU",
+          "published_at": "2026-12-17T20:00:13.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "Google DeepMind's Geneviève Huskens shares three ways to use Nano Banana to level up 3D apps made with Gemini. Check out this video to learn more and try the workflow in Google AI Studio and Google An",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.72,
+      "score": 0.626,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "1dbs173",
+      "primary": {
+        "id": "1dbs173",
+        "source_id": "yt_deeplearning_ai",
+        "source_name": "DeepLearning.AI YouTube",
+        "source_role": "learning",
+        "trust": 0.78,
+        "kind_hint": "video",
+        "title": "Full Course: AI Coding Workflows From Cloud to Local",
+        "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
+        "original_url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
+        "summary": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in cloud, hybrid, and fully local setups. Take the quiz and earn your accomplishment here: https://bit.ly/3Uz1pmF You'll learn to: - Evaluate AI coding setups: the agent, the models, and where those models run - Split work across subagents and hand implementation to cheaper models - Rebuild your app in OpenCode with cloud models through OpenRouter - Run local mo",
+        "image_url": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-11-19T18:02:34.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+          "video_id": "H2tmNDX9FnQ"
+        }
+      },
+      "members": [
+        {
+          "id": "1dbs173",
+          "source_id": "yt_deeplearning_ai",
+          "source_name": "DeepLearning.AI YouTube",
+          "source_role": "learning",
+          "trust": 0.78,
+          "kind_hint": "video",
+          "title": "Full Course: AI Coding Workflows From Cloud to Local",
+          "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
+          "original_url": "https://www.youtube.com/watch?v=H2tmNDX9FnQ",
+          "summary": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a time, rebuilding the same Python app in cloud, hybrid, and fully local setups. Take the quiz and earn your accomplishment here: https://bit.ly/3Uz1pmF You'll learn to: - Evaluate AI coding setups: the agent, the models, and where those models run - Split work across subagents and hand implementation to cheaper models - Rebuild your app in OpenCode with cloud models through OpenRouter - Run local mo",
+          "image_url": "https://i.ytimg.com/vi/H2tmNDX9FnQ/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-11-19T18:02:34.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCcIXc5mJsHVYTZR1maL5l9w",
+            "video_id": "H2tmNDX9FnQ"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_deeplearning_ai",
+          "source_name": "DeepLearning.AI YouTube",
+          "title": "Full Course: AI Coding Workflows From Cloud to Local",
+          "url": "https://youtube.com/watch?v=H2tmNDX9FnQ",
+          "published_at": "2026-11-19T18:02:34.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "Coding agents like Claude Code are convenient, but they limit your control over which models you use, what you spend, and where your code goes. This course gives you that control back one layer at a t",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.623,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "1depfsz",
+      "primary": {
+        "id": "1depfsz",
+        "source_id": "yt_nvidia_developer",
+        "source_name": "NVIDIA Developer YouTube",
+        "source_role": "learning",
+        "trust": 0.78,
+        "kind_hint": "video",
+        "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
+        "url": "https://youtube.com/watch?v=jiMTU8y0sJ8",
+        "original_url": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
+        "summary": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text, image, and video understanding. In this livestream, you’ll: Learn how CompactifAI profiles, compresses, and heals the model See where it fits for agentic, multimodal, and on-prem use cases Watch a live demo using Comet 60B. Comet 60B is open on Hugging Face in BF16, FP8, and NVFP4.",
+        "image_url": "https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-16T22:58:46.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+          "video_id": "jiMTU8y0sJ8"
+        }
+      },
+      "members": [
+        {
+          "id": "1depfsz",
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "source_role": "learning",
+          "trust": 0.78,
+          "kind_hint": "video",
+          "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
+          "url": "https://youtube.com/watch?v=jiMTU8y0sJ8",
+          "original_url": "https://www.youtube.com/watch?v=jiMTU8y0sJ8",
+          "summary": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text, image, and video understanding. In this livestream, you’ll: Learn how CompactifAI profiles, compresses, and heals the model See where it fits for agentic, multimodal, and on-prem use cases Watch a live demo using Comet 60B. Comet 60B is open on Hugging Face in BF16, FP8, and NVFP4.",
+          "image_url": "https://i.ytimg.com/vi/jiMTU8y0sJ8/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-16T22:58:46.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+            "video_id": "jiMTU8y0sJ8"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "title": "Build On-Prem AI With Multiverse Computing’s Comet 60B, Post-Trained on NVIDIA Nemotron",
+          "url": "https://youtube.com/watch?v=jiMTU8y0sJ8",
+          "published_at": "2026-12-16T22:58:46.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "Multiverse Computing built Comet 60B from NVIDIA Nemotron 3.5 Super VL, cutting it from 124.5B to 61.1B parameters while maintaining similar accuracy for text, image, and video understanding. In this ",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.623,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "12qz9n7",
+      "primary": {
+        "id": "12qz9n7",
+        "source_id": "yt_nvidia_developer",
+        "source_name": "NVIDIA Developer YouTube",
+        "source_role": "learning",
+        "trust": 0.78,
+        "kind_hint": "video",
+        "title": "Build Physical AI Applications with Open Models on NVIDIA Jetson | Jetson Holiday Stream",
+        "url": "https://youtube.com/watch?v=2AssDCQ_128",
+        "original_url": "https://www.youtube.com/watch?v=2AssDCQ_128",
+        "summary": "Learn how to build Physical AI applications with open models on NVIDIA Jetson. In this livestream, community developers demonstrate their projects and walk through model selection, application architecture, and deployment on Jetson. Hear how they tackled implementation challenges, explore lessons you can apply to your own builds, and bring your questions for the featured developers.",
+        "image_url": "https://i.ytimg.com/vi/2AssDCQ_128/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-16T20:47:30.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+          "video_id": "2AssDCQ_128"
+        }
+      },
+      "members": [
+        {
+          "id": "12qz9n7",
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "source_role": "learning",
+          "trust": 0.78,
+          "kind_hint": "video",
+          "title": "Build Physical AI Applications with Open Models on NVIDIA Jetson | Jetson Holiday Stream",
+          "url": "https://youtube.com/watch?v=2AssDCQ_128",
+          "original_url": "https://www.youtube.com/watch?v=2AssDCQ_128",
+          "summary": "Learn how to build Physical AI applications with open models on NVIDIA Jetson. In this livestream, community developers demonstrate their projects and walk through model selection, application architecture, and deployment on Jetson. Hear how they tackled implementation challenges, explore lessons you can apply to your own builds, and bring your questions for the featured developers.",
+          "image_url": "https://i.ytimg.com/vi/2AssDCQ_128/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-16T20:47:30.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+            "video_id": "2AssDCQ_128"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "title": "Build Physical AI Applications with Open Models on NVIDIA Jetson | Jetson Holiday Stream",
+          "url": "https://youtube.com/watch?v=2AssDCQ_128",
+          "published_at": "2026-12-16T20:47:30.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "Learn how to build Physical AI applications with open models on NVIDIA Jetson. In this livestream, community developers demonstrate their projects and walk through model selection, application archite",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.623,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "1lkcmpx",
+      "primary": {
+        "id": "1lkcmpx",
+        "source_id": "yt_nvidia_developer",
+        "source_name": "NVIDIA Developer YouTube",
+        "source_role": "learning",
+        "trust": 0.78,
+        "kind_hint": "video",
+        "title": "How to Optimize Inference for a Retail Shopping Assistant",
+        "url": "https://youtube.com/watch?v=hAdwkfMoUBs",
+        "original_url": "https://www.youtube.com/watch?v=hAdwkfMoUBs",
+        "summary": "In today’s competitive market, a modern digital retail assistant must function like a true domain expert on every interaction. It needs to stay grounded in the company's product catalog while remaining accurate on prices and policies—even during peak traffic surges. This video walks you through the NVIDIA AI Blueprint for retail shopping assistance, a complete, fully open-source reference architecture. Behind every \"add to cart\" action sit numerous complex model calls. Because retail businesses run on thin margins at massive scale, inference costs must be optimized without compromising speed o",
+        "image_url": "https://i.ytimg.com/vi/hAdwkfMoUBs/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-15T19:54:51.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+          "video_id": "hAdwkfMoUBs"
+        }
+      },
+      "members": [
+        {
+          "id": "1lkcmpx",
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "source_role": "learning",
+          "trust": 0.78,
+          "kind_hint": "video",
+          "title": "How to Optimize Inference for a Retail Shopping Assistant",
+          "url": "https://youtube.com/watch?v=hAdwkfMoUBs",
+          "original_url": "https://www.youtube.com/watch?v=hAdwkfMoUBs",
+          "summary": "In today’s competitive market, a modern digital retail assistant must function like a true domain expert on every interaction. It needs to stay grounded in the company's product catalog while remaining accurate on prices and policies—even during peak traffic surges. This video walks you through the NVIDIA AI Blueprint for retail shopping assistance, a complete, fully open-source reference architecture. Behind every \"add to cart\" action sit numerous complex model calls. Because retail businesses run on thin margins at massive scale, inference costs must be optimized without compromising speed o",
+          "image_url": "https://i.ytimg.com/vi/hAdwkfMoUBs/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-15T19:54:51.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCBHcMCGaiJhv-ESTcWGJPcw",
+            "video_id": "hAdwkfMoUBs"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_nvidia_developer",
+          "source_name": "NVIDIA Developer YouTube",
+          "title": "How to Optimize Inference for a Retail Shopping Assistant",
+          "url": "https://youtube.com/watch?v=hAdwkfMoUBs",
+          "published_at": "2026-12-15T19:54:51.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "signal",
+      "one_liner": "In today’s competitive market, a modern digital retail assistant must function like a true domain expert on every interaction. It needs to stay grounded in the company's product catalog while remainin",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.623,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "89n5y6",
+      "primary": {
+        "id": "89n5y6",
+        "source_id": "learn_huggingface",
+        "source_name": "Hugging Face Learn",
+        "source_role": "learning",
+        "trust": 0.82,
+        "kind_hint": "course",
+        "title": "Hugging Face LLM Course",
+        "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+        "original_url": "https://huggingface.co/learn/llm-course/chapter1/1",
+        "summary": "Learn Transformers, datasets and tokenizers through practical NLP exercises, model fine-tuning and shareable demos. Start here after an introductory deep-learning course.",
+        "published_at": "1970-01-01T00:00:00.000Z",
+        "published_at_source": "generated_fallback",
+        "date_confidence": "low",
+        "learning": {
+          "track": "foundations",
+          "provider": "Hugging Face",
+          "level": "intermediate",
+          "publication_label": "Publication date not stated",
+          "prerequisites": "Good Python; introductory deep learning recommended",
+          "cost": "Free",
+          "reviewed_at": "2026-10-29",
+          "compatibility_status": "not_execution_tested",
+          "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
+          "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
+          "last_checked_at": "2026-12-19T09:43:37.942Z"
+        }
+      },
+      "members": [
+        {
+          "id": "89n5y6",
+          "source_id": "learn_huggingface",
+          "source_name": "Hugging Face Learn",
+          "source_role": "learning",
+          "trust": 0.82,
+          "kind_hint": "course",
+          "title": "Hugging Face LLM Course",
+          "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+          "original_url": "https://huggingface.co/learn/llm-course/chapter1/1",
+          "summary": "Learn Transformers, datasets and tokenizers through practical NLP exercises, model fine-tuning and shareable demos. Start here after an introductory deep-learning course.",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low",
+          "learning": {
+            "track": "foundations",
+            "provider": "Hugging Face",
+            "level": "intermediate",
+            "publication_label": "Publication date not stated",
+            "prerequisites": "Good Python; introductory deep learning recommended",
+            "cost": "Free",
+            "reviewed_at": "2026-10-29",
+            "compatibility_status": "not_execution_tested",
+            "compatibility": "Follow the course's current environment setup. Example notebooks have not been run by Chronicle.",
+            "course_url": "https://huggingface.co/learn/llm-course/chapter1/1",
+            "last_checked_at": "2026-12-19T09:43:37.942Z"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "learn_huggingface",
+          "source_name": "Hugging Face Learn",
+          "title": "Hugging Face LLM Course",
+          "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "course",
+      "quality": "mixed",
+      "one_liner": "Learn Transformers, datasets and tokenizers through practical NLP exercises, model fine-tuning and shareable demos. Start here after an introductory deep-learning course.",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.82,
+      "score": 0.428,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "1qi8mkc",
+      "primary": {
+        "id": "1qi8mkc",
+        "source_id": "learn_huggingface",
+        "source_name": "Hugging Face Learn",
+        "source_role": "learning",
+        "trust": 0.82,
+        "kind_hint": "course",
+        "title": "Hugging Face Agents Course",
+        "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+        "original_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+        "summary": "Learn agent fundamentals, tool use and agent frameworks with hands-on assignments. Build and evaluate an agent through the course's practical units.",
+        "published_at": "1970-01-01T00:00:00.000Z",
+        "published_at_source": "generated_fallback",
+        "date_confidence": "low",
+        "learning": {
+          "track": "foundations",
+          "provider": "Hugging Face",
+          "level": "intermediate",
+          "publication_label": "Publication date not stated",
+          "prerequisites": "Python and basic LLM knowledge",
+          "cost": "Free",
+          "reviewed_at": "2026-10-29",
+          "compatibility_status": "not_execution_tested",
+          "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
+          "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+          "last_checked_at": "2026-12-19T09:43:37.942Z"
+        }
+      },
+      "members": [
+        {
+          "id": "1qi8mkc",
+          "source_id": "learn_huggingface",
+          "source_name": "Hugging Face Learn",
+          "source_role": "learning",
+          "trust": 0.82,
+          "kind_hint": "course",
+          "title": "Hugging Face Agents Course",
+          "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+          "original_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+          "summary": "Learn agent fundamentals, tool use and agent frameworks with hands-on assignments. Build and evaluate an agent through the course's practical units.",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low",
+          "learning": {
+            "track": "foundations",
+            "provider": "Hugging Face",
+            "level": "intermediate",
+            "publication_label": "Publication date not stated",
+            "prerequisites": "Python and basic LLM knowledge",
+            "cost": "Free",
+            "reviewed_at": "2026-10-29",
+            "compatibility_status": "not_execution_tested",
+            "compatibility": "Agent frameworks change quickly; use each unit's current setup instructions. Examples have not been run by Chronicle.",
+            "course_url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+            "last_checked_at": "2026-12-19T09:43:37.942Z"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "learn_huggingface",
+          "source_name": "Hugging Face Learn",
+          "title": "Hugging Face Agents Course",
+          "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "course",
+      "quality": "mixed",
+      "one_liner": "Learn agent fundamentals, tool use and agent frameworks with hands-on assignments. Build and evaluate an agent through the course's practical units.",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.82,
+      "score": 0.428,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": "Work through the instructional example; check the source description for prerequisites."
+    },
+    {
+      "id": "10c4rd8",
+      "primary": {
+        "id": "10c4rd8",
+        "source_id": "learn_fullstack",
+        "source_name": "Full Stack Deep Learning",
+        "source_role": "learning",
+        "trust": 0.82,
+        "kind_hint": "course",
+        "title": "Full Stack Deep Learning: LLM Bootcamp",
+        "url": "https://fullstackdeeplearning.com/llm-bootcamp",
+        "original_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+        "summary": "Recorded lessons on LLM foundations, prompting, deployment, UX and augmented language models. Useful for product-building concepts; the original tooling is from 2023.",
+        "published_at": "1970-01-01T00:00:00.000Z",
+        "published_at_source": "generated_fallback",
+        "date_confidence": "low",
+        "learning": {
+          "track": "foundations",
+          "provider": "Full Stack Deep Learning",
+          "level": "intermediate",
+          "publication_label": "April 2023 bootcamp",
+          "prerequisites": "Python; ML or web-development experience helpful",
+          "cost": "Free recordings and materials",
+          "reviewed_at": "2026-10-29",
+          "compatibility_status": "historical",
+          "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
+          "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+          "last_checked_at": "2026-12-19T09:43:37.942Z"
+        }
+      },
+      "members": [
+        {
+          "id": "10c4rd8",
+          "source_id": "learn_fullstack",
+          "source_name": "Full Stack Deep Learning",
+          "source_role": "learning",
+          "trust": 0.82,
+          "kind_hint": "course",
+          "title": "Full Stack Deep Learning: LLM Bootcamp",
+          "url": "https://fullstackdeeplearning.com/llm-bootcamp",
+          "original_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+          "summary": "Recorded lessons on LLM foundations, prompting, deployment, UX and augmented language models. Useful for product-building concepts; the original tooling is from 2023.",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low",
+          "learning": {
+            "track": "foundations",
+            "provider": "Full Stack Deep Learning",
+            "level": "intermediate",
+            "publication_label": "April 2023 bootcamp",
+            "prerequisites": "Python; ML or web-development experience helpful",
+            "cost": "Free recordings and materials",
+            "reviewed_at": "2026-10-29",
+            "compatibility_status": "historical",
+            "compatibility": "The publisher warns that tools and model capabilities have evolved. Treat the code as historical; examples have not been run by Chronicle.",
+            "course_url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+            "last_checked_at": "2026-12-19T09:43:37.942Z"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "learn_fullstack",
+          "source_name": "Full Stack Deep Learning",
+          "title": "Full Stack Deep Learning: LLM Bootcamp",
+          "url": "https://fullstackdeeplearning.com/llm-bootcamp",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "course",
+      "quality": "mixed",
+      "one_liner": "Recorded lessons on LLM foundations, prompting, deployment, UX and augmented language models. Useful for product-building concepts; the original tooling is from 2023.",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.82,
+      "score": 0.428,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1uf8szs",
+      "primary": {
+        "id": "1uf8szs",
+        "source_id": "learn_fastai",
+        "source_name": "fast.ai",
+        "source_role": "learning",
+        "trust": 0.82,
+        "kind_hint": "course",
+        "title": "fast.ai: Practical Deep Learning for Coders",
+        "url": "https://course.fast.ai/",
+        "original_url": "https://course.fast.ai/",
+        "summary": "Nine practical lessons using PyTorch and fastai, covering computer vision, NLP, tabular data, recommendation and deployment. Includes exercises for learners with some coding experience.",
+        "published_at": "1970-01-01T00:00:00.000Z",
+        "published_at_source": "generated_fallback",
+        "date_confidence": "low",
+        "learning": {
+          "track": "foundations",
+          "provider": "fast.ai",
+          "level": "beginner",
+          "publication_label": "2022 course · Part 1",
+          "prerequisites": "Some coding experience; no university mathematics required",
+          "cost": "Free",
+          "reviewed_at": "2026-10-29",
+          "compatibility_status": "historical",
+          "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
+          "course_url": "https://course.fast.ai/",
+          "last_checked_at": "2026-12-19T09:43:37.942Z"
+        }
+      },
+      "members": [
+        {
+          "id": "1uf8szs",
+          "source_id": "learn_fastai",
+          "source_name": "fast.ai",
+          "source_role": "learning",
+          "trust": 0.82,
+          "kind_hint": "course",
+          "title": "fast.ai: Practical Deep Learning for Coders",
+          "url": "https://course.fast.ai/",
+          "original_url": "https://course.fast.ai/",
+          "summary": "Nine practical lessons using PyTorch and fastai, covering computer vision, NLP, tabular data, recommendation and deployment. Includes exercises for learners with some coding experience.",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low",
+          "learning": {
+            "track": "foundations",
+            "provider": "fast.ai",
+            "level": "beginner",
+            "publication_label": "2022 course · Part 1",
+            "prerequisites": "Some coding experience; no university mathematics required",
+            "cost": "Free",
+            "reviewed_at": "2026-10-29",
+            "compatibility_status": "historical",
+            "compatibility": "The lessons are the 2022 edition. Check the course's setup guidance before running notebooks; examples have not been run by Chronicle.",
+            "course_url": "https://course.fast.ai/",
+            "last_checked_at": "2026-12-19T09:43:37.942Z"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "learn_fastai",
+          "source_name": "fast.ai",
+          "title": "fast.ai: Practical Deep Learning for Coders",
+          "url": "https://course.fast.ai/",
+          "published_at": "1970-01-01T00:00:00.000Z",
+          "published_at_source": "generated_fallback",
+          "date_confidence": "low"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "course",
+      "quality": "mixed",
+      "one_liner": "Nine practical lessons using PyTorch and fastai, covering computer vision, NLP, tabular data, recommendation and deployment. Includes exercises for learners with some coding experience.",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.82,
+      "score": 0.308,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    }
+  ]
+}
