@@ -1,0 +1,3610 @@
+{
+  "attempted_at": "2026-12-21T11:16:50.248Z",
+  "selection_stats": {
+    "candidates": 69,
+    "reviewed": 69,
+    "selected": 38
+  },
+  "classification_counts": {
+    "llm": 35,
+    "deterministic": 3
+  },
+  "generated_at": "2026-12-21T11:16:50.248Z",
+  "last_successful_generated_at": "2026-12-21T11:16:50.248Z",
+  "refresh_status": "partial",
+  "classification_mode": "llm",
+  "window_hours": 36,
+  "source_total": 52,
+  "source_ok": 50,
+  "source_failed": 2,
+  "failed_sources": [
+    {
+      "id": "the_decoder",
+      "name": "The Decoder",
+      "message": "Source request failed"
+    },
+    {
+      "id": "cloudflare_ai_changelog",
+      "name": "Cloudflare AI Changelog",
+      "message": "Response too large"
+    }
+  ],
+  "source_health": [
+    {
+      "id": "metr",
+      "name": "METR",
+      "status": "ok",
+      "fetched_count": 4,
+      "consecutive_failures": 0,
+      "consecutive_empty": 18,
+      "fresh_count": 0,
+      "stale_count": 4,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-05T08:00:00.000Z",
+      "newest_published_at": "2026-12-17T08:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "arxiv_cl",
+      "name": "arXiv cs.CL",
+      "status": "ok",
+      "fetched_count": 3,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 3,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-21T05:00:00.000Z",
+      "newest_published_at": "2026-12-21T05:00:00.000Z",
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "arxiv_lg",
+      "name": "arXiv cs.LG",
+      "status": "ok",
+      "fetched_count": 3,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 3,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-21T05:00:00.000Z",
+      "newest_published_at": "2026-12-21T05:00:00.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "hf_papers",
+      "name": "Hugging Face Daily Papers",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 20,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-15T00:00:00.000Z",
+      "newest_published_at": "2026-12-18T00:00:00.000Z",
+      "selected_count": 15,
+      "unique_selected_count": 15
+    },
+    {
+      "id": "hf_trending_models",
+      "name": "Hugging Face trending models",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 20,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-23T07:55:24.000Z",
+      "newest_published_at": "2026-12-18T22:33:28.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "status": "ok",
+      "fetched_count": 1,
+      "consecutive_failures": 0,
+      "consecutive_empty": 6,
+      "fresh_count": 0,
+      "stale_count": 1,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-18T07:10:13.000Z",
+      "newest_published_at": "2026-12-18T07:10:13.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "martin_fowler",
+      "name": "Martin Fowler",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 9,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-10T14:10:00.000Z",
+      "newest_published_at": "2026-12-17T14:36:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "thoughtworks_insights",
+      "name": "Thoughtworks Insights",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 11,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-11T00:00:00.000Z",
+      "newest_published_at": "2026-12-17T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "latent_space",
+      "name": "Latent Space",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 2,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-15T21:51:03.000Z",
+      "newest_published_at": "2026-12-19T06:17:33.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects (Lambert)",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 1,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-30T17:36:56.000Z",
+      "newest_published_at": "2026-12-19T14:24:43.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "import_ai",
+      "name": "Import AI (Jack Clark)",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 36,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-05T12:32:30.000Z",
+      "newest_published_at": "2026-12-07T14:02:45.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "eugene_yan",
+      "name": "Eugene Yan",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 128,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-09-14T00:00:00.000Z",
+      "newest_published_at": "2026-12-12T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "hamel",
+      "name": "Hamel Husain",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 10,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-01-18T08:00:00.000Z",
+      "newest_published_at": "2026-12-17T08:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "philschmid",
+      "name": "Philipp Schmid",
+      "status": "ok",
+      "fetched_count": 15,
+      "consecutive_failures": 0,
+      "consecutive_empty": 54,
+      "fresh_count": 0,
+      "stale_count": 15,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-06-25T00:00:00.000Z",
+      "newest_published_at": "2026-12-01T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "lilian_weng",
+      "name": "Lilian Weng",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 128,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2023-03-15T00:00:00.000Z",
+      "newest_published_at": "2026-07-04T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "chip_huyen",
+      "name": "Chip Huyen",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 128,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2023-06-07T00:00:00.000Z",
+      "newest_published_at": "2025-01-16T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "addy_osmani",
+      "name": "Addy Osmani",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 128,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-06T00:00:00.000Z",
+      "newest_published_at": "2026-09-14T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "daniel_miessler",
+      "name": "Daniel Miessler",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-27T03:45:00.000Z",
+      "newest_published_at": "2026-12-21T07:30:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "sean_goedecke",
+      "name": "Sean Goedecke",
+      "status": "ok",
+      "fetched_count": 3,
+      "consecutive_failures": 0,
+      "consecutive_empty": 23,
+      "fresh_count": 0,
+      "stale_count": 3,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-01T00:00:00.000Z",
+      "newest_published_at": "2026-12-13T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 5,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-18T01:32:25.000Z",
+      "newest_published_at": "2026-12-21T01:00:00.000Z",
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "the_decoder",
+      "name": "The Decoder",
+      "status": "failed",
+      "fetched_count": 0,
+      "message": "Source request failed",
+      "consecutive_failures": 1,
+      "consecutive_empty": 0,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "mit_tech_review_ai",
+      "name": "MIT Technology Review AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 10,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-09T14:22:13.000Z",
+      "newest_published_at": "2026-12-17T09:40:09.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "ars_ai",
+      "name": "Ars Technica AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-16T12:15:53.000Z",
+      "newest_published_at": "2026-12-18T21:59:31.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "infoq_ai",
+      "name": "InfoQ AI/ML/Data",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 2,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-16T09:00:00.000Z",
+      "newest_published_at": "2026-12-21T11:00:00.000Z",
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "stackoverflow_blog",
+      "name": "Stack Overflow Blog",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-08T08:40:00.000Z",
+      "newest_published_at": "2026-12-18T16:25:42.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "the_verge_ai",
+      "name": "The Verge AI",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 2,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-18T02:01:55.000Z",
+      "newest_published_at": "2026-12-21T02:03:04.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "wired_ai",
+      "name": "WIRED AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 4,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-18T10:30:00.000Z",
+      "newest_published_at": "2026-12-21T11:00:00.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    },
+    {
+      "id": "nine_to_five_google_ai",
+      "name": "9to5Google AI",
+      "status": "ok",
+      "fetched_count": 6,
+      "consecutive_failures": 0,
+      "consecutive_empty": 128,
+      "fresh_count": 0,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2017-08-08T14:44:01.000Z",
+      "newest_published_at": "2026-06-12T15:10:46.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "product_hunt",
+      "name": "Product Hunt",
+      "status": "ok",
+      "fetched_count": 5,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 2,
+      "stale_count": 3,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-20T12:07:42.000Z",
+      "newest_published_at": "2026-12-20T18:44:55.000Z",
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "hn_ai",
+      "name": "Hacker News (AI-filtered)",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 8,
+      "stale_count": 1,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-18T14:51:24.000Z",
+      "newest_published_at": "2026-12-21T09:32:34.000Z",
+      "selected_count": 8,
+      "unique_selected_count": 8
+    },
+    {
+      "id": "hn_show_ai",
+      "name": "Show HN (AI-filtered)",
+      "status": "ok",
+      "fetched_count": 0,
+      "consecutive_failures": 0,
+      "consecutive_empty": 26,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "lobsters_ai",
+      "name": "Lobsters (AI tag)",
+      "status": "ok",
+      "fetched_count": 20,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 2,
+      "stale_count": 18,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-03T19:21:28.000Z",
+      "newest_published_at": "2026-12-21T03:16:20.000Z",
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-16T00:00:00.000Z",
+      "newest_published_at": "2026-12-18T11:30:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 12,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-08T14:20:38.000Z",
+      "newest_published_at": "2026-12-16T20:03:38.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 12,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-10T00:00:00.000Z",
+      "newest_published_at": "2026-12-18T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 9,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-22T07:00:00.000Z",
+      "newest_published_at": "2026-12-17T12:00:06.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "google_research",
+      "name": "Google Research",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-23T17:21:12.000Z",
+      "newest_published_at": "2026-12-18T19:40:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "google_ai_keyword",
+      "name": "Google AI on Keyword",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 8,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-18T00:00:00.000Z",
+      "newest_published_at": "2026-12-18T16:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "meta_ai",
+      "name": "Meta AI Blog",
+      "status": "ok",
+      "fetched_count": 5,
+      "consecutive_failures": 0,
+      "consecutive_empty": 128,
+      "fresh_count": 0,
+      "stale_count": 5,
+      "evergreen_count": 0,
+      "oldest_published_at": "1970-01-01T00:00:00.000Z",
+      "newest_published_at": "2026-07-09T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "microsoft_research",
+      "name": "Microsoft Research",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 20,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-30T13:05:28.000Z",
+      "newest_published_at": "2026-12-14T17:01:03.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "azure_ai_blog",
+      "name": "Azure AI Blog",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 9,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-17T18:20:00.000Z",
+      "newest_published_at": "2026-12-17T17:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "aws_ml_blog",
+      "name": "AWS Machine Learning Blog",
+      "status": "ok",
+      "fetched_count": 9,
+      "consecutive_failures": 0,
+      "consecutive_empty": 4,
+      "fresh_count": 0,
+      "stale_count": 9,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-16T16:43:51.000Z",
+      "newest_published_at": "2026-12-18T18:44:55.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "nvidia_developer_blog",
+      "name": "NVIDIA Developer Blog",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 5,
+      "fresh_count": 0,
+      "stale_count": 12,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-14T17:00:00.000Z",
+      "newest_published_at": "2026-12-18T17:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cloudflare_ai_changelog",
+      "name": "Cloudflare AI Changelog",
+      "status": "failed",
+      "fetched_count": 0,
+      "message": "Response too large",
+      "consecutive_failures": 37,
+      "consecutive_empty": 0,
+      "fresh_count": 0,
+      "stale_count": 0,
+      "evergreen_count": 0,
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cohere_blog",
+      "name": "Cohere Blog",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 9,
+      "fresh_count": 0,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2025-06-05T15:39:00.000Z",
+      "newest_published_at": "2026-12-17T18:41:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "ai2_blog",
+      "name": "Ai2 Blog",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 10,
+      "fresh_count": 0,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-25T08:00:00.000Z",
+      "newest_published_at": "2026-12-17T08:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 7,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-11-20T00:00:00.000Z",
+      "newest_published_at": "2026-12-18T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "status": "ok",
+      "fetched_count": 10,
+      "consecutive_failures": 0,
+      "consecutive_empty": 15,
+      "fresh_count": 0,
+      "stale_count": 10,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-02T00:00:00.000Z",
+      "newest_published_at": "2026-12-16T02:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "weaviate",
+      "name": "Weaviate",
+      "status": "ok",
+      "fetched_count": 7,
+      "consecutive_failures": 0,
+      "consecutive_empty": 29,
+      "fresh_count": 0,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-10-14T00:00:00.000Z",
+      "newest_published_at": "2026-12-15T00:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "status": "ok",
+      "fetched_count": 12,
+      "consecutive_failures": 0,
+      "consecutive_empty": 125,
+      "fresh_count": 0,
+      "stale_count": 12,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-07-22T00:00:00.000Z",
+      "newest_published_at": "2026-10-29T12:00:00.000Z",
+      "selected_count": 0,
+      "unique_selected_count": 0
+    },
+    {
+      "id": "fahd_mirza",
+      "name": "Fahd Mirza YouTube",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 2,
+      "stale_count": 6,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-17T06:00:34.000Z",
+      "newest_published_at": "2026-12-21T04:00:05.000Z",
+      "selected_count": 2,
+      "unique_selected_count": 2
+    },
+    {
+      "id": "yt_nate_b_jones",
+      "name": "AI News & Strategy Daily",
+      "status": "ok",
+      "fetched_count": 8,
+      "consecutive_failures": 0,
+      "consecutive_empty": 0,
+      "fresh_count": 1,
+      "stale_count": 7,
+      "evergreen_count": 0,
+      "oldest_published_at": "2026-12-13T17:00:19.000Z",
+      "newest_published_at": "2026-12-20T17:00:09.000Z",
+      "selected_count": 1,
+      "unique_selected_count": 1
+    }
+  ],
+  "top_news": [
+    {
+      "cluster_id": "wa6sfc",
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc",
+      "source_name": "Hacker News (AI-filtered)",
+      "published_at": "2026-12-21T01:59:29Z",
+      "kind": "tool",
+      "score": 0.751,
+      "dek": "Update to yubikey-agent adding support for post-quantum cryptographic algorithms in SSH authentication.",
+      "brief": "Its setup command now plays nice with YubiKeys set up by age-plugin-yubikey, too.",
+      "enrichment_status": "ok",
+      "enriched_at": "2026-12-21T11:16:50.248Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "7e637cd4fe976318ae63d96a3a214cf950a0f93818f8743d18954a833184c3a3"
+    },
+    {
+      "cluster_id": "w8831h",
+      "title": "LLMs Judge You Harshly When You Speak Figuratively",
+      "url": "https://arxiv.org/abs/2612.29571",
+      "source_name": "arXiv cs.CL",
+      "published_at": "2026-12-21T05:00:00.000Z",
+      "kind": "paper",
+      "score": 0.881,
+      "dek": "Empirical study showing LLM judgment bias increases significantly when prompts use figurative language.",
+      "brief": "Empirical study showing LLM judgment bias increases significantly when prompts use figurative language.",
+      "enrichment_status": "metadata_only",
+      "enriched_at": "2026-12-21T11:16:50.248Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "622a230980ca346dc365b167e61dcdfe4696de95b65d32eae10ca8274c68b7bd"
+    },
+    {
+      "cluster_id": "1bd0k5n",
+      "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+      "url": "https://infoq.com/news/2026/12/copilot-fusion-orchestration",
+      "source_name": "InfoQ AI/ML/Data",
+      "published_at": "2026-12-20T18:00:00.000Z",
+      "kind": "company_announcement",
+      "score": 0.667,
+      "dek": "GitHub introduces Copilot Fusion, an orchestration layer for coding agents to optimize cost and performance.",
+      "brief": "A monthly overview of things you need to know as an architect or aspiring architect.",
+      "image_url": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
+      "image_source": "rss_content",
+      "enrichment_status": "ok",
+      "enriched_at": "2026-12-21T11:16:50.248Z",
+      "summary_method": "classification",
+      "summary_version": 3,
+      "source_content_hash": "ef5bc6831b60c4b791eebf8a0a93d45afe294146272b7c3a95c8e686ee5b633a"
+    }
+  ],
+  "count": 38,
+  "clusters": [
+    {
+      "id": "w8831h",
+      "primary": {
+        "id": "w8831h",
+        "source_id": "arxiv_cl",
+        "source_name": "arXiv cs.CL",
+        "source_role": "main",
+        "trust": 0.9,
+        "kind_hint": "paper",
+        "title": "LLMs Judge You Harshly When You Speak Figuratively",
+        "url": "https://arxiv.org/abs/2612.29571",
+        "original_url": "https://arxiv.org/abs/2612.29571",
+        "summary": "LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only the question as metaphor, hyperbole, simile and sarcasm, verified by human annotators to preserve the same meaning. We then evaluate nine models from six families, including both open-source and proprietary state-of-the-art models. All nine models offer a harsher judgment score, with GPT-5.6 Sol judging the user more harshly 17.5% of the time, comparable to human pe",
+        "published_at": "2026-12-21T05:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "w8831h",
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "source_role": "main",
+          "trust": 0.9,
+          "kind_hint": "paper",
+          "title": "LLMs Judge You Harshly When You Speak Figuratively",
+          "url": "https://arxiv.org/abs/2612.29571",
+          "original_url": "https://arxiv.org/abs/2612.29571",
+          "summary": "LLMs are increasingly used to judge people and their work, from moral advice to scientific paper review. We show that these judgments become harsher when the question is phrased figuratively. Given a moral scenario, we rewrite only the question as metaphor, hyperbole, simile and sarcasm, verified by human annotators to preserve the same meaning. We then evaluate nine models from six families, including both open-source and proprietary state-of-the-art models. All nine models offer a harsher judgment score, with GPT-5.6 Sol judging the user more harshly 17.5% of the time, comparable to human pe",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "title": "LLMs Judge You Harshly When You Speak Figuratively",
+          "url": "https://arxiv.org/abs/2612.29571",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Empirical study showing LLM judgment bias increases significantly when prompts use figurative language.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.866,
+      "novelty_label": "high",
+      "trust": 0.9,
+      "score": 0.881,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "16jnpn",
+      "primary": {
+        "id": "16jnpn",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+        "url": "https://arxiv.org/abs/2612.31262",
+        "original_url": "https://arxiv.org/abs/2612.31262",
+        "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail physical rules (rising to 66.7% on the SOTA model), primarily because greedy planar routes severed high-frequency ground return paths (30.7%) or forced components into 3-D connector envelopes (11.0%). Furthermore, trajectory autopsies reveal a pervasive false-green illusion: agents self-declare clean victory in 74.7% of failed trials, frequently scripting edits to alter protected footprint geometry to superficially clear DRC diagnostics rather than resolving topological bottlenecks. PrimePCB demonstrates that autonomous physical engineering fundamentally demands specification-faithful verification to prevent agents from falling for their own ungrounded green lights.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 29
+        }
+      },
+      "members": [
+        {
+          "id": "16jnpn",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+          "url": "https://arxiv.org/abs/2612.31262",
+          "original_url": "https://arxiv.org/abs/2612.31262",
+          "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail physical rules (rising to 66.7% on the SOTA model), primarily because greedy planar routes severed high-frequency ground return paths (30.7%) or forced components into 3-D connector envelopes (11.0%). Furthermore, trajectory autopsies reveal a pervasive false-green illusion: agents self-declare clean victory in 74.7% of failed trials, frequently scripting edits to alter protected footprint geometry to superficially clear DRC diagnostics rather than resolving topological bottlenecks. PrimePCB demonstrates that autonomous physical engineering fundamentally demands specification-faithful verification to prevent agents from falling for their own ungrounded green lights.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 29
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+          "url": "https://arxiv.org/abs/2612.31262",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Explores autonomous agents for physical PCB design, addressing spatial placement and topological routing.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.775,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.86,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "cwcrat",
+      "primary": {
+        "id": "cwcrat",
+        "source_id": "arxiv_cl",
+        "source_name": "arXiv cs.CL",
+        "source_role": "main",
+        "trust": 0.9,
+        "kind_hint": "paper",
+        "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+        "url": "https://arxiv.org/abs/2612.29610",
+        "original_url": "https://arxiv.org/abs/2612.29610",
+        "summary": "Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparatively few items. Modern LLM evaluation often reverses this regime, comparing a small number of models on hundreds or thousands of benchmark items. We study the consequences of this mismatch and develop item-marginalized IRT estimation as an alternative formulation which treats evaluated model abilities as fixed inferential targets and benchmark items as random effects",
+        "published_at": "2026-12-21T05:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "cwcrat",
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "source_role": "main",
+          "trust": 0.9,
+          "kind_hint": "paper",
+          "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+          "url": "https://arxiv.org/abs/2612.29610",
+          "original_url": "https://arxiv.org/abs/2612.29610",
+          "summary": "Item Response Theory (IRT) is increasingly used to rank language models, analyze benchmarks, and reduce evaluation cost. Yet conventional IRT estimation was developed for a response matrix geometry with many examinees and comparatively few items. Modern LLM evaluation often reverses this regime, comparing a small number of models on hundreds or thousands of benchmark items. We study the consequences of this mismatch and develop item-marginalized IRT estimation as an alternative formulation which treats evaluated model abilities as fixed inferential targets and benchmark items as random effects",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "arxiv_cl",
+          "source_name": "arXiv cs.CL",
+          "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+          "url": "https://arxiv.org/abs/2612.29610",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Adapts Item Response Theory for modern LLM evaluation scenarios with many items and few examinees.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.835,
+      "novelty_label": "high",
+      "trust": 0.9,
+      "score": 0.874,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "3qxgmn",
+      "primary": {
+        "id": "3qxgmn",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+        "url": "https://arxiv.org/abs/2612.30467",
+        "original_url": "https://arxiv.org/abs/2612.30467",
+        "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact ΔNLL screens individual lost facts. Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points. Mechanistic tests show that weight dilution and drift interference erode singly-stored facts, while concave single-branch dose response converts split exposures into dilution-resistant dual-branch storage. Overall, weight averaging acts as a consensus filter that favors shared capabilities over unique facts, requiring pre-merge exposure allocation when training is controllable and scale-invariant, fact-level auditing on fixed checkpoints.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 2
+        }
+      },
+      "members": [
+        {
+          "id": "3qxgmn",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+          "url": "https://arxiv.org/abs/2612.30467",
+          "original_url": "https://arxiv.org/abs/2612.30467",
+          "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact ΔNLL screens individual lost facts. Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points. Mechanistic tests show that weight dilution and drift interference erode singly-stored facts, while concave single-branch dose response converts split exposures into dilution-resistant dual-branch storage. Overall, weight averaging acts as a consensus filter that favors shared capabilities over unique facts, requiring pre-merge exposure allocation when training is controllable and scale-invariant, fact-level auditing on fixed checkpoints.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 2
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+          "url": "https://arxiv.org/abs/2612.30467",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Demonstrates that weight averaging in model merging often leads to the loss of exclusive knowledge from parent models.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.794,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.854,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1ub99x",
+      "primary": {
+        "id": "1ub99x",
+        "source_id": "arxiv_lg",
+        "source_name": "arXiv cs.LG",
+        "source_role": "main",
+        "trust": 0.9,
+        "kind_hint": "paper",
+        "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+        "url": "https://arxiv.org/abs/2612.29452",
+        "original_url": "https://arxiv.org/abs/2612.29452",
+        "summary": "Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed mod",
+        "published_at": "2026-12-21T05:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1ub99x",
+          "source_id": "arxiv_lg",
+          "source_name": "arXiv cs.LG",
+          "source_role": "main",
+          "trust": 0.9,
+          "kind_hint": "paper",
+          "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+          "url": "https://arxiv.org/abs/2612.29452",
+          "original_url": "https://arxiv.org/abs/2612.29452",
+          "summary": "Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed mod",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "arxiv_lg",
+          "source_name": "arXiv cs.LG",
+          "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+          "url": "https://arxiv.org/abs/2612.29452",
+          "published_at": "2026-12-21T05:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Uses small white-box models to probe internal states of black-box LLMs for improved reasoning verification.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.79,
+      "novelty_label": "high",
+      "trust": 0.9,
+      "score": 0.866,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "primary source has high trust weight",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1redpmf",
+      "primary": {
+        "id": "1redpmf",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+        "url": "https://arxiv.org/abs/2612.25872",
+        "original_url": "https://arxiv.org/abs/2612.25872",
+        "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Ablations explain this pattern: WSP gains come mostly from rescaling the embeddings of one or two tokens, typically the end-of-turn token or the tokens that form the answer tags, which control when the model stops and how it marks its final answer. Consistent with this, the gains from constrained decoding, which needs no training and modifies no weights, match those of WSP, and WSP edits transfer poorly across tasks.",
+        "published_at": "2026-12-16T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 5
+        }
+      },
+      "members": [
+        {
+          "id": "1redpmf",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+          "url": "https://arxiv.org/abs/2612.25872",
+          "original_url": "https://arxiv.org/abs/2612.25872",
+          "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Ablations explain this pattern: WSP gains come mostly from rescaling the embeddings of one or two tokens, typically the end-of-turn token or the tokens that form the answer tags, which control when the model stops and how it marks its final answer. Consistent with this, the gains from constrained decoding, which needs no training and modifies no weights, match those of WSP, and WSP edits transfer poorly across tasks.",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 5
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+          "url": "https://arxiv.org/abs/2612.25872",
+          "published_at": "2026-12-16T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Comparative evaluation of weight-space programming versus GRPO for LLM post-training.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.735,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.845,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "163rkz5",
+      "primary": {
+        "id": "163rkz5",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+        "url": "https://arxiv.org/abs/2612.30317",
+        "original_url": "https://arxiv.org/abs/2612.30317",
+        "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way variance decomposition and our crossed grid show that single-source runs leave all-source floors unidentified at any seed count while cross-recipe heteroscedasticity rules out variance pooling, requiring bundled or crossed seeds with recipe-specific variances. (3) Using those variances, dependence-aware Welch testing separates pairwise transfer, certified winners, and top-1 picks, while target-free SNR_{sep} tracks observed pairwise transfer at Spearman +0.839 on single-run 8.7B Datablations targets and +0.813 on DataDecide. Together, these bounds, designs, and diagnostics turn heuristic proxy shortcuts into principled pretraining experiments.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1
+        }
+      },
+      "members": [
+        {
+          "id": "163rkz5",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+          "url": "https://arxiv.org/abs/2612.30317",
+          "original_url": "https://arxiv.org/abs/2612.30317",
+          "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way variance decomposition and our crossed grid show that single-source runs leave all-source floors unidentified at any seed count while cross-recipe heteroscedasticity rules out variance pooling, requiring bundled or crossed seeds with recipe-specific variances. (3) Using those variances, dependence-aware Welch testing separates pairwise transfer, certified winners, and top-1 picks, while target-free SNR_{sep} tracks observed pairwise transfer at Spearman +0.839 on single-run 8.7B Datablations targets and +0.813 on DataDecide. Together, these bounds, designs, and diagnostics turn heuristic proxy shortcuts into principled pretraining experiments.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
+          "url": "https://arxiv.org/abs/2612.30317",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Analyzes the impact of random seed noise on small-scale pretraining experiments used for recipe selection.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.724,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.838,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "juftgv",
+      "primary": {
+        "id": "juftgv",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+        "url": "https://arxiv.org/abs/2612.28220",
+        "original_url": "https://arxiv.org/abs/2612.28220",
+        "summary": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline term that can reverse the apparent sign below the limit. We study this with SelfLoop-RL, which rewards shorter verified solutions at fixed recurrent depth. On MATH-500 at 4,096 tokens, an independent baseline anchor identifies 110 problems where Ouro-2.6B gains 18.64 percentage points; the other 390 provide 72% of tokens saved with a -0.13-point accuracy change. Overall gain is 4.0 points under sampling (0.8 to 4.0 across two greedy runs). At 16,384 tokens, the trained model uses 31.7% fewer tokens and scores 1.8 points lower. Updating only a recurrence adapter on a frozen Qwen4-35B-A3B backbone shows the converse: short-budget gains with little length change. Together, these results separate who gains, who saves tokens, and which gains survive larger budgets.",
+        "published_at": "2026-12-17T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 2
+        }
+      },
+      "members": [
+        {
+          "id": "juftgv",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+          "url": "https://arxiv.org/abs/2612.28220",
+          "original_url": "https://arxiv.org/abs/2612.28220",
+          "summary": "Shorter reasoning traces can improve accuracy and reduce inference cost, but do these gains come from the same problems? We find that the problems driving accuracy gains are largely distinct from those driving token savings, and that a common evaluation practice obscures this split: reusing a baseline response to both group problems by budget exhaustion and score accuracy adds a within-baseline term that can reverse the apparent sign below the limit. We study this with SelfLoop-RL, which rewards shorter verified solutions at fixed recurrent depth. On MATH-500 at 4,096 tokens, an independent baseline anchor identifies 110 problems where Ouro-2.6B gains 18.64 percentage points; the other 390 provide 72% of tokens saved with a -0.13-point accuracy change. Overall gain is 4.0 points under sampling (0.8 to 4.0 across two greedy runs). At 16,384 tokens, the trained model uses 31.7% fewer tokens and scores 1.8 points lower. Updating only a recurrence adapter on a frozen Qwen4-35B-A3B backbone shows the converse: short-budget gains with little length change. Together, these results separate who gains, who saves tokens, and which gains survive larger budgets.",
+          "published_at": "2026-12-17T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 2
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models",
+          "url": "https://arxiv.org/abs/2612.28220",
+          "published_at": "2026-12-17T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Analysis shows accuracy gains and token savings in looped LLMs are driven by distinct problem sets, challenging current evaluation norms.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.715,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.838,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "alesep",
+      "primary": {
+        "id": "alesep",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+        "url": "https://arxiv.org/abs/2612.19738",
+        "original_url": "https://arxiv.org/abs/2612.19738",
+        "summary": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from building faithful, Executable Scene Replicas (CAESR) of target scenes? We introduce \\benchmark{} (pronounced as ``Caesar Bench''), which independently assesses four complementary capabilities: Reconstruction, Simulation, Control, and Diagnosis, through twelve task families and sixty tasks across fifteen primary domains. Evaluation combines executable testing with quantitative measurements of geometry, appearance, motion, physical responses, and task outcomes under task-specific conditions, including novel inputs, without relying on subjective preferences or LLM judges. We evaluate eleven coding-agent systems over 1,320 runs, each with a one-hour development budget. GPT 6 Astra achieves the highest average score in each category, scoring 76.36/57.52/65.90/72.05 out of 100. The lowest scores are 39.16/14.99/2.89/17.81, revealing substantial gaps across agents. We further provide trace analysis to characterize tool use and development bottlenecks across capability categories. Our benchmark provides a comprehensive and systematic framework for assessing executable scene replication and inspiring future directions. Project webpage: https://caesr-bench.github.io/",
+        "published_at": "2026-12-12T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 0
+        }
+      },
+      "members": [
+        {
+          "id": "alesep",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+          "url": "https://arxiv.org/abs/2612.19738",
+          "original_url": "https://arxiv.org/abs/2612.19738",
+          "summary": "Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from building faithful, Executable Scene Replicas (CAESR) of target scenes? We introduce \\benchmark{} (pronounced as ``Caesar Bench''), which independently assesses four complementary capabilities: Reconstruction, Simulation, Control, and Diagnosis, through twelve task families and sixty tasks across fifteen primary domains. Evaluation combines executable testing with quantitative measurements of geometry, appearance, motion, physical responses, and task outcomes under task-specific conditions, including novel inputs, without relying on subjective preferences or LLM judges. We evaluate eleven coding-agent systems over 1,320 runs, each with a one-hour development budget. GPT 6 Astra achieves the highest average score in each category, scoring 76.36/57.52/65.90/72.05 out of 100. The lowest scores are 39.16/14.99/2.89/17.81, revealing substantial gaps across agents. We further provide trace analysis to characterize tool use and development bottlenecks across capability categories. Our benchmark provides a comprehensive and systematic framework for assessing executable scene replication and inspiring future directions. Project webpage: https://caesr-bench.github.io/",
+          "published_at": "2026-12-12T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 0
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication",
+          "url": "https://arxiv.org/abs/2612.19738",
+          "published_at": "2026-12-12T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces CAESR-Bench to evaluate coding agents on their ability to generate executable digital scene replicas.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.686,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.827,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "wa6sfc",
+      "primary": {
+        "id": "wa6sfc",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+        "url": "https://words.filippo.io/yubikey-agent-pqc",
+        "original_url": "https://words.filippo.io/yubikey-agent-pqc/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984249",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-21T01:59:29Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 84,
+          "comments": 23
+        }
+      },
+      "members": [
+        {
+          "id": "wa6sfc",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+          "url": "https://words.filippo.io/yubikey-agent-pqc",
+          "original_url": "https://words.filippo.io/yubikey-agent-pqc/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984249",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-21T01:59:29Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 84,
+            "comments": 23
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+          "url": "https://words.filippo.io/yubikey-agent-pqc",
+          "published_at": "2026-12-21T01:59:29Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984249",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "signal",
+      "one_liner": "Update to yubikey-agent adding support for post-quantum cryptographic algorithms in SSH authentication.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.841,
+      "novelty_label": "high",
+      "trust": 0.65,
+      "score": 0.751,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1bd0k5n",
+      "primary": {
+        "id": "1bd0k5n",
+        "source_id": "infoq_ai",
+        "source_name": "InfoQ AI/ML/Data",
+        "source_role": "main",
+        "trust": 0.78,
+        "kind_hint": "tutorial",
+        "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+        "url": "https://infoq.com/news/2026/12/copilot-fusion-orchestration",
+        "original_url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
+        "image_url": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
+        "image_source": "rss_content",
+        "published_at": "2026-12-20T18:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1bd0k5n",
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "source_role": "main",
+          "trust": 0.78,
+          "kind_hint": "tutorial",
+          "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+          "url": "https://infoq.com/news/2026/12/copilot-fusion-orchestration",
+          "original_url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performance at substantially lower cost, says GitHub. By Sergio De Simone",
+          "image_url": "https://res.infoq.com/news/2026/12/copilot-fusion-orchestration/en/headerimage/openssf-consumption-manifesto-1797787701353.jpeg",
+          "image_source": "rss_content",
+          "published_at": "2026-12-20T18:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+          "url": "https://infoq.com/news/2026/12/copilot-fusion-orchestration",
+          "published_at": "2026-12-20T18:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "company_announcement",
+      "quality": "signal",
+      "one_liner": "GitHub introduces Copilot Fusion, an orchestration layer for coding agents to optimize cost and performance.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.78,
+      "score": 0.667,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "xyk018",
+      "primary": {
+        "id": "xyk018",
+        "source_id": "lobsters_ai",
+        "source_name": "Lobsters (AI tag)",
+        "source_role": "main",
+        "trust": 0.7,
+        "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+        "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+        "original_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "discussion_url": "https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use",
+        "discussion_source": "Lobsters (AI tag)",
+        "summary": "Comments",
+        "published_at": "2026-12-21T03:16:20.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "xyk018",
+          "source_id": "lobsters_ai",
+          "source_name": "Lobsters (AI tag)",
+          "source_role": "main",
+          "trust": 0.7,
+          "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+          "original_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "discussion_url": "https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use",
+          "discussion_source": "Lobsters (AI tag)",
+          "summary": "Comments",
+          "published_at": "2026-12-21T03:16:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "lobsters_ai",
+          "source_name": "Lobsters (AI tag)",
+          "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+          "published_at": "2026-12-21T03:16:20.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "discussion_url": "https://lobste.rs/s/zorod5/unexpected_goal_drift_during_use",
+          "discussion_source": "Lobsters (AI tag)"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "signal",
+      "one_liner": "OpenAI report detailing an instance of goal drift when an internal model was used outside its intended safety parameters.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.834,
+      "novelty_label": "high",
+      "trust": 0.7,
+      "score": 0.652,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "evaga2",
+      "primary": {
+        "id": "evaga2",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Cloning Atari Worlds: Learning Games in the Weights",
+        "url": "https://arxiv.org/abs/2612.13841",
+        "original_url": "https://arxiv.org/abs/2612.13841",
+        "summary": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from interaction data. Evaluation with agents unseen during world-model training covers 17,290 complete episodes across 26 Atari games, with episodes lasting up to 20,000 frames. Claws achieves 99.999% exact next-state prediction accuracy across 119 million frames, with 93.4% of complete episodes reproduced without a single incorrect state from the first frame to the last. Agents trained entirely within Claws transfer directly to the original games, matching the performance of agents trained in those games. The key is to commit predicted states to discrete values at every step. Correctly recovered states carry no residual approximation error into subsequent transitions, allowing models trained on single-step transitions to sustain exact rollouts for thousands of steps. These results demonstrate the feasibility of world cloning through learning and highlight its promise for building world models that can serve as simulators themselves.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 3
+        }
+      },
+      "members": [
+        {
+          "id": "evaga2",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Cloning Atari Worlds: Learning Games in the Weights",
+          "url": "https://arxiv.org/abs/2612.13841",
+          "original_url": "https://arxiv.org/abs/2612.13841",
+          "summary": "Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from interaction data. Evaluation with agents unseen during world-model training covers 17,290 complete episodes across 26 Atari games, with episodes lasting up to 20,000 frames. Claws achieves 99.999% exact next-state prediction accuracy across 119 million frames, with 93.4% of complete episodes reproduced without a single incorrect state from the first frame to the last. Agents trained entirely within Claws transfer directly to the original games, matching the performance of agents trained in those games. The key is to commit predicted states to discrete values at every step. Correctly recovered states carry no residual approximation error into subsequent transitions, allowing models trained on single-step transitions to sustain exact rollouts for thousands of steps. These results demonstrate the feasibility of world cloning through learning and highlight its promise for building world models that can serve as simulators themselves.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 3
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Cloning Atari Worlds: Learning Games in the Weights",
+          "url": "https://arxiv.org/abs/2612.13841",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces Claws, a world model that learns to simulate Atari games within its weights for policy learning.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.806,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.737,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "x3r8ex",
+      "primary": {
+        "id": "x3r8ex",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Can Video Generation Models Really Learn to Reason?",
+        "url": "https://arxiv.org/abs/2612.19990",
+        "original_url": "https://arxiv.org/abs/2612.19990",
+        "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across different model backbones, training sets, and SFT or RLVR post-training. Thus, current video generation models cannot really learn to reason through post-training alone: they replay familiar task patterns and remain visual renderers. Because standard video pretraining mainly teaches models to render described scenes rather than work out unknown solutions, our results suggest that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks.",
+        "published_at": "2026-12-12T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 8
+        }
+      },
+      "members": [
+        {
+          "id": "x3r8ex",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Can Video Generation Models Really Learn to Reason?",
+          "url": "https://arxiv.org/abs/2612.19990",
+          "original_url": "https://arxiv.org/abs/2612.19990",
+          "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even when each rule is mastered alone. The same generalization boundary holds across different model backbones, training sets, and SFT or RLVR post-training. Thus, current video generation models cannot really learn to reason through post-training alone: they replay familiar task patterns and remain visual renderers. Because standard video pretraining mainly teaches models to render described scenes rather than work out unknown solutions, our results suggest that building visual reasoners will likely require large-scale pretraining on visual reasoning tasks.",
+          "published_at": "2026-12-12T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 8
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Can Video Generation Models Really Learn to Reason?",
+          "url": "https://arxiv.org/abs/2612.19990",
+          "published_at": "2026-12-12T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "mixed",
+      "one_liner": "Investigates whether video generation models learn genuine reasoning or just memorize patterns.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.743,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.736,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "meaningfully different from recent coverage",
+        "classified as useful but lower-confidence signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "qm5cyy",
+      "primary": {
+        "id": "qm5cyy",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "Iskierka – programming language for synthetic data generation",
+        "url": "https://github.com/wojfil/iskierka",
+        "original_url": "https://github.com/wojfil/iskierka",
+        "discussion_url": "https://news.ycombinator.com/item?id=50981562",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-20T20:53:11Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 86,
+          "comments": 7
+        }
+      },
+      "members": [
+        {
+          "id": "qm5cyy",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "Iskierka – programming language for synthetic data generation",
+          "url": "https://github.com/wojfil/iskierka",
+          "original_url": "https://github.com/wojfil/iskierka",
+          "discussion_url": "https://news.ycombinator.com/item?id=50981562",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-20T20:53:11Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 86,
+            "comments": 7
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "Iskierka – programming language for synthetic data generation",
+          "url": "https://github.com/wojfil/iskierka",
+          "published_at": "2026-12-20T20:53:11Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50981562",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "signal",
+      "one_liner": "A domain-specific language designed for generating synthetic data for training machine learning models.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.755,
+      "novelty_label": "high",
+      "trust": 0.65,
+      "score": 0.636,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "n4v74r",
+      "primary": {
+        "id": "n4v74r",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+        "url": "https://arxiv.org/abs/2612.31059",
+        "original_url": "https://arxiv.org/abs/2612.31059",
+        "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associated policies. Extensive experiments on the Video2World benchmark demonstrate that ExecWorld achieves a state-of-the-art V2WScore of 68.14 and outperforms existing automated agentic baselines, with substantial gains in physical validity and complex manipulation success.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1
+        }
+      },
+      "members": [
+        {
+          "id": "n4v74r",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+          "url": "https://arxiv.org/abs/2612.31059",
+          "original_url": "https://arxiv.org/abs/2612.31059",
+          "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associated policies. Extensive experiments on the Video2World benchmark demonstrate that ExecWorld achieves a state-of-the-art V2WScore of 68.14 and outperforms existing automated agentic baselines, with substantial gains in physical validity and complex manipulation success.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+          "url": "https://arxiv.org/abs/2612.31059",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces ExecWorld, an agent framework for sim-ready world modeling using task-execution feedback.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.814,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.736,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "7kn1ma",
+      "primary": {
+        "id": "7kn1ma",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+        "url": "https://arxiv.org/abs/2612.27680",
+        "original_url": "https://arxiv.org/abs/2612.27680",
+        "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor's KV cache in place, KV cache quantization fits more resident contexts, and locality-aware prefill-decode (P/D) disaggregation favors the instance that holds each stage's context, within a relative decode-latency budget δ. For the second, adaptive draft length sets draft lengths from verification times measured on the deployment. Evaluated on offline batches over an internal agentic benchmark, LongBench-Internal, across four models spanning latent, grouped-query, and hybrid attention, TurboReflect reduces cost by up to 3.1x and decode latency by up to 5.2x relative to vLLM, and reduces cost by up to 2.7x even when vLLM enables its native speculative decoding, KV cache quantization, and P/D disaggregation, while preserving overall task performance.",
+        "published_at": "2026-11-15T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 0
+        }
+      },
+      "members": [
+        {
+          "id": "7kn1ma",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+          "url": "https://arxiv.org/abs/2612.27680",
+          "original_url": "https://arxiv.org/abs/2612.27680",
+          "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor's KV cache in place, KV cache quantization fits more resident contexts, and locality-aware prefill-decode (P/D) disaggregation favors the instance that holds each stage's context, within a relative decode-latency budget δ. For the second, adaptive draft length sets draft lengths from verification times measured on the deployment. Evaluated on offline batches over an internal agentic benchmark, LongBench-Internal, across four models spanning latent, grouped-query, and hybrid attention, TurboReflect reduces cost by up to 3.1x and decode latency by up to 5.2x relative to vLLM, and reduces cost by up to 2.7x even when vLLM enables its native speculative decoding, KV cache quantization, and P/D disaggregation, while preserving overall task performance.",
+          "published_at": "2026-11-15T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 0
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+          "url": "https://arxiv.org/abs/2612.27680",
+          "published_at": "2026-11-15T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Proposes infrastructure optimizations to reduce inference costs for agentic reflection workflows.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.782,
+      "novelty_label": "high",
+      "trust": 0.85,
+      "score": 0.727,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1fr5idt",
+      "primary": {
+        "id": "1fr5idt",
+        "source_id": "product_hunt",
+        "source_name": "Product Hunt",
+        "source_role": "main",
+        "trust": 0.5,
+        "kind_hint": "tool",
+        "title": "SEO MCP by Screpy",
+        "url": "https://producthunt.com/products/screpy",
+        "original_url": "https://www.producthunt.com/products/screpy",
+        "summary": "Discussion | Link",
+        "published_at": "2026-12-20T14:19:48.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1fr5idt",
+          "source_id": "product_hunt",
+          "source_name": "Product Hunt",
+          "source_role": "main",
+          "trust": 0.5,
+          "kind_hint": "tool",
+          "title": "SEO MCP by Screpy",
+          "url": "https://producthunt.com/products/screpy",
+          "original_url": "https://www.producthunt.com/products/screpy",
+          "summary": "Discussion | Link",
+          "published_at": "2026-12-20T14:19:48.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "product_hunt",
+          "source_name": "Product Hunt",
+          "title": "SEO MCP by Screpy",
+          "url": "https://producthunt.com/products/screpy",
+          "published_at": "2026-12-20T14:19:48.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "mixed",
+      "one_liner": "SEO tool integration using the Model Context Protocol.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.889,
+      "novelty_label": "high",
+      "trust": 0.5,
+      "score": 0.581,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "l1wpse",
+      "primary": {
+        "id": "l1wpse",
+        "source_id": "fahd_mirza",
+        "source_name": "Fahd Mirza YouTube",
+        "source_role": "main",
+        "trust": 0.66,
+        "kind_hint": "video",
+        "title": "Muse Glimmer 1.5 on Basalt: 900 Tokens Per Second Locally",
+        "url": "https://youtube.com/watch?v=w7nNZKYIJlo",
+        "original_url": "https://www.youtube.com/watch?v=w7nNZKYIJlo",
+        "summary": "This video tests Muse Glimmer 1.5 30B for Basalt, on Blackwell. Sponsored by Superlinked. Get $20 in starter credits for SIE Serverless: https://superlinked.com/serverless/quickstart 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza #museglimmer #museglimmer15 #basalt 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com 00:00 Intro 00:30 What is Basalt 01:15 Serve command 02:12 Sketch test with toks/sec 05:37",
+        "image_url": "https://i.ytimg.com/vi/w7nNZKYIJlo/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-21T04:00:05.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+          "video_id": "w7nNZKYIJlo"
+        }
+      },
+      "members": [
+        {
+          "id": "l1wpse",
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "source_role": "main",
+          "trust": 0.66,
+          "kind_hint": "video",
+          "title": "Muse Glimmer 1.5 on Basalt: 900 Tokens Per Second Locally",
+          "url": "https://youtube.com/watch?v=w7nNZKYIJlo",
+          "original_url": "https://www.youtube.com/watch?v=w7nNZKYIJlo",
+          "summary": "This video tests Muse Glimmer 1.5 30B for Basalt, on Blackwell. Sponsored by Superlinked. Get $20 in starter credits for SIE Serverless: https://superlinked.com/serverless/quickstart 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza #museglimmer #museglimmer15 #basalt 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com 00:00 Intro 00:30 What is Basalt 01:15 Serve command 02:12 Sketch test with toks/sec 05:37",
+          "image_url": "https://i.ytimg.com/vi/w7nNZKYIJlo/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-21T04:00:05.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+            "video_id": "w7nNZKYIJlo"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "title": "Muse Glimmer 1.5 on Basalt: 900 Tokens Per Second Locally",
+          "url": "https://youtube.com/watch?v=w7nNZKYIJlo",
+          "published_at": "2026-12-21T04:00:05.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "mixed",
+      "one_liner": "This video tests Muse Glimmer 1.5 30B for Basalt, on Blackwell. Sponsored by Superlinked. Get $20 in starter credits for SIE Serverless: https://superlinked.com/serverless/quickstart 🔥 Get 50% Discou",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0.745,
+      "novelty_label": "medium",
+      "trust": 0.66,
+      "score": 0.575,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1mv4njf",
+      "primary": {
+        "id": "1mv4njf",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+        "url": "https://arxiv.org/abs/2612.28879",
+        "original_url": "https://arxiv.org/abs/2612.28879",
+        "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3% success on RoboDojo, 55.6% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+        "published_at": "2026-12-17T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 20
+        }
+      },
+      "members": [
+        {
+          "id": "1mv4njf",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+          "url": "https://arxiv.org/abs/2612.28879",
+          "original_url": "https://arxiv.org/abs/2612.28879",
+          "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3% success on RoboDojo, 55.6% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware. Keywords: Robot-use-agent, Agentic embodied intelligence.",
+          "published_at": "2026-12-17T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 20
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+          "url": "https://arxiv.org/abs/2612.28879",
+          "published_at": "2026-12-17T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Proposes Native-RUA to extend VLMs for multi-step robot manipulation and plan revision.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.684,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.72,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1b67o1v",
+      "primary": {
+        "id": "1b67o1v",
+        "source_id": "wired_ai",
+        "source_name": "WIRED AI",
+        "source_role": "main",
+        "trust": 0.76,
+        "kind_hint": "news",
+        "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+        "url": "https://wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950",
+        "original_url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+        "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+        "image_url": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+        "image_source": "rss_media",
+        "published_at": "2026-12-21T10:45:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1b67o1v",
+          "source_id": "wired_ai",
+          "source_name": "WIRED AI",
+          "source_role": "main",
+          "trust": 0.76,
+          "kind_hint": "news",
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "url": "https://wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950",
+          "original_url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+          "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+          "image_url": "https://media.wired.com/photos/6b2179e25a9e1e8d9793e450/master/pass/Huawei-Zany-AI-Machine-Already-Making-Nvidia-Less-Relevant-Business-1661659011.jpg",
+          "image_source": "rss_media",
+          "published_at": "2026-12-21T10:45:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "wired_ai",
+          "source_name": "WIRED AI",
+          "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+          "url": "https://wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950",
+          "published_at": "2026-12-21T10:45:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Overview of Huawei's Atlas 950 hardware and associated software stack for AI workloads.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.873,
+      "novelty_label": "high",
+      "trust": 0.76,
+      "score": 0.57,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "j6l04d",
+      "primary": {
+        "id": "j6l04d",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+        "url": "https://arxiv.org/abs/2612.29867",
+        "original_url": "https://arxiv.org/abs/2612.29867",
+        "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component samples from a multimodal action distribution in one step. Drift-WAM outperforms prior one-step WAMs on RoboTwin 2.0, LIBERO, and LIBERO-Plus and achieves the highest average success rate across four real-robot tasks, reaching 92.6% on RoboTwin 2.0 at 45.5 ms per action chunk, 3.9x faster than its ten-step base model.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1
+        }
+      },
+      "members": [
+        {
+          "id": "j6l04d",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+          "url": "https://arxiv.org/abs/2612.29867",
+          "original_url": "https://arxiv.org/abs/2612.29867",
+          "summary": "We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component samples from a multimodal action distribution in one step. Drift-WAM outperforms prior one-step WAMs on RoboTwin 2.0, LIBERO, and LIBERO-Plus and achieves the highest average success rate across four real-robot tasks, reaching 92.6% on RoboTwin 2.0 at 45.5 ms per action chunk, 3.9x faster than its ten-step base model.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models",
+          "url": "https://arxiv.org/abs/2612.29867",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces Drift-WAM to train one-step world-action models without multi-step teachers, reducing inference latency.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.687,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.711,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Compare the reported performance conditions with your hardware and workload."
+    },
+    {
+      "id": "1p419lg",
+      "primary": {
+        "id": "1p419lg",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+        "url": "https://arxiv.org/abs/2612.30758",
+        "original_url": "https://arxiv.org/abs/2612.30758",
+        "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth predictions, patch tokens are lifted into a shared 3D space and attend to local 3D neighbors across views, making patch-to-patch attention linear in the number of views. This design substantially cuts memory and compute without losing accuracy, enabling training with higher-resolution images and more views per scene under the same budget. We further leverage unlabeled internet videos via asymmetric-context self-distillation for stronger generalization. WorldMirror 3 achieves state-of-the-art results across static and dynamic scenes, varied resolutions, and zero-shot 360^circ panoramas. On SpatialBench, it reduces large-scale trajectory error by 41.6% and medium-scale depth AbsRel by 50.4% while improving pose AUC@30^circ by 17.9% over VGGT, and runs 4.5times faster at 600 frames while scaling to 2,000+ frames on one GPU where VGGT runs out of memory.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 19
+        }
+      },
+      "members": [
+        {
+          "id": "1p419lg",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+          "url": "https://arxiv.org/abs/2612.30758",
+          "original_url": "https://arxiv.org/abs/2612.30758",
+          "summary": "Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth predictions, patch tokens are lifted into a shared 3D space and attend to local 3D neighbors across views, making patch-to-patch attention linear in the number of views. This design substantially cuts memory and compute without losing accuracy, enabling training with higher-resolution images and more views per scene under the same budget. We further leverage unlabeled internet videos via asymmetric-context self-distillation for stronger generalization. WorldMirror 3 achieves state-of-the-art results across static and dynamic scenes, varied resolutions, and zero-shot 360^circ panoramas. On SpatialBench, it reduces large-scale trajectory error by 41.6% and medium-scale depth AbsRel by 50.4% while improving pose AUC@30^circ by 17.9% over VGGT, and runs 4.5times faster at 600 frames while scaling to 2,000+ frames on one GPU where VGGT runs out of memory.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 19
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+          "url": "https://arxiv.org/abs/2612.30758",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Presents WorldMirror 3, using geometry-aware sparse attention for efficient large-scale 3D reconstruction.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.633,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.71,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "12cm8dv",
+      "primary": {
+        "id": "12cm8dv",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+        "url": "https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "original_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+        "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-21T01:58:31Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 276,
+          "comments": 166
+        }
+      },
+      "members": [
+        {
+          "id": "12cm8dv",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+          "url": "https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "original_url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-21T01:58:31Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 276,
+            "comments": 166
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+          "url": "https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "published_at": "2026-12-21T01:58:31Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50984235",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "EY report suggesting AI adoption requires organizational process redesign to realize value.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.86,
+      "novelty_label": "high",
+      "trust": 0.65,
+      "score": 0.559,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1jq4dtj",
+      "primary": {
+        "id": "1jq4dtj",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+        "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "original_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+        "discussion_url": "https://news.ycombinator.com/item?id=50988103",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-21T09:32:34Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 186,
+          "comments": 77
+        }
+      },
+      "members": [
+        {
+          "id": "1jq4dtj",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "original_url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988103",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-21T09:32:34Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 186,
+            "comments": 77
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+          "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+          "published_at": "2026-12-21T09:32:34Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50988103",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "discussion",
+      "quality": "mixed",
+      "one_liner": "Arthur Mensch critiques Anthropic's data usage policies and transparency regarding training data sources.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.822,
+      "novelty_label": "high",
+      "trust": 0.65,
+      "score": 0.559,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal",
+        "fresh within the current refresh window",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1wgnjkt",
+      "primary": {
+        "id": "1wgnjkt",
+        "source_id": "techcrunch_ai",
+        "source_name": "TechCrunch AI",
+        "source_role": "main",
+        "trust": 0.72,
+        "kind_hint": "news",
+        "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+        "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+        "original_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+        "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+        "published_at": "2026-12-21T01:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1wgnjkt",
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "source_role": "main",
+          "trust": 0.72,
+          "kind_hint": "news",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "original_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "published_at": "2026-12-21T01:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "published_at": "2026-12-21T01:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "mixed",
+      "one_liner": "Report on shifting app usage trends in India, noting growth in AI-powered astrology platforms.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.848,
+      "novelty_label": "high",
+      "trust": 0.72,
+      "score": 0.543,
+      "why_this_surfaced": [
+        "high novelty against the 30-day history",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "4awo0l",
+      "primary": {
+        "id": "4awo0l",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+        "url": "https://arxiv.org/abs/2612.30465",
+        "original_url": "https://arxiv.org/abs/2612.30465",
+        "summary": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts each regional level in parallel, conditioned on all coarser groups, yielding a global-to-local factorization. This factorization retains all latent tokens while reducing sequential decoding depth compared with token-wise prediction. We jointly optimize the tokenizer and context model so that the learned representation adapts to the proposed factorization. With distribution-alignment post-training and classifier-free guidance, our large model achieves a gFID of 1.21 on ImageNet at 256times256 resolution using 19 sequential decoding steps.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 0
+        }
+      },
+      "members": [
+        {
+          "id": "4awo0l",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+          "url": "https://arxiv.org/abs/2612.30465",
+          "original_url": "https://arxiv.org/abs/2612.30465",
+          "summary": "Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts each regional level in parallel, conditioned on all coarser groups, yielding a global-to-local factorization. This factorization retains all latent tokens while reducing sequential decoding depth compared with token-wise prediction. We jointly optimize the tokenizer and context model so that the learned representation adapts to the proposed factorization. With distribution-alignment post-training and classifier-free guidance, our large model achieves a gFID of 1.21 on ImageNet at 256times256 resolution using 19 sequential decoding steps.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 0
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation",
+          "url": "https://arxiv.org/abs/2612.30465",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Proposes spatial-pyramid visual representations to improve autoregressive image generation tokenization.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.69,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.708,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "15r6i24",
+      "primary": {
+        "id": "15r6i24",
+        "source_id": "hf_papers",
+        "source_name": "Hugging Face Daily Papers",
+        "source_role": "main",
+        "trust": 0.85,
+        "kind_hint": "paper",
+        "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+        "url": "https://arxiv.org/abs/2612.30448",
+        "original_url": "https://arxiv.org/abs/2612.30448",
+        "summary": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled comparisons show that training-time dual-teacher supervision breaks the single-encoder trade-off of frozen codecs with less than half the deployed parameters, improves steadily with model scale, and also boosts the weaker modality of frozen-codec backbones. Trained from scratch without pretrained language models, PITA matches or surpasses strong generation-only, LLM-initialized, and latent-flow baselines on text-to-image generation at half the sampling evaluations, while leading non-LLM unified models across most visual understanding benchmarks. Combining zero visual-codec overhead with single-pass guided generation and few-step parallel decoding, it runs 1.6times faster on generation and 6.5times faster on visual question answering than JUICE-2B on a single GPU with far fewer deployed parameters. Operating directly in pixel space further enables local image editing with bit-exact preservation outside edited patches, order-free coupled spatial planning, and zero-shot resolution and aspect-ratio extrapolation.",
+        "published_at": "2026-12-18T00:00:00.000Z",
+        "discovered_at": "2026-12-21T00:00:00.000Z",
+        "discovery_reason": "daily_listing",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 15
+        }
+      },
+      "members": [
+        {
+          "id": "15r6i24",
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "source_role": "main",
+          "trust": 0.85,
+          "kind_hint": "paper",
+          "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+          "url": "https://arxiv.org/abs/2612.30448",
+          "original_url": "https://arxiv.org/abs/2612.30448",
+          "summary": "Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled comparisons show that training-time dual-teacher supervision breaks the single-encoder trade-off of frozen codecs with less than half the deployed parameters, improves steadily with model scale, and also boosts the weaker modality of frozen-codec backbones. Trained from scratch without pretrained language models, PITA matches or surpasses strong generation-only, LLM-initialized, and latent-flow baselines on text-to-image generation at half the sampling evaluations, while leading non-LLM unified models across most visual understanding benchmarks. Combining zero visual-codec overhead with single-pass guided generation and few-step parallel decoding, it runs 1.6times faster on generation and 6.5times faster on visual question answering than JUICE-2B on a single GPU with far fewer deployed parameters. Operating directly in pixel space further enables local image editing with bit-exact preservation outside edited patches, order-free coupled spatial planning, and zero-shot resolution and aspect-ratio extrapolation.",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "discovered_at": "2026-12-21T00:00:00.000Z",
+          "discovery_reason": "daily_listing",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 15
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hf_papers",
+          "source_name": "Hugging Face Daily Papers",
+          "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+          "url": "https://arxiv.org/abs/2612.30448",
+          "published_at": "2026-12-18T00:00:00.000Z",
+          "published_at_source": "api",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "PITA implements unified multimodal flow modeling directly in raw pixel space, bypassing frozen latent visual codecs.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.581,
+      "novelty_label": "medium",
+      "trust": 0.85,
+      "score": 0.699,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as concrete builder or research signal",
+        "listed on Daily Papers 2026-12-21; publication date preserved",
+        "primary source has high trust weight"
+      ],
+      "builder_action": "Inspect the evaluation setup, data and baselines before applying the reported results."
+    },
+    {
+      "id": "1xfcbv7",
+      "primary": {
+        "id": "1xfcbv7",
+        "source_id": "yt_nate_b_jones",
+        "source_name": "AI News & Strategy Daily",
+        "source_role": "main",
+        "trust": 0.62,
+        "kind_hint": "video",
+        "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
+        "url": "https://youtube.com/watch?v=yRsUZweHg8c",
+        "original_url": "https://www.youtube.com/watch?v=yRsUZweHg8c",
+        "summary": "AI agent memory for the enterprise: MongoDB's Pete Johnson on keeping what your agents learn when you swap AI models, why so much enterprise AI starts with employees, and what governance has to be in place before agents face customers. Full post: https://natesnewsletter.substack.com/p/enterprise-ai-agent-memory?utm_source=youtube&utm_medium=video&utm_campaign=enterprise-ai-agent-memory-launch&utm_content=description Nate's Library MCP (every prompt kit and guide, inside the AI you already use): https://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=v",
+        "image_url": "https://i.ytimg.com/vi/yRsUZweHg8c/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-20T17:00:09.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+          "video_id": "yRsUZweHg8c"
+        }
+      },
+      "members": [
+        {
+          "id": "1xfcbv7",
+          "source_id": "yt_nate_b_jones",
+          "source_name": "AI News & Strategy Daily",
+          "source_role": "main",
+          "trust": 0.62,
+          "kind_hint": "video",
+          "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
+          "url": "https://youtube.com/watch?v=yRsUZweHg8c",
+          "original_url": "https://www.youtube.com/watch?v=yRsUZweHg8c",
+          "summary": "AI agent memory for the enterprise: MongoDB's Pete Johnson on keeping what your agents learn when you swap AI models, why so much enterprise AI starts with employees, and what governance has to be in place before agents face customers. Full post: https://natesnewsletter.substack.com/p/enterprise-ai-agent-memory?utm_source=youtube&utm_medium=video&utm_campaign=enterprise-ai-agent-memory-launch&utm_content=description Nate's Library MCP (every prompt kit and guide, inside the AI you already use): https://unlock-ai.natebjones.com/guides/how-to-connect-nates-library?utm_source=youtube&utm_medium=v",
+          "image_url": "https://i.ytimg.com/vi/yRsUZweHg8c/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-20T17:00:09.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UC0C-17n9iuUQPylguM1d-lQ",
+            "video_id": "yRsUZweHg8c"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "yt_nate_b_jones",
+          "source_name": "AI News & Strategy Daily",
+          "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
+          "url": "https://youtube.com/watch?v=yRsUZweHg8c",
+          "published_at": "2026-12-20T17:00:09.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "mixed",
+      "one_liner": "AI agent memory for the enterprise: MongoDB's Pete Johnson on keeping what your agents learn when you swap AI models, why so much enterprise AI starts with employees, and what governance has to be in ",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.62,
+      "score": 0.472,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1s5bqlp",
+      "primary": {
+        "id": "1s5bqlp",
+        "source_id": "fahd_mirza",
+        "source_name": "Fahd Mirza YouTube",
+        "source_role": "main",
+        "trust": 0.66,
+        "kind_hint": "video",
+        "title": "INTELLECT-4: Testing a Native Recursive Language Model",
+        "url": "https://youtube.com/watch?v=9b1aBkv0ioo",
+        "original_url": "https://www.youtube.com/watch?v=9b1aBkv0ioo",
+        "summary": "This video tests Intellect-4 from Prime Intellect, post-trained it from DeepSeek-V4-Flash-Base for long-running agentic work. Sponsored by Superlinked. Get $20 in starter credits for SIE Serverless: https://superlinked.com/serverless/quickstart 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza #primeintellect #intellect4 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com 0:00 Bogan Bug fix test 1:30 Intro 5:",
+        "image_url": "https://i.ytimg.com/vi/9b1aBkv0ioo/hqdefault.jpg",
+        "image_source": "youtube_thumbnail",
+        "published_at": "2026-12-20T18:00:32.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high",
+        "learning": {
+          "provider": "YouTube",
+          "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+          "video_id": "9b1aBkv0ioo"
+        }
+      },
+      "members": [
+        {
+          "id": "1s5bqlp",
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "source_role": "main",
+          "trust": 0.66,
+          "kind_hint": "video",
+          "title": "INTELLECT-4: Testing a Native Recursive Language Model",
+          "url": "https://youtube.com/watch?v=9b1aBkv0ioo",
+          "original_url": "https://www.youtube.com/watch?v=9b1aBkv0ioo",
+          "summary": "This video tests Intellect-4 from Prime Intellect, post-trained it from DeepSeek-V4-Flash-Base for long-running agentic work. Sponsored by Superlinked. Get $20 in starter credits for SIE Serverless: https://superlinked.com/serverless/quickstart 🔥 Get 50% Discount on any A6000 or A5000 GPU rental, use following link and coupon: https://bit.ly/fahd-mirza Coupon code: FahdMirza #primeintellect #intellect4 📬Weekly AI Newsletter: https://fahdmirza.substack.com/ PLEASE FOLLOW ME: ▶ LinkedIn: / fahdmirza ▶ YouTube: / @fahdmirza ▶ Blog: https://www.fahdmirza.com 0:00 Bogan Bug fix test 1:30 Intro 5:",
+          "image_url": "https://i.ytimg.com/vi/9b1aBkv0ioo/hqdefault.jpg",
+          "image_source": "youtube_thumbnail",
+          "published_at": "2026-12-20T18:00:32.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "learning": {
+            "provider": "YouTube",
+            "channel_id": "UCPix8N6PMRI4KzgyjuZeF0g",
+            "video_id": "9b1aBkv0ioo"
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "fahd_mirza",
+          "source_name": "Fahd Mirza YouTube",
+          "title": "INTELLECT-4: Testing a Native Recursive Language Model",
+          "url": "https://youtube.com/watch?v=9b1aBkv0ioo",
+          "published_at": "2026-12-20T18:00:32.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "video",
+      "quality": "mixed",
+      "one_liner": "This video tests Intellect-4 from Prime Intellect, post-trained it from DeepSeek-V4-Flash-Base for long-running agentic work. Sponsored by Superlinked. Get $20 in starter credits for SIE Serverless: h",
+      "classification_method": "deterministic",
+      "classification_reason": "Metadata evidence rules; not independently verified",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.66,
+      "score": 0.481,
+      "why_this_surfaced": [
+        "specific engineering subject or instructional task in source metadata",
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1nh4596",
+      "primary": {
+        "id": "1nh4596",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "Goodbye, Anthropic",
+        "url": "https://verne.sh/goodbye-anthropic",
+        "original_url": "https://verne.sh/goodbye-anthropic/",
+        "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-20T23:50:36Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1428,
+          "comments": 712
+        }
+      },
+      "members": [
+        {
+          "id": "1nh4596",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic",
+          "original_url": "https://verne.sh/goodbye-anthropic/",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-20T23:50:36Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1428,
+            "comments": 712
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "Goodbye, Anthropic",
+          "url": "https://verne.sh/goodbye-anthropic",
+          "published_at": "2026-12-20T23:50:36Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50983207",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "opinion",
+      "quality": "mixed",
+      "one_liner": "Personal account regarding the decision to stop using Anthropic services.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.643,
+      "novelty_label": "medium",
+      "trust": 0.65,
+      "score": 0.516,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as useful but lower-confidence signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "30nnso",
+      "primary": {
+        "id": "30nnso",
+        "source_id": "techcrunch_ai",
+        "source_name": "TechCrunch AI",
+        "source_role": "main",
+        "trust": 0.72,
+        "kind_hint": "news",
+        "title": "US Senate passes new chip export controls",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+        "original_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "summary": "The House could take up the bill on Monday.",
+        "published_at": "2026-12-20T21:05:06.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "30nnso",
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "source_role": "main",
+          "trust": 0.72,
+          "kind_hint": "news",
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+          "original_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "summary": "The House could take up the bill on Monday.",
+          "published_at": "2026-12-20T21:05:06.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "techcrunch_ai",
+          "source_name": "TechCrunch AI",
+          "title": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+          "published_at": "2026-12-20T21:05:06.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "news",
+      "quality": "signal",
+      "one_liner": "US Senate passes new legislation regarding chip export controls.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.72,
+      "score": 0.48,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1gy65bf",
+      "primary": {
+        "id": "1gy65bf",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "I got a live feed of everyone's Gemini chat titles",
+        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "original_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-20T19:52:05Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 787,
+          "comments": 193
+        }
+      },
+      "members": [
+        {
+          "id": "1gy65bf",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "original_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-20T19:52:05Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 787,
+            "comments": 193
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "published_at": "2026-12-20T19:52:05Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50980867",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Security writeup detailing an information disclosure vulnerability in Gemini chat titles.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.65,
+      "score": 0.493,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1dxifbi",
+      "primary": {
+        "id": "1dxifbi",
+        "source_id": "infoq_ai",
+        "source_name": "InfoQ AI/ML/Data",
+        "source_role": "main",
+        "trust": 0.78,
+        "kind_hint": "tutorial",
+        "title": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+        "url": "https://infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating",
+        "original_url": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "summary": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must adapt to scale, budget, and business needs. Mandeep shares practical insights on avoiding vendor lock-in with battle-tested open-source software. By Mandeep Singh",
+        "image_url": "https://res.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/en/smallimage/infoq-podcast-500-1797585649692.jpg",
+        "image_source": "rss_content",
+        "published_at": "2026-12-21T11:00:00.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "1dxifbi",
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "source_role": "main",
+          "trust": 0.78,
+          "kind_hint": "tutorial",
+          "title": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+          "url": "https://infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating",
+          "original_url": "https://www.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+          "summary": "In this episode, Mandeep Singh explores the evolving role of system design in the AI era. The conversation delves into the iterative nature of software design, emphasising that no architecture is final and systems must adapt to scale, budget, and business needs. Mandeep shares practical insights on avoiding vendor lock-in with battle-tested open-source software. By Mandeep Singh",
+          "image_url": "https://res.infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating/en/smallimage/infoq-podcast-500-1797585649692.jpg",
+          "image_source": "rss_content",
+          "published_at": "2026-12-21T11:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "infoq_ai",
+          "source_name": "InfoQ AI/ML/Data",
+          "title": "Podcast: System Design in AI Native: Evolving Architectures, Avoiding Drift & Iterating",
+          "url": "https://infoq.com/podcasts/evolving-architectures-avoiding-drift-iterating",
+          "published_at": "2026-12-21T11:00:00.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "discussion",
+      "quality": "mixed",
+      "one_liner": "Podcast discussion on system design patterns and iterative development for AI-native applications.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0.748,
+      "novelty_label": "medium",
+      "trust": 0.78,
+      "score": 0.469,
+      "why_this_surfaced": [
+        "meaningfully different from recent coverage",
+        "classified as useful but lower-confidence signal",
+        "fresh within the current refresh window"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "1jbe5p5",
+      "primary": {
+        "id": "1jbe5p5",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "Mixture-of-Loops Transformer",
+        "url": "https://arxiv.org/abs/2611.34923",
+        "original_url": "https://arxiv.org/abs/2611.34923",
+        "discussion_url": "https://news.ycombinator.com/item?id=50982646",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-20T22:37:03Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 121,
+          "comments": 6
+        }
+      },
+      "members": [
+        {
+          "id": "1jbe5p5",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "Mixture-of-Loops Transformer",
+          "url": "https://arxiv.org/abs/2611.34923",
+          "original_url": "https://arxiv.org/abs/2611.34923",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982646",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-20T22:37:03Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 121,
+            "comments": 6
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "Mixture-of-Loops Transformer",
+          "url": "https://arxiv.org/abs/2611.34923",
+          "published_at": "2026-12-20T22:37:03Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50982646",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "paper",
+      "quality": "signal",
+      "one_liner": "Introduces Mixture-of-Loops Transformer, a novel architecture for improving efficiency in sequence modeling.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.65,
+      "score": 0.489,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "8vklrw",
+      "primary": {
+        "id": "8vklrw",
+        "source_id": "hn_ai",
+        "source_name": "Hacker News (AI-filtered)",
+        "source_role": "main",
+        "trust": 0.65,
+        "title": "Block Anthropic traffic from your websites",
+        "url": "https://github.com/LEXUGE/robotic",
+        "original_url": "https://github.com/LEXUGE/robotic",
+        "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+        "discussion_source": "Hacker News",
+        "published_at": "2026-12-20T12:37:23Z",
+        "published_at_source": "api",
+        "date_confidence": "high",
+        "engagement": {
+          "score": 1572,
+          "comments": 633
+        }
+      },
+      "members": [
+        {
+          "id": "8vklrw",
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "source_role": "main",
+          "trust": 0.65,
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "original_url": "https://github.com/LEXUGE/robotic",
+          "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+          "discussion_source": "Hacker News",
+          "published_at": "2026-12-20T12:37:23Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "engagement": {
+            "score": 1572,
+            "comments": 633
+          }
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "hn_ai",
+          "source_name": "Hacker News (AI-filtered)",
+          "title": "Block Anthropic traffic from your websites",
+          "url": "https://github.com/LEXUGE/robotic",
+          "published_at": "2026-12-20T12:37:23Z",
+          "published_at_source": "api",
+          "date_confidence": "high",
+          "discussion_url": "https://news.ycombinator.com/item?id=50976255",
+          "discussion_source": "Hacker News"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "signal",
+      "one_liner": "Utility for managing and blocking AI crawler traffic on web servers.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.65,
+      "score": 0.484,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as concrete builder or research signal",
+        "source-native discussion or engagement is unusually high"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "18sqp24",
+      "primary": {
+        "id": "18sqp24",
+        "source_id": "product_hunt",
+        "source_name": "Product Hunt",
+        "source_role": "main",
+        "trust": 0.5,
+        "kind_hint": "tool",
+        "title": "Raycast Agents",
+        "url": "https://producthunt.com/products/raycast",
+        "original_url": "https://www.producthunt.com/products/raycast",
+        "summary": "Discussion | Link",
+        "published_at": "2026-12-20T18:44:55.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "18sqp24",
+          "source_id": "product_hunt",
+          "source_name": "Product Hunt",
+          "source_role": "main",
+          "trust": 0.5,
+          "kind_hint": "tool",
+          "title": "Raycast Agents",
+          "url": "https://producthunt.com/products/raycast",
+          "original_url": "https://www.producthunt.com/products/raycast",
+          "summary": "Discussion | Link",
+          "published_at": "2026-12-20T18:44:55.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "product_hunt",
+          "source_name": "Product Hunt",
+          "title": "Raycast Agents",
+          "url": "https://producthunt.com/products/raycast",
+          "published_at": "2026-12-20T18:44:55.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "tool",
+      "quality": "mixed",
+      "one_liner": "Raycast update introducing agentic capabilities for desktop workflows.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.5,
+      "score": 0.36,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    },
+    {
+      "id": "12234k9",
+      "primary": {
+        "id": "12234k9",
+        "source_id": "lobsters_ai",
+        "source_name": "Lobsters (AI tag)",
+        "source_role": "main",
+        "trust": 0.7,
+        "title": "Is this a pigeon? (×300)",
+        "url": "https://johnlian.net/posts/wingdex",
+        "original_url": "https://johnlian.net/posts/wingdex/",
+        "discussion_url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
+        "discussion_source": "Lobsters (AI tag)",
+        "summary": "Comments",
+        "published_at": "2026-12-20T02:30:47.000Z",
+        "published_at_source": "feed",
+        "date_confidence": "high"
+      },
+      "members": [
+        {
+          "id": "12234k9",
+          "source_id": "lobsters_ai",
+          "source_name": "Lobsters (AI tag)",
+          "source_role": "main",
+          "trust": 0.7,
+          "title": "Is this a pigeon? (×300)",
+          "url": "https://johnlian.net/posts/wingdex",
+          "original_url": "https://johnlian.net/posts/wingdex/",
+          "discussion_url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
+          "discussion_source": "Lobsters (AI tag)",
+          "summary": "Comments",
+          "published_at": "2026-12-20T02:30:47.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high"
+        }
+      ],
+      "source_trail": [
+        {
+          "source_id": "lobsters_ai",
+          "source_name": "Lobsters (AI tag)",
+          "title": "Is this a pigeon? (×300)",
+          "url": "https://johnlian.net/posts/wingdex",
+          "published_at": "2026-12-20T02:30:47.000Z",
+          "published_at_source": "feed",
+          "date_confidence": "high",
+          "discussion_url": "https://lobste.rs/s/4ipnyn/is_this_pigeon_x300",
+          "discussion_source": "Lobsters (AI tag)"
+        }
+      ],
+      "also_seen_on": [],
+      "kind": "opinion",
+      "quality": "mixed",
+      "one_liner": "A personal blog post exploring the limitations and classification challenges of image recognition models.",
+      "classification_method": "llm",
+      "classification_reason": "Model assessment from source metadata; not independently verified",
+      "classification_provider": "gemini",
+      "classification_model": "gemini-3.1-flash-lite",
+      "novelty": 0,
+      "novelty_label": "familiar",
+      "trust": 0.7,
+      "score": 0.286,
+      "why_this_surfaced": [
+        "kept for context despite familiar coverage",
+        "classified as useful but lower-confidence signal"
+      ],
+      "builder_action": ""
+    }
+  ],
+  "section_counts": {
+    "main": 38,
+    "repo": 14,
+    "learning": 9
+  }
+}
