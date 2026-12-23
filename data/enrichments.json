@@ -454,21 +454,6 @@
       "enriched_at": "2026-10-23T21:24:11.215Z",
       "failure_count": 0
     },
-    "https://arstechnica.com/ai/2026/10/youtube-music-begins-labeling-ai-songs": {
-      "summary_method": "source_metadata",
-      "url": "https://arstechnica.com/ai/2026/10/youtube-music-begins-labeling-ai-songs",
-      "title": "Singer or clanker? YouTube Music will tell you with new gen AI labeling.",
-      "source_name": "Ars Technica AI",
-      "dek": "YouTube Music is rolling out mandatory labeling for AI-generated content to improve transparency.",
-      "brief": "YouTube has begun implementing labels for music tracks created or altered by generative AI. The feature is currently appearing in the YouTube Music app and is expected to expand to the main YouTube platform shortly, helping users distinguish between human-performed and AI-synthesized audio.",
-      "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/youtube-music-gen-ai-labels-fill2-1152x648.png",
-      "image_alt": "YouTube Music interface showing an AI-generated content label on a track.",
-      "image_source": "rss_media",
-      "status": "ok",
-      "attempted_at": "2026-10-15T17:00:49.323Z",
-      "enriched_at": "2026-10-15T17:00:49.323Z",
-      "failure_count": 0
-    },
     "https://arstechnica.com/google/2026/10/deepminds-genie-4-world-model-adds-audio-and-more-realistic-people-to-simulations": {
       "summary_method": "source_metadata",
       "url": "https://arstechnica.com/google/2026/10/deepminds-genie-4-world-model-adds-audio-and-more-realistic-people-to-simulations",
@@ -1836,6 +1821,21 @@
       "enriched_at": "2026-12-22T10:51:27.917Z",
       "failure_count": 1
     },
+    "https://arxiv.org/abs/2612.35696": {
+      "input_hash": "c30366c05eb9f411646b15ac11a34b9739145b4faac788a29677d2f896392be0",
+      "source_content_hash": "b5ac72885d96643ee661dd03371f50adb1a73e9f301fde4f7565bc24fce585b8",
+      "summary_version": 3,
+      "summary_method": "classification",
+      "url": "https://arxiv.org/abs/2612.35696",
+      "title": "Tools Inside-Out: Improving Post-Training of Large Language Models for Function Calling",
+      "source_name": "arXiv cs.CL",
+      "dek": "Method for improving LLM function calling by training models to better evaluate tool relevance and capability.",
+      "brief": "Method for improving LLM function calling by training models to better evaluate tool relevance and capability.",
+      "status": "failed",
+      "attempted_at": "2026-12-23T10:59:30.995Z",
+      "enriched_at": "2026-12-23T10:59:30.995Z",
+      "failure_count": 1
+    },
     "https://avartha.ai/blog/cascaded-approach-to-duplex": {
       "input_hash": "2790a3c4c48f66bdfd0cd11a97061ef1023cfce097b666d05ce02f176ea9fd88",
       "source_content_hash": "0bc14ee9eb76d64e11e47fae80ff3cb4688bb63a98d54ab3071bf6eefa8444d7",
@@ -2295,19 +2295,6 @@
       "enriched_at": "2026-12-17T00:04:37.244Z",
       "failure_count": 0
     },
-    "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-giving-agents-more-autonomy-without-losing-control": {
-      "summary_method": "source_metadata",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-giving-agents-more-autonomy-without-losing-control",
-      "title": "Trust in Depth: Giving agents more autonomy without losing control",
-      "source_name": "AWS Machine Learning Blog",
-      "dek": "AWS introduces 'Trust in Depth' to manage AI agent autonomy through a layered verification framework.",
-      "brief": "AWS has outlined a 'Trust in Depth' strategy to help enterprises deploy autonomous agents safely. The framework uses five layers—scope, know, bound, observe, and prove—to constrain agent behavior and verify actions. This approach aims to balance agent flexibility with the need for predictable, auditable outcomes in production environments.",
-      "image_alt": "Diagram illustrating the five layers of the AWS Trust in Depth framework.",
-      "status": "ok",
-      "attempted_at": "2026-10-15T17:00:49.323Z",
-      "enriched_at": "2026-10-15T17:00:49.323Z",
-      "failure_count": 0
-    },
     "https://aws.amazon.com/blogs/machine-learning/uaef-a-framework-agnostic-system-for-closed-loop-evaluation-of-ai-agents": {
       "input_hash": "df756a0a9f909ee47902a454e40986a3bbd2cf12d9e68ad6f5b5c115c4404014",
       "source_content_hash": "c4759fcf1645f1d9f09e85c75bb1eb5eb7e16e04e06bc99b5ca29830b45947a2",
@@ -2336,6 +2323,21 @@
       "status": "ok",
       "attempted_at": "2026-12-08T06:05:42.058Z",
       "enriched_at": "2026-12-08T06:05:42.058Z",
+      "failure_count": 0
+    },
+    "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": {
+      "input_hash": "1419a3ec516539aaca266896f8aa7ea6f402a1debbd785ae0d36126d1d3e7ba2",
+      "source_content_hash": "5ad57d9fa69dfdc460f4912500f5112c16914ca9f1780002228e301a94704465",
+      "summary_version": 3,
+      "summary_method": "classification",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "source_name": "AWS Machine Learning Blog",
+      "dek": "Zuora improved incident recall by fine-tuning Qwen3.6-27B on production traces using Amazon Bedrock and SageMaker.",
+      "brief": "For each production session, we built a snapshot of the CRE agent’s environment and database, so that we could replay any past session offline.",
+      "status": "ok",
+      "attempted_at": "2026-12-23T10:59:30.995Z",
+      "enriched_at": "2026-12-23T10:59:30.995Z",
       "failure_count": 0
     },
     "https://blog.cloudflare.com/kv-cache-exposure-remediation": {
@@ -3126,21 +3128,6 @@
       "status": "ok",
       "attempted_at": "2026-11-14T12:11:12.210Z",
       "enriched_at": "2026-11-14T12:11:12.210Z",
-      "failure_count": 0
-    },
-    "https://developer.nvidia.com/blog/scale-agentic-coding-workflows-with-metas-muse-spark-open-on-nvidia-gb300-nvl72": {
-      "summary_method": "source_metadata",
-      "url": "https://developer.nvidia.com/blog/scale-agentic-coding-workflows-with-metas-muse-spark-open-on-nvidia-gb300-nvl72",
-      "title": "Scale Agentic Coding Workflows with Meta’s Muse Spark Open on NVIDIA GB300 NVL72",
-      "source_name": "NVIDIA Developer Blog",
-      "dek": "Meta released Muse Spark Open, an 816B parameter MoE model designed for agentic coding workflows.",
-      "brief": "The model features 42B active parameters and a 1M token context window, allowing it to ingest entire codebases. Trained on NVIDIA GB300 NVL72 hardware, it is optimized for high-accuracy tool calling and complex dependency management in large-scale software projects.",
-      "image_url": "https://developer-blogs.nvidia.com/wp-content/uploads/2026/09/open-model-unbox-768x432.jpg",
-      "image_alt": "NVIDIA GB300 NVL72 server rack",
-      "image_source": "rss_content",
-      "status": "ok",
-      "attempted_at": "2026-10-15T21:22:49.390Z",
-      "enriched_at": "2026-10-15T21:22:49.390Z",
       "failure_count": 0
     },
     "https://developer.nvidia.com/blog/scaling-nvidia-tensorrt-performance-optimization-beyond-a-single-build-route-with-the-global-performance-tuner-part-1": {
@@ -5981,6 +5968,21 @@
       "status": "ok",
       "attempted_at": "2026-12-18T11:18:34.050Z",
       "enriched_at": "2026-12-18T11:18:34.050Z",
+      "failure_count": 0
+    },
+    "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+      "input_hash": "b4a6f7dee75c7197315a7f9510689b2fec74b3fe9395c879f24adadd93095da5",
+      "source_content_hash": "7474a9e7f4d2d52c7ff14f22c5745a27cc4c510eb91996897de20ec15c7bde50",
+      "summary_version": 3,
+      "summary_method": "classification",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "title": "llm-anthropic 0.32",
+      "source_name": "Simon Willison",
+      "dek": "Updated llm-anthropic plugin for the llm CLI tool, providing interface support for Anthropic models.",
+      "brief": "Pay me to send you less!",
+      "status": "ok",
+      "attempted_at": "2026-12-23T10:59:30.995Z",
+      "enriched_at": "2026-12-23T10:59:30.995Z",
       "failure_count": 0
     },
     "https://simonwillison.net/2026/Dec/5/datasette-agent": {
