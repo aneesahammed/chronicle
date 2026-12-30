@@ -1,0 +1,607 @@
+{
+  "sources": [
+    {
+      "id": "learn_huggingface",
+      "name": "Hugging Face Learn",
+      "type": "course_catalog",
+      "url": "https://huggingface.co/learn/",
+      "trust": 0.82,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "learn_fullstack",
+      "name": "Full Stack Deep Learning",
+      "type": "course_catalog",
+      "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+      "trust": 0.82,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "learn_fastai",
+      "name": "fast.ai",
+      "type": "course_catalog",
+      "url": "https://course.fast.ai/",
+      "trust": 0.82,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "repo_vllm_releases",
+      "name": "vLLM releases",
+      "type": "github_releases",
+      "url": "https://api.github.com/repos/vllm-project/vllm/releases?per_page=20",
+      "trust": 0.8,
+      "source_role": "repo",
+      "enabled": true
+    },
+    {
+      "id": "metr",
+      "name": "METR",
+      "type": "rss",
+      "url": "https://metr.org/feed.xml",
+      "trust": 0.8,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "arxiv_cl",
+      "name": "arXiv cs.CL",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.CL",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "arxiv_lg",
+      "name": "arXiv cs.LG",
+      "type": "rss",
+      "url": "https://rss.arxiv.org/rss/cs.LG",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "hf_papers",
+      "name": "Hugging Face Daily Papers",
+      "type": "hf_papers",
+      "url": "https://huggingface.co/api/daily_papers",
+      "trust": 0.85,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "hf_trending_models",
+      "name": "Hugging Face trending models",
+      "type": "hf_models",
+      "url": "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=20",
+      "trust": 0.58,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "simonw",
+      "name": "Simon Willison",
+      "type": "rss",
+      "url": "https://simonwillison.net/atom/everything/",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "martin_fowler",
+      "name": "Martin Fowler",
+      "type": "rss",
+      "url": "https://martinfowler.com/feed.atom",
+      "trust": 1,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "thoughtworks_insights",
+      "name": "Thoughtworks Insights",
+      "type": "rss",
+      "url": "https://www.thoughtworks.com/rss/insights.xml",
+      "trust": 0.84,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "latent_space",
+      "name": "Latent Space",
+      "type": "rss",
+      "url": "https://www.latent.space/feed",
+      "trust": 0.85,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "interconnects",
+      "name": "Interconnects (Lambert)",
+      "type": "rss",
+      "url": "https://www.interconnects.ai/feed",
+      "trust": 0.85,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "import_ai",
+      "name": "Import AI (Jack Clark)",
+      "type": "rss",
+      "url": "https://jack-clark.net/feed/",
+      "trust": 0.85,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "eugene_yan",
+      "name": "Eugene Yan",
+      "type": "rss",
+      "url": "https://eugeneyan.com/rss/",
+      "trust": 0.85,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "hamel",
+      "name": "Hamel Husain",
+      "type": "rss",
+      "url": "https://hamel.dev/index.xml",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "philschmid",
+      "name": "Philipp Schmid",
+      "type": "rss",
+      "url": "https://www.philschmid.de/rss",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "lilian_weng",
+      "name": "Lilian Weng",
+      "type": "rss",
+      "url": "https://lilianweng.github.io/posts/index.xml",
+      "trust": 0.85,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "chip_huyen",
+      "name": "Chip Huyen",
+      "type": "rss",
+      "url": "https://huyenchip.com/feed.xml",
+      "trust": 0.88,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "addy_osmani",
+      "name": "Addy Osmani",
+      "type": "rss",
+      "url": "https://addyosmani.com/rss.xml",
+      "trust": 0.84,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "daniel_miessler",
+      "name": "Daniel Miessler",
+      "type": "rss",
+      "url": "https://danielmiessler.com/feed.rss",
+      "trust": 0.78,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "sean_goedecke",
+      "name": "Sean Goedecke",
+      "type": "rss",
+      "url": "https://www.seangoedecke.com/rss.xml",
+      "trust": 0.78,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "techcrunch_ai",
+      "name": "TechCrunch AI",
+      "type": "rss",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "trust": 0.72,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "the_decoder",
+      "name": "The Decoder",
+      "type": "rss",
+      "url": "https://the-decoder.com/feed/",
+      "trust": 0.74,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "mit_tech_review_ai",
+      "name": "MIT Technology Review AI",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "trust": 0.82,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "ars_ai",
+      "name": "Ars Technica AI",
+      "type": "rss",
+      "url": "https://arstechnica.com/ai/feed/",
+      "trust": 0.78,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "infoq_ai",
+      "name": "InfoQ AI/ML/Data",
+      "type": "rss",
+      "url": "https://feed.infoq.com/ai-ml-data-eng/",
+      "trust": 0.78,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "stackoverflow_blog",
+      "name": "Stack Overflow Blog",
+      "type": "rss",
+      "url": "https://stackoverflow.blog/feed/",
+      "trust": 0.72,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "the_verge_ai",
+      "name": "The Verge AI",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "trust": 0.68,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "wired_ai",
+      "name": "WIRED AI",
+      "type": "rss",
+      "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+      "trust": 0.76,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "nine_to_five_google_ai",
+      "name": "9to5Google AI",
+      "type": "rss",
+      "url": "https://9to5google.com/guides/ai/feed/",
+      "trust": 0.62,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "product_hunt",
+      "name": "Product Hunt",
+      "type": "rss",
+      "url": "https://www.producthunt.com/feed",
+      "trust": 0.5,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "marktechpost",
+      "name": "MarkTechPost",
+      "type": "rss",
+      "url": "https://www.marktechpost.com/feed",
+      "trust": 0.48,
+      "source_role": "main",
+      "enabled": false
+    },
+    {
+      "id": "hn_ai",
+      "name": "Hacker News (AI-filtered)",
+      "type": "hn_algolia",
+      "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=100",
+      "trust": 0.65,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "hn_show_ai",
+      "name": "Show HN (AI-filtered)",
+      "type": "hn_algolia",
+      "url": "https://hn.algolia.com/api/v1/search_by_date?tags=show_hn&query=ai&hitsPerPage=100",
+      "trust": 0.58,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "lobsters_ai",
+      "name": "Lobsters (AI tag)",
+      "type": "rss",
+      "url": "https://lobste.rs/t/ai.rss",
+      "trust": 0.7,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "r_localllama",
+      "name": "r/LocalLLaMA",
+      "type": "rss",
+      "url": "https://old.reddit.com/r/LocalLLaMA/top/.rss?t=day",
+      "trust": 0.5,
+      "source_role": "main",
+      "enabled": false
+    },
+    {
+      "id": "r_ml",
+      "name": "r/MachineLearning",
+      "type": "rss",
+      "url": "https://old.reddit.com/r/MachineLearning/top/.rss?t=day",
+      "trust": 0.55,
+      "source_role": "main",
+      "enabled": false
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "sitemap",
+      "url": "https://www.anthropic.com/sitemap.xml",
+      "trust": 0.92,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "type": "sitemap",
+      "url": "https://mistral.ai/sitemap.xml",
+      "trust": 0.9,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "google_research",
+      "name": "Google Research",
+      "type": "rss",
+      "url": "https://research.google/blog/rss/",
+      "trust": 0.88,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "google_ai_keyword",
+      "name": "Google AI on Keyword",
+      "type": "sitemap",
+      "url": "https://blog.google/sitemap.xml",
+      "trust": 0.82,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "meta_ai",
+      "name": "Meta AI Blog",
+      "type": "page_list",
+      "url": "https://ai.meta.com/blog/",
+      "trust": 0.86,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "microsoft_research",
+      "name": "Microsoft Research",
+      "type": "rss",
+      "url": "https://www.microsoft.com/en-us/research/feed/",
+      "trust": 0.86,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "azure_ai_blog",
+      "name": "Azure AI Blog",
+      "type": "rss",
+      "url": "https://azure.microsoft.com/en-us/blog/feed/",
+      "trust": 0.8,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "aws_ml_blog",
+      "name": "AWS Machine Learning Blog",
+      "type": "rss",
+      "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+      "trust": 0.8,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "nvidia_developer_blog",
+      "name": "NVIDIA Developer Blog",
+      "type": "rss",
+      "url": "https://developer.nvidia.com/blog/feed",
+      "trust": 0.82,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "cloudflare_ai_changelog",
+      "name": "Cloudflare AI Changelog",
+      "type": "rss",
+      "url": "https://developers.cloudflare.com/changelog/rss/index.xml",
+      "trust": 0.78,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "cohere_blog",
+      "name": "Cohere Blog",
+      "type": "sitemap",
+      "url": "https://cohere.com/sitemap.xml",
+      "trust": 0.84,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "ai2_blog",
+      "name": "Ai2 Blog",
+      "type": "rss",
+      "url": "https://allenai.org/rss.xml",
+      "trust": 0.86,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "type": "rss",
+      "url": "https://www.together.ai/blog/rss.xml",
+      "trust": 0.8,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "modal",
+      "name": "Modal",
+      "type": "rss",
+      "url": "https://modal.com/blog/atom.xml",
+      "trust": 0.8,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "weaviate",
+      "name": "Weaviate",
+      "type": "rss",
+      "url": "https://weaviate.io/blog/rss.xml",
+      "trust": 0.78,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "type": "sitemap",
+      "url": "https://cursor.com/sitemap.xml",
+      "trust": 0.82,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "fahd_mirza",
+      "name": "Fahd Mirza YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCPix8N6PMRI4KzgyjuZeF0g",
+      "trust": 0.66,
+      "source_role": "main",
+      "enabled": true
+    },
+    {
+      "id": "github_trending_daily",
+      "name": "GitHub Trending",
+      "type": "github_trending",
+      "url": "https://github.com/trending?since=daily",
+      "trust": 0.66,
+      "source_role": "repo",
+      "enabled": true
+    },
+    {
+      "id": "yt_deeplearning_ai",
+      "name": "DeepLearning.AI YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcIXc5mJsHVYTZR1maL5l9w",
+      "trust": 0.78,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "yt_google_deepmind",
+      "name": "Google DeepMind YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCP7jMXSY2xbc3KCAE0MHQ-A",
+      "trust": 0.82,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "yt_openai",
+      "name": "OpenAI YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXZCJLdBC09xxGZ6gcdrc6A",
+      "trust": 0.82,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "yt_nvidia_developer",
+      "name": "NVIDIA Developer YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBHcMCGaiJhv-ESTcWGJPcw",
+      "trust": 0.78,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "yt_huggingface",
+      "name": "Hugging Face YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHlNU7kIZhRgSbhHvFoy72w",
+      "trust": 0.78,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "yt_google_developers",
+      "name": "Google for Developers YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_x5XG1OV2P6uZZ5FSM9Ttw",
+      "trust": 0.72,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "yt_microsoft_365_developer",
+      "name": "Microsoft 365 Developer YouTube",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV_6HOhwxYLXAGd-JOqKPoQ",
+      "trust": 0.72,
+      "source_role": "learning",
+      "enabled": true
+    },
+    {
+      "id": "yt_nate_b_jones",
+      "name": "AI News & Strategy Daily",
+      "type": "youtube_rss",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0C-17n9iuUQPylguM1d-lQ",
+      "trust": 0.62,
+      "source_role": "main",
+      "enabled": true
+    }
+  ]
+}

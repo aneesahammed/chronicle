@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="theme-color" content="#f7f8fa" id="themeColor">
+<title>How Chronicle works · Chronicle</title>
+<meta name="description" content="How Chronicle fetches, groups, assesses and ranks AI news, repositories and learning resources for builders.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/app.6d0c6c4a5b770ac8.css">
+<link rel="stylesheet" href="/assets/policy.685121eee2719fd5.css">
+<script src="/assets/theme.fd4e8737e08ec990.js"></script>
+<script src="/assets/policy.2f19d44b506ee5e3.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="shell">
+  <header class="masthead">
+    <a class="wordmark" href="/">Chronicle</a>
+    <a class="status-line doc-back" href="/">← Today’s edition</a>
+    <div class="masthead-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" title="Toggle theme" aria-label="Toggle theme">
+        <svg id="themeIconContrast" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="var(--ink-2)" stroke-width="1.75" />
+          <path d="M12 3 A9 9 0 0 1 12 21 Z" fill="var(--ink)" />
+        </svg>
+      </button>
+    </div>
+  </header>
+  <nav class="section-nav doc-nav" aria-label="About Chronicle">
+    <a class="section-nav-cell" href="/methodology.html" aria-current="page"><span class="section-nav-name">How it works</span><span class="doc-tab-indicator" aria-hidden="true"></span></a>
+    <a class="section-nav-cell" href="/privacy.html"><span class="section-nav-name">Privacy</span></a>
+    <a class="section-nav-cell" href="/corrections.html"><span class="section-nav-name">Corrections</span></a>
+  </nav>
+
+  <main class="doc" id="content">
+    <header class="doc-head">
+      <h1 class="doc-title">How Chronicle works</h1>
+      <p class="doc-lede">Chronicle is an automated reading guide to AI work that builders can use. Its labels describe the evidence behind each item; they don’t certify that a claim is true.</p>
+    </header>
+
+    <section class="doc-section" aria-labelledby="edition">
+      <h2 class="doc-label" id="edition">Each edition</h2>
+      <ol class="doc-steps" data-motion>
+        <li><span class="doc-step-name">Fetch</span><p>New items from a curated source list, three times a day.</p></li>
+        <li><span class="doc-step-name">Group</span><p>Links to the same article merge into one story.</p></li>
+        <li><span class="doc-step-name">Assess</span><p>Each story gets a kind and a quality label from a model or metadata rules.</p></li>
+        <li><span class="doc-step-name">Rank</span><p>Stories are scored on the weights below.</p></li>
+        <li><span class="doc-step-name">Balance</span><p>No source family above 40%, at most three arXiv papers. Quiet days run shorter.</p></li>
+      </ol>
+    </section>
+
+    <section class="doc-section" aria-labelledby="ranking">
+      <h2 class="doc-label" id="ranking">Ranking weights</h2>
+      <ul class="weights" data-motion>
+        <li data-factor="quality" data-w="25"><span>Quality</span><span class="weight-bar"></span><span class="weight-value">25%</span></li>
+        <li data-factor="trust" data-w="20"><span>Source trust</span><span class="weight-bar"></span><span class="weight-value">20%</span></li>
+        <li data-factor="novelty" data-w="20"><span>Novelty</span><span class="weight-bar"></span><span class="weight-value">20%</span></li>
+        <li data-factor="builder" data-w="20"><span>Builder usefulness</span><span class="weight-bar"></span><span class="weight-value">20%</span></li>
+        <li data-factor="recency" data-w="7"><span>Recency</span><span class="weight-bar"></span><span class="weight-value">7%</span></li>
+        <li data-factor="cluster" data-w="5"><span>Distinct coverage</span><span class="weight-bar"></span><span class="weight-value">5%</span></li>
+        <li data-factor="engagement" data-w="3"><span>Engagement</span><span class="weight-bar"></span><span class="weight-value">3%</span></li>
+      </ul>
+      <p class="doc-note">The score orders the feed; it is not the probability that a story is true. Uncertain dates and thin single-source threads lose a few points. Trending repos gain a few for daily star growth.</p>
+    </section>
+
+    <section class="doc-section" aria-labelledby="tabs">
+      <h2 class="doc-label" id="tabs">What each tab holds</h2>
+      <div class="lanes">
+        <div class="lane">
+          <h3 class="lane-name">Signal</h3>
+          <span class="lane-window">Last 36 hours</span>
+          <p>Specific releases, results and changes builders can use.</p>
+          <p class="lane-caveat">Vague, promotional or unsupported items rank lower.</p>
+        </div>
+        <div class="lane">
+          <h3 class="lane-name">Repos</h3>
+          <span class="lane-window">Last 7 days</span>
+          <p>Repositories with a clear description, README, declared license and recent commits.</p>
+          <p class="lane-caveat">Stars measure attention, not quality or safety. Review code and dependencies before use.</p>
+        </div>
+        <div class="lane">
+          <h3 class="lane-name">Learning</h3>
+          <span class="lane-window">Last 30 days · plus Foundations</span>
+          <p>New lessons are tutorials and videos with real instruction, not trailers, interviews or pricing posts. Foundations holds courses from Hugging Face Learn, Full Stack Deep Learning and fast.ai.</p>
+          <p class="lane-caveat">Syllabi are re-reviewed every 90 days. Example code is not run.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="doc-section" aria-labelledby="labels">
+      <h2 class="doc-label" id="labels">Reading an item</h2>
+      <dl class="glossary">
+        <dt>Seen on N feeds</dt>
+        <dd>The same link appeared on several feeds. That is not independent confirmation.</dd>
+        <dt>Summary</dt>
+        <dd>The edition highlights use the original publication date. Fresh model and tool releases can lead, with at most one paper and one entry per source family. The short text comes from a model summary or source metadata. When shown, a labeled excerpt quotes a complete sentence from the source. Model summaries can be wrong.</dd>
+        <dt>Dates</dt>
+        <dd>Publication and discovery are shown separately. An old paper can be newly listed; a model can trend long after release.</dd>
+        <dt>Assessment</dt>
+        <dd><ul>
+          <li><span class="doc-mono">llm</span> a model read the title and description</li>
+          <li><span class="doc-mono">deterministic</span> documented metadata rules</li>
+          <li><span class="doc-mono">fallback</span> the model result was missing or invalid</li>
+        </ul></dd>
+      </dl>
+    </section>
+
+    <section class="doc-section" aria-labelledby="freshness">
+      <h2 class="doc-label" id="freshness">Freshness</h2>
+      <div class="schedule" data-motion role="img" aria-label="Editions start at 05:17, 12:17 and 18:17 UTC">
+        <div class="schedule-track">
+          <span class="schedule-mark"><span>05:17</span></span>
+          <span class="schedule-mark"><span>12:17</span></span>
+          <span class="schedule-mark"><span>18:17</span></span>
+        </div>
+        <div class="schedule-axis"><span>00</span><span>06</span><span>12</span><span>18</span><span>24 UTC</span></div>
+      </div>
+      <dl class="glossary">
+        <dt>Updated</dt>
+        <dd>Time of the last successful edition. Runs can start late, and a failed run doesn’t reset it.</dd>
+        <dt>Check for updates</dt>
+        <dd>Loads the latest published edition. It doesn’t fetch sources.</dd>
+        <dt>Sources</dt>
+        <dd>Reachable sources and sources with fresh items are counted separately. A quiet source isn’t necessarily broken.</dd>
+        <dt>Archive</dt>
+        <dd>Daily editions are kept for 120 days.</dd>
+      </dl>
+    </section>
+
+    <section class="doc-section" aria-labelledby="independence">
+      <h2 class="doc-label" id="independence">Independence</h2>
+      <div class="doc-callout">
+        <p>Ranking has no paid placement. Company posts show their source so you can judge the commercial context. Source weights are editorial starting points, not a guarantee of accuracy.</p>
+        <a class="archive-cta-button" href="https://github.com/aneesahammed/chronicle/issues/new?title=Content%20correction">Report a correction</a>
+      </div>
+      <nav class="doc-links" aria-label="Related"><a href="/corrections.html">Correction log</a><a href="/sources.json">Source registry</a></nav>
+    </section>
+  </main>
+
+  <footer>
+    <span>Chronicle · daily AI signal for builders</span>
+    <div><a href="/rss.xml">RSS</a> · <a href="/atom.xml">Atom</a> · <a href="https://github.com/aneesahammed/chronicle">GitHub</a> · Built by <a href="https://anees.xyz">Anees</a></div>
+  </footer>
+</div>
+</body>
+</html>

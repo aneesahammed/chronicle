@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="theme-color" content="#f7f8fa" id="themeColor">
+<title>Privacy · Chronicle</title>
+<meta name="description" content="What Chronicle stores in your browser, which third parties your browser contacts, and what the builder sends to outside services.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/app.6d0c6c4a5b770ac8.css">
+<link rel="stylesheet" href="/assets/policy.685121eee2719fd5.css">
+<script src="/assets/theme.fd4e8737e08ec990.js"></script>
+<script src="/assets/policy.2f19d44b506ee5e3.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to content</a>
+<div class="shell">
+  <header class="masthead">
+    <a class="wordmark" href="/">Chronicle</a>
+    <a class="status-line doc-back" href="/">← Today’s edition</a>
+    <div class="masthead-actions">
+      <button class="theme-toggle" id="themeToggle" type="button" title="Toggle theme" aria-label="Toggle theme">
+        <svg id="themeIconContrast" width="15" height="15" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="9" fill="none" stroke="var(--ink-2)" stroke-width="1.75" />
+          <path d="M12 3 A9 9 0 0 1 12 21 Z" fill="var(--ink)" />
+        </svg>
+      </button>
+    </div>
+  </header>
+  <nav class="section-nav doc-nav" aria-label="About Chronicle">
+    <a class="section-nav-cell" href="/methodology.html"><span class="section-nav-name">How it works</span></a>
+    <a class="section-nav-cell" href="/privacy.html" aria-current="page"><span class="section-nav-name">Privacy</span><span class="doc-tab-indicator" aria-hidden="true"></span></a>
+    <a class="section-nav-cell" href="/corrections.html"><span class="section-nav-name">Corrections</span></a>
+  </nav>
+
+  <main class="doc" id="content">
+    <header class="doc-head">
+      <h1 class="doc-title">Privacy</h1>
+      <p class="doc-lede">Chronicle is a static site with no accounts. Your preferences stay in your browser.</p>
+    </header>
+
+    <section class="doc-section" aria-labelledby="data">
+      <h2 class="doc-label" id="data">Where data goes</h2>
+      <div class="lanes">
+        <div class="lane">
+          <h3 class="lane-name">Your browser</h3>
+          <p>Theme, reader mode and reading position are kept in local storage. They are never sent to a Chronicle server.</p>
+          <p class="lane-caveat">A service worker caches pages and feeds for offline reading; a cached edition keeps its original time. Clear site data to remove all of it.</p>
+        </div>
+        <div class="lane">
+          <h3 class="lane-name">Third parties</h3>
+          <p>Chronicle uses GoatCounter (gc.zgo.at, chronicle.goatcounter.com) for page views, campaign labels in shared links, and events for opening a source or RSS, switching feeds, and changing filters. Events use action names. Article images load from their publishers, without a referrer.</p>
+          <p class="lane-caveat">Both see network details such as your IP address. Fonts and app files are self-hosted. External links follow the publisher’s own policies.</p>
+        </div>
+        <div class="lane">
+          <h3 class="lane-name">The builder</h3>
+          <p>The scheduled builder sends public titles and descriptions to classification providers, and public article URLs to Jina Reader.</p>
+          <p class="lane-caveat">It never sees your reading preferences.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="doc-callout">
+      <p>Questions and reports filed on GitHub follow GitHub’s privacy settings and may be public.</p>
+      <a class="archive-cta-button" href="https://github.com/aneesahammed/chronicle/issues/new?title=Privacy%20question">Ask a privacy question</a>
+    </div>
+  </main>
+
+  <footer>
+    <span>Chronicle · daily AI signal for builders</span>
+    <div><a href="/rss.xml">RSS</a> · <a href="/atom.xml">Atom</a> · <a href="https://github.com/aneesahammed/chronicle">GitHub</a> · Built by <a href="https://anees.xyz">Anees</a></div>
+  </footer>
+</div>
+</body>
+</html>
